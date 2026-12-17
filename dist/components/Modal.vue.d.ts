@@ -4,9 +4,11 @@ type __VLS_Props = {
     subtitle?: string;
     size?: 'sm' | 'md' | 'lg' | 'xl' | '2xl';
 };
-declare var __VLS_18: {};
+declare var __VLS_13: {}, __VLS_20: {};
 type __VLS_Slots = {} & {
-    default?: (props: typeof __VLS_18) => any;
+    headerActions?: (props: typeof __VLS_13) => any;
+} & {
+    default?: (props: typeof __VLS_20) => any;
 };
 declare const __VLS_base: import('vue').DefineComponent<__VLS_Props, {}, {}, {}, {}, import('vue').ComponentOptionsMixin, import('vue').ComponentOptionsMixin, {
     "update:open": (...args: any[]) => void;

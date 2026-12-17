@@ -49,6 +49,8 @@ declare const meta: {
         close: (...args: any[]) => void;
     }, string, {}, {}, string, {}, import('vue').GlobalComponents, import('vue').GlobalDirectives, string, import('vue').ComponentProvideOptions> & import('vue').VNodeProps & import('vue').AllowedComponentProps & import('vue').ComponentCustomProps & (new () => {
         $slots: {
+            headerActions?: (props: {}) => any;
+        } & {
             default?: (props: {}) => any;
         };
     });
@@ -124,6 +126,8 @@ declare const meta: {
                 close: (...args: any[]) => void;
             }, string, {}, {}, string, {}, import('vue').GlobalComponents, import('vue').GlobalDirectives, string, import('vue').ComponentProvideOptions> & import('vue').VNodeProps & import('vue').AllowedComponentProps & import('vue').ComponentCustomProps & (new () => {
                 $slots: {
+                    headerActions?: (props: {}) => any;
+                } & {
                     default?: (props: {}) => any;
                 };
             });
@@ -149,6 +153,7 @@ declare const meta: {
                 onVnodeUnmounted?: ((vnode: VNode) => void) | ((vnode: VNode) => void)[];
                 class?: unknown;
                 style?: unknown;
+                headerActions?: ((props: {}) => any) | import('vue').VNodeChild;
                 default?: ((props: {}) => any) | import('vue').VNodeChild;
             };
         };
@@ -160,3 +165,4 @@ type Story = StoryObj<typeof meta>;
 export declare const Default: Story;
 export declare const Small: Story;
 export declare const Large: Story;
+export declare const WithHeaderActions: Story;
