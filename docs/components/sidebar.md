@@ -53,6 +53,22 @@ label selected.
 />
 ```
 
+### Footer slot
+
+`#footer` renders extra controls below the divider, above the theme toggle. It
+receives `isCollapsed`, to hide the labels when the sidebar is collapsed.
+
+```vue
+<Sidebar v-bind="sidebarProps">
+  <template #footer="{ isCollapsed }">
+    <a href="/download">
+      <IconDownload />
+      <span v-if="!isCollapsed">Download</span>
+    </a>
+  </template>
+</Sidebar>
+```
+
 ### CSS color variants
 
 Sidebar colors are runtime CSS variables. Override the light and dark tokens
