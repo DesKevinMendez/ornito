@@ -19,16 +19,19 @@
               <div v-if="title" class="text-lg font-semibold text-modal-title-text-light dark:text-modal-title-text-dark">{{ title }}</div>
               <div v-if="subtitle" class="text-sm text-modal-subtitle-text-light dark:text-modal-subtitle-text-dark mt-1">{{ subtitle }}</div>
             </div>
-            <button
-              @click="emitClose"
-              aria-label="Cerrar"
-              class="text-modal-close-text-light dark:text-modal-close-text-dark hover:text-modal-close-text-hover-light dark:hover:text-modal-close-text-hover-dark rounded-lg p-1 focus:outline-none focus:ring-2 focus:ring-modal-close-ring-focus-light dark:focus:ring-modal-close-ring-focus-dark ml-4"
-              type="button"
-            >
-              <svg xmlns="http://www.w3.org/2000/svg" class="h-5 w-5" fill="none" viewBox="0 0 24 24" stroke="currentColor">
-                <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M6 18L18 6M6 6l12 12" />
-              </svg>
-            </button>
+            <div class="ml-4 flex shrink-0 items-center gap-2">
+              <slot name="headerActions" />
+              <button
+                @click="emitClose"
+                aria-label="Cerrar"
+                class="text-modal-close-text-light dark:text-modal-close-text-dark hover:text-modal-close-text-hover-light dark:hover:text-modal-close-text-hover-dark rounded-lg p-1 focus:outline-none focus:ring-2 focus:ring-modal-close-ring-focus-light dark:focus:ring-modal-close-ring-focus-dark"
+                type="button"
+              >
+                <svg xmlns="http://www.w3.org/2000/svg" class="h-5 w-5" fill="none" viewBox="0 0 24 24" stroke="currentColor">
+                  <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M6 18L18 6M6 6l12 12" />
+                </svg>
+              </button>
+            </div>
           </div>
           <Divider />
         </div>
