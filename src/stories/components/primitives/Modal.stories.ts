@@ -1,5 +1,6 @@
 import type { ComponentPropsAndSlots, Meta, StoryObj } from '@storybook/vue3-vite';
 import { ref } from 'vue';
+import BaseButton from '../../../components/BaseButton.vue';
 import Modal from '../../../components/Modal.vue';
 
 type ModalStoryArgs = ComponentPropsAndSlots<typeof Modal> & { body: string };
@@ -42,3 +43,18 @@ type Story = StoryObj<typeof meta>;
 export const Default: Story = {};
 export const Small: Story = { args: { size: 'sm' } };
 export const Large: Story = { args: { size: 'lg' } };
+export const WithHeaderActions: Story = {
+  render: () => ({
+    components: { BaseButton, Modal },
+    setup: () => ({ isOpen: ref(true) }),
+    template: `
+      <BaseButton @click="isOpen = true">Open modal</BaseButton>
+      <Modal v-model:open="isOpen" title="Edit vehicle">
+        <template #headerActions>
+          <BaseButton size="small" variant="outline" @click="isOpen = false">Save</BaseButton>
+        </template>
+        <p>Edit the vehicle details.</p>
+      </Modal>
+    `,
+  }),
+};

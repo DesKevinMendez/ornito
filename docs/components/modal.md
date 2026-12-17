@@ -4,6 +4,7 @@
 
 Base dialog, teleported to `body`, using the native `<dialog>` element.
 Content goes in the default slot. Emits `update:open`, `close`.
+Use the `headerActions` slot to place actions next to the close button.
 
 | Prop | Type | Required | Default |
 | --- | --- | --- | --- |
@@ -22,6 +23,10 @@ Content goes in the default slot. Emits `update:open`, `close`.
 
 ```vue
 <Modal :open="isOpen" title="Edit vehicle" size="lg" @close="isOpen = false">
+  <template #headerActions>
+    <BaseButton size="small" variant="outline" @click="saveVehicle">Save</BaseButton>
+  </template>
+
   ...
 </Modal>
 ```
