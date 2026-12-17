@@ -60,8 +60,10 @@
       v{{ version }}
     </p>
 
-    <!-- Bottom Section - Theme Toggle -->
-    <div class="p-4 border-t-2 border-default-light dark:border-default-dark">
+    <!-- Bottom Section - Footer slot and Theme Toggle -->
+    <div class="p-4 space-y-2 border-t-2 border-default-light dark:border-default-dark">
+      <slot name="footer" :is-collapsed="props.isCollapsed" />
+
       <button
         @click="toggleTheme"
         class="w-full flex items-center gap-3 px-3 py-2 rounded-lg transition-colors bg-sidebar-theme-toggle-bg-light hover:bg-sidebar-theme-toggle-bg-hover-light dark:bg-sidebar-theme-toggle-bg-dark dark:hover:bg-sidebar-theme-toggle-bg-hover-dark"
@@ -104,6 +106,10 @@ const { logo, title, subtitle, version, menuItems } = props;
 const emit = defineEmits<{
   'toggle-collapse': [];
   'close': [];
+}>();
+
+defineSlots<{
+  footer?: (props: { isCollapsed: boolean }) => unknown;
 }>();
 
 const { isDarkMode, toggleTheme } = useTheme();
