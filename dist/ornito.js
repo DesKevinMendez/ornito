@@ -12849,7 +12849,7 @@ var $p = { class: "p-4 border-b-2 border-default-light dark:border-default-dark 
 }, tm = { class: "w-8 h-8" }, nm = ["src", "alt"], rm = { class: "overflow-hidden transition-all duration-300 w-auto" }, im = { class: "text-lg font-semibold whitespace-nowrap text-sidebar-title-text-light dark:text-sidebar-title-text-dark" }, am = { class: "text-sm whitespace-nowrap text-sidebar-subtitle-text-light dark:text-sidebar-subtitle-text-dark" }, om = { class: "flex-1 overflow-y-auto" }, sm = {
 	key: 0,
 	class: "px-4 pb-1 text-left text-[10px] text-sidebar-version-text-light dark:text-sidebar-version-text-dark"
-}, cm = { class: "p-4 border-t-2 border-default-light dark:border-default-dark" }, lm = {
+}, cm = { class: "p-4 space-y-2 border-t-2 border-default-light dark:border-default-dark" }, lm = {
 	key: 0,
 	class: "text-sm text-sidebar-theme-toggle-content-text-light dark:text-sidebar-theme-toggle-content-text-dark whitespace-nowrap"
 }, um = /* @__PURE__ */ p({
@@ -12892,7 +12892,7 @@ var $p = { class: "p-4 border-b-2 border-default-light dark:border-default-dark 
 					"menu-items": U(p)
 				}, null, 8, ["is-collapsed", "menu-items"])]),
 				n.isCollapsed ? s("", !0) : (j(), c("p", sm, " v" + B(U(d)), 1)),
-				l("div", cm, [l("button", {
+				l("div", cm, [L(e.$slots, "footer", { isCollapsed: n.isCollapsed }), l("button", {
 					onClick: t[1] ||= (...e) => U(g) && U(g)(...e),
 					class: C(["w-full flex items-center gap-3 px-3 py-2 rounded-lg transition-colors bg-sidebar-theme-toggle-bg-light hover:bg-sidebar-theme-toggle-bg-hover-light dark:bg-sidebar-theme-toggle-bg-dark dark:hover:bg-sidebar-theme-toggle-bg-hover-dark", n.isCollapsed ? "justify-center" : ""]),
 					"aria-label": "Toggle theme"
