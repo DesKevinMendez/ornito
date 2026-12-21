@@ -1,9 +1,9 @@
-import { ButtonVariant } from '../types/Button';
+import { IconButtonVariant } from '../types/Button';
 type Size = "sm" | "md" | "lg";
 interface Props {
     icon: any;
     type?: "button" | "submit" | "reset";
-    variant?: ButtonVariant;
+    variant?: IconButtonVariant;
     size?: Size;
     disabled?: boolean;
     loading?: boolean;
