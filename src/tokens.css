@@ -285,6 +285,13 @@
     --ds-color-button-overlay-text-active-dark: var(--ds-color-button-overlay-text-hover-dark);
     --ds-color-button-overlay-border-dark: transparent;
 
+    --ds-color-button-link-text-light: var(--ds-color-primary-600);
+    --ds-color-button-link-text-hover-light: var(--ds-color-button-link-text-light);
+    --ds-color-button-link-text-active-light: var(--ds-color-button-link-text-hover-light);
+    --ds-color-button-link-text-dark: var(--ds-color-primary-400);
+    --ds-color-button-link-text-hover-dark: var(--ds-color-button-link-text-dark);
+    --ds-color-button-link-text-active-dark: var(--ds-color-button-link-text-hover-dark);
+
     /* Button loading spinners - BaseButton */
     --ds-color-button-primary-spinner-text-light: var(--ds-color-white);
     --ds-color-button-primary-spinner-text-dark: var(--ds-color-white);
@@ -300,6 +307,8 @@
     --ds-color-button-danger-outline-spinner-text-dark: var(--ds-color-white);
     --ds-color-button-overlay-spinner-text-light: var(--ds-color-neutral-900);
     --ds-color-button-overlay-spinner-text-dark: var(--ds-color-white);
+    --ds-color-button-link-spinner-text-light: var(--ds-color-button-link-text-light);
+    --ds-color-button-link-spinner-text-dark: var(--ds-color-button-link-text-dark);
 
     /* Button loading spinners - BaseButtonIcon */
     --ds-color-button-icon-primary-spinner-text-light: var(--ds-color-white);

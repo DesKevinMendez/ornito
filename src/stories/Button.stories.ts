@@ -29,6 +29,7 @@ const meta = {
         'danger',
         'danger-outline',
         'overlay',
+        'link',
       ],
     },
     size: {
@@ -110,6 +111,13 @@ export const DangerOutline: Story = {
 export const Overlay: Story = {
   args: {
     variant: 'overlay',
+  },
+};
+
+export const Link: Story = {
+  args: {
+    variant: 'link',
+    label: 'Marcar todo como leído',
   },
 };
 

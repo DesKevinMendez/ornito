@@ -27,14 +27,14 @@
 </template>
 
 <script setup lang="ts">
-import type { ButtonVariant } from "@/types/Button";
+import type { IconButtonVariant } from "@/types/Button";
 
 type Size = "sm" | "md" | "lg";
 
 interface Props {
   icon: any;
   type?: "button" | "submit" | "reset";
-  variant?: ButtonVariant;
+  variant?: IconButtonVariant;
   size?: Size;
   disabled?: boolean;
   loading?: boolean;
@@ -67,7 +67,7 @@ const iconSizeClass = computed(() => {
 });
 
 const variantClasses = computed((): string => {
-  const map: Record<ButtonVariant, string> = {
+  const map: Record<IconButtonVariant, string> = {
     primary: "bg-button-primary-bg-light dark:bg-button-primary-bg-dark text-button-primary-text-light dark:text-button-primary-text-dark hover:bg-button-primary-bg-hover-light dark:hover:bg-button-primary-bg-hover-dark active:bg-button-primary-bg-active-light dark:active:bg-button-primary-bg-active-dark hover:text-button-primary-text-hover-light dark:hover:text-button-primary-text-hover-dark active:text-button-primary-text-active-light dark:active:text-button-primary-text-active-dark shadow-sm hover:shadow",
     secondary: "bg-button-secondary-bg-light dark:bg-button-secondary-bg-dark text-button-secondary-text-light dark:text-button-secondary-text-dark hover:bg-button-secondary-bg-hover-light dark:hover:bg-button-secondary-bg-hover-dark active:bg-button-secondary-bg-active-light dark:active:bg-button-secondary-bg-active-dark hover:text-button-secondary-text-hover-light dark:hover:text-button-secondary-text-hover-dark active:text-button-secondary-text-active-light dark:active:text-button-secondary-text-active-dark shadow-sm hover:shadow",
     outline: "border-2 border-button-outline-border-light dark:border-button-outline-border-dark bg-button-outline-bg-light dark:bg-button-outline-bg-dark text-button-outline-text-light dark:text-button-outline-text-dark hover:bg-button-outline-bg-hover-light dark:hover:bg-button-outline-bg-hover-dark active:bg-button-outline-bg-active-light dark:active:bg-button-outline-bg-active-dark hover:text-button-outline-text-hover-light dark:hover:text-button-outline-text-hover-dark active:text-button-outline-text-active-light dark:active:text-button-outline-text-active-dark",
@@ -80,7 +80,7 @@ const variantClasses = computed((): string => {
 });
 
 const spinnerColorClass = computed(() => {
-  const map: Record<ButtonVariant, string> = {
+  const map: Record<IconButtonVariant, string> = {
     primary: "text-button-icon-primary-spinner-text-light dark:text-button-icon-primary-spinner-text-dark",
     secondary: "text-button-icon-secondary-spinner-text-light dark:text-button-icon-secondary-spinner-text-dark",
     outline: "text-button-icon-outline-spinner-text-light dark:text-button-icon-outline-spinner-text-dark",

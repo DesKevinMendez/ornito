@@ -5,13 +5,13 @@
     :type="type"
     :disabled="disabled || loading"
     :class="[
-      'rounded-lg font-medium transition-all duration-200 relative cursor-pointer',
-      'disabled:opacity-50 disabled:cursor-not-allowed px-4',
-      verticalPaddingClass,
+      'font-medium transition-all duration-200 relative cursor-pointer',
+      'disabled:opacity-50 disabled:cursor-not-allowed',
       'focus:outline-none',
-      'active:scale-95 shadow-sm hover:shadow',
-      size === 'full' && 'w-full',
-      size === 'auto' && 'w-auto',
+      isLink ? 'w-auto hover:underline focus-visible:underline' : 'rounded-lg px-4 active:scale-95 shadow-sm hover:shadow',
+      !isLink && verticalPaddingClass,
+      !isLink && size === 'full' && 'w-full',
+      !isLink && size === 'auto' && 'w-auto',
       size === 'small' && 'text-sm',
       variantClasses,
     ]"
@@ -97,6 +97,8 @@ const componentToRender = computed(() => {
   return "button";
 });
 
+const isLink = computed(() => props.variant === 'link');
+
 const variantClassMap: Record<ButtonVariant, string> = {
   primary:
     "bg-button-primary-bg-light dark:bg-button-primary-bg-dark text-button-primary-text-light dark:text-button-primary-text-dark hover:bg-button-primary-bg-hover-light dark:hover:bg-button-primary-bg-hover-dark active:bg-button-primary-bg-active-light dark:active:bg-button-primary-bg-active-dark hover:text-button-primary-text-hover-light dark:hover:text-button-primary-text-hover-dark active:text-button-primary-text-active-light dark:active:text-button-primary-text-active-dark",
@@ -112,6 +114,8 @@ const variantClassMap: Record<ButtonVariant, string> = {
     "border border-button-danger-outline-border-light dark:border-button-danger-outline-border-dark bg-button-danger-outline-bg-light dark:bg-button-danger-outline-bg-dark text-button-danger-outline-text-light dark:text-button-danger-outline-text-dark hover:bg-button-danger-outline-bg-hover-light dark:hover:bg-button-danger-outline-bg-hover-dark active:bg-button-danger-outline-bg-active-light dark:active:bg-button-danger-outline-bg-active-dark hover:text-button-danger-outline-text-hover-light dark:hover:text-button-danger-outline-text-hover-dark active:text-button-danger-outline-text-active-light dark:active:text-button-danger-outline-text-active-dark",
   overlay:
     "bg-button-overlay-bg-light dark:bg-button-overlay-bg-dark text-button-overlay-text-light dark:text-button-overlay-text-dark hover:bg-button-overlay-bg-hover-light dark:hover:bg-button-overlay-bg-hover-dark active:bg-button-overlay-bg-active-light dark:active:bg-button-overlay-bg-active-dark hover:text-button-overlay-text-hover-light dark:hover:text-button-overlay-text-hover-dark active:text-button-overlay-text-active-light dark:active:text-button-overlay-text-active-dark text-sm",
+  link:
+    "text-button-link-text-light dark:text-button-link-text-dark hover:text-button-link-text-hover-light dark:hover:text-button-link-text-hover-dark active:text-button-link-text-active-light dark:active:text-button-link-text-active-dark",
 };
 
 const variantClasses = computed(() => variantClassMap[props.variant]);
@@ -137,6 +141,7 @@ const spinnerColorClass = computed(() => {
     danger: "text-button-danger-spinner-text-light dark:text-button-danger-spinner-text-dark",
     "danger-outline": "text-button-danger-outline-spinner-text-light dark:text-button-danger-outline-spinner-text-dark",
     overlay: "text-button-overlay-spinner-text-light dark:text-button-overlay-spinner-text-dark",
+    link: "text-button-link-spinner-text-light dark:text-button-link-spinner-text-dark",
   };
   return textClassMap[props.variant];
 });

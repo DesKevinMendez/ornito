@@ -76,3 +76,31 @@ describe('small control sizing', () => {
     expect(iconButton.classes()).toContain('h-[42px]')
   })
 })
+
+describe('link variant', () => {
+  it('looks like a link and still behaves like a button', async () => {
+    const wrapper = mount(BaseButton, {
+      props: { variant: 'link' },
+      slots: { default: 'Marcar todo como leído' },
+    })
+
+    expect(wrapper.element.tagName).toBe('BUTTON')
+    expect(wrapper.classes()).toEqual(
+      expect.arrayContaining(['cursor-pointer', 'hover:underline', 'text-button-link-text-light', 'dark:text-button-link-text-dark']),
+    )
+
+    for (const buttonClass of ['w-full', 'px-4', 'shadow-sm', 'rounded-lg']) {
+      expect(wrapper.classes()).not.toContain(buttonClass)
+    }
+
+    await wrapper.trigger('click')
+    expect(wrapper.emitted('click')).toHaveLength(1)
+  })
+
+  it('cannot be clicked while loading', () => {
+    const wrapper = mount(BaseButton, { props: { variant: 'link', loading: true } })
+
+    expect(wrapper.attributes('disabled')).toBeDefined()
+    expect(wrapper.get('svg').classes()).toContain('text-button-link-spinner-text-light')
+  })
+})

@@ -26,6 +26,7 @@ which case it renders a `RouterLink`.
 - `danger` — solid danger color, white text. Destructive actions.
 - `danger-outline` — bordered in danger color, danger-colored text; fills solid on hover.
 - `overlay` — translucent black background, white text. For buttons placed over images/media.
+- `link` — looks like a text link: primary-colored text, underlined on hover, with no background, border or padding. For secondary actions; it ignores the `full` width.
 
 ### Sizes
 
@@ -46,6 +47,7 @@ which case it renders a `RouterLink`.
 | `danger` | `danger` | Solid destructive background |
 | `danger-outline` | `danger-outline` | Destructive border and text; fills on hover |
 | `overlay` | `overlay` | Translucent dark background for media |
+| `link` | `link` | Primary text without background or border (`BaseButton` only; text and spinner tokens) |
 
 The utilities include base, hover, and active backgrounds, plus text, border, and focus-ring colors. For example: `bg-button-primary-bg-light`, `dark:bg-button-primary-bg-dark`, `hover:bg-button-primary-bg-hover-light`, and `text-button-primary-text-light`.
 
@@ -60,6 +62,7 @@ Default values reference design-system color primitives, including
 <BaseButton variant="primary" size="auto">Save</BaseButton>
 <BaseButton variant="danger-outline" :icon="IconTrash">Delete</BaseButton>
 <BaseButton variant="primary" loading>Saving…</BaseButton>
+<BaseButton variant="link" size="small">Mark all as read</BaseButton>
 ```
 
 ## BaseButtonIcon
@@ -70,7 +73,7 @@ Icon-only button sharing `ButtonVariant`, sized independently from `BaseButton`.
 | --- | --- | --- | --- |
 | `icon` | `any` (component) | Yes | — |
 | `type` | `'button' \| 'submit' \| 'reset'` | No | `'button'` |
-| `variant` | `ButtonVariant` (see [BaseButton](#variants-buttonvariant)) | No | — |
+| `variant` | `ButtonVariant` except `link` (see [BaseButton](#variants-buttonvariant)) | No | — |
 | `size` | `'sm' \| 'md' \| 'lg'` | No | — |
 | `disabled` | `boolean` | No | `false` |
 | `loading` | `boolean` | No | `false` |

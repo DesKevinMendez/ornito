@@ -712,6 +712,13 @@
     --color-button-overlay-text-active-dark: var(--ds-color-button-overlay-text-active-dark);
     --color-button-overlay-border-dark: var(--ds-color-button-overlay-border-dark);
 
+    --color-button-link-text-light: var(--ds-color-button-link-text-light);
+    --color-button-link-text-hover-light: var(--ds-color-button-link-text-hover-light);
+    --color-button-link-text-active-light: var(--ds-color-button-link-text-active-light);
+    --color-button-link-text-dark: var(--ds-color-button-link-text-dark);
+    --color-button-link-text-hover-dark: var(--ds-color-button-link-text-hover-dark);
+    --color-button-link-text-active-dark: var(--ds-color-button-link-text-active-dark);
+
     --color-button-primary-spinner-text-light: var(--ds-color-button-primary-spinner-text-light);
     --color-button-primary-spinner-text-dark: var(--ds-color-button-primary-spinner-text-dark);
 
@@ -732,6 +739,9 @@
 
     --color-button-overlay-spinner-text-light: var(--ds-color-button-overlay-spinner-text-light);
     --color-button-overlay-spinner-text-dark: var(--ds-color-button-overlay-spinner-text-dark);
+
+    --color-button-link-spinner-text-light: var(--ds-color-button-link-spinner-text-light);
+    --color-button-link-spinner-text-dark: var(--ds-color-button-link-spinner-text-dark);
 
     --color-button-icon-primary-spinner-text-light: var(--ds-color-button-icon-primary-spinner-text-light);
     --color-button-icon-primary-spinner-text-dark: var(--ds-color-button-icon-primary-spinner-text-dark);
