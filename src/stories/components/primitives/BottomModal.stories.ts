@@ -2,6 +2,7 @@ import type { ComponentPropsAndSlots, Meta, StoryObj } from '@storybook/vue3-vit
 import { fn } from 'storybook/test';
 import { ref } from 'vue';
 import BottomModal from '../../../components/BottomModal.vue';
+import FormInput from '../../../components/FormInput.vue';
 
 type BottomModalStoryArgs = ComponentPropsAndSlots<typeof BottomModal> & { body: string };
 
@@ -77,3 +78,16 @@ type Story = StoryObj<typeof meta>;
 export const Default: Story = {};
 export const Interactive: Story = { args: { open: false } };
 export const WithoutHeading: Story = { args: { title: '', subtitle: '' } };
+
+export const WithDatePicker: Story = {
+  render: () => ({
+    components: { BottomModal, FormInput },
+    setup: () => ({ isOpen: ref(true), date: ref('2027-01-15') }),
+    template: `
+      <button class="rounded-lg bg-primary-600 px-4 py-2 text-sm text-white" @click="isOpen = true">Editar cobro</button>
+      <BottomModal v-model:open="isOpen" title="Editar cobro">
+        <FormInput v-model="date" id="sheet-charge-date" name="date" label="Fecha de cobro" type="date" />
+      </BottomModal>
+    `,
+  }),
+};

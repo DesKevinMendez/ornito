@@ -231,8 +231,8 @@ onBeforeUnmount(() => {
   isolation: isolate;
 }
 
+/* No resting transform: it would make the panel clip fixed popups such as the date picker. */
 .bottom-modal__panel {
-  transform: translateY(0);
   max-height: calc(100dvh - 72px);
   border-top-left-radius: 28px;
   border-top-right-radius: 28px;

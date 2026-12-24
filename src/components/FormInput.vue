@@ -54,6 +54,7 @@
             :dark="isDarkMode"
             text-input
             :teleport="false"
+            :floating="{ strategy: 'fixed' }"
             :autocomplete="autocomplete"
             @update:model-value="(val: string | Date | null | undefined) => handleDatePickerUpdate(val, field)"
           >
