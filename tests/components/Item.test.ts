@@ -80,19 +80,19 @@ describe('Item', () => {
   it.each([false, true])('includes light and dark hover styles with border=%s', (border) => {
     const wrapper = mount(Item, { props: { title: 'Ana Rivera', border } })
 
-    expect(wrapper.classes()).toContain('hover:bg-gray-50')
-    expect(wrapper.classes()).toContain('dark:hover:bg-gray-800')
+    expect(wrapper.classes()).toContain('hover:bg-item-bg-hover-light')
+    expect(wrapper.classes()).toContain('dark:hover:bg-item-bg-hover-dark')
     expect(wrapper.classes()).toContain('transition-colors')
   })
 
   it.each([false, true])('removes hover styles when hoverable is false with border=%s', (border) => {
     const wrapper = mount(Item, { props: { title: 'Ana Rivera', border, hoverable: false } })
 
-    expect(wrapper.classes()).not.toContain('hover:bg-gray-50')
-    expect(wrapper.classes()).not.toContain('dark:hover:bg-gray-800')
+    expect(wrapper.classes()).not.toContain('hover:bg-item-bg-hover-light')
+    expect(wrapper.classes()).not.toContain('dark:hover:bg-item-bg-hover-dark')
     expect(wrapper.classes()).not.toContain('transition-colors')
-    expect(wrapper.classes()).toContain('bg-white')
-    expect(wrapper.classes()).toContain('dark:bg-gray-900')
+    expect(wrapper.classes()).toContain('bg-item-bg-light')
+    expect(wrapper.classes()).toContain('dark:bg-item-bg-dark')
   })
 
   it('reactively enables and disables hover without changing the border', async () => {
@@ -100,15 +100,15 @@ describe('Item', () => {
 
     await wrapper.setProps({ hoverable: true })
 
-    expect(wrapper.classes()).toContain('hover:bg-gray-50')
-    expect(wrapper.classes()).toContain('dark:hover:bg-gray-800')
+    expect(wrapper.classes()).toContain('hover:bg-item-bg-hover-light')
+    expect(wrapper.classes()).toContain('dark:hover:bg-item-bg-hover-dark')
     expect(wrapper.classes()).toContain('cursor-pointer')
     expect(wrapper.classes()).toContain('border')
 
     await wrapper.setProps({ hoverable: false })
 
-    expect(wrapper.classes()).not.toContain('hover:bg-gray-50')
-    expect(wrapper.classes()).not.toContain('dark:hover:bg-gray-800')
+    expect(wrapper.classes()).not.toContain('hover:bg-item-bg-hover-light')
+    expect(wrapper.classes()).not.toContain('dark:hover:bg-item-bg-hover-dark')
     expect(wrapper.classes()).not.toContain('cursor-pointer')
     expect(wrapper.classes()).toContain('border')
   })
@@ -198,7 +198,7 @@ describe('Item', () => {
     expect(wrapper.attributes('id')).toBe('driver')
     expect(wrapper.attributes('aria-label')).toBe('Assigned driver')
     expect(wrapper.classes()).toContain('custom-item')
-    expect(wrapper.classes()).toContain('dark:bg-gray-900')
+    expect(wrapper.classes()).toContain('dark:bg-item-bg-dark')
   })
 
   it('does not emit a click or call the listener when clickable is omitted or false', async () => {
@@ -253,15 +253,15 @@ describe('Item', () => {
   it('forces light and dark hover when clickable is true even if hoverable is false', async () => {
     const wrapper = mount(Item, { props: { title: 'Ana Rivera', clickable: true, hoverable: false } })
 
-    expect(wrapper.classes()).toContain('hover:bg-gray-50')
-    expect(wrapper.classes()).toContain('dark:hover:bg-gray-800')
+    expect(wrapper.classes()).toContain('hover:bg-item-bg-hover-light')
+    expect(wrapper.classes()).toContain('dark:hover:bg-item-bg-hover-dark')
     expect(wrapper.classes()).toContain('cursor-pointer')
 
     await wrapper.setProps({ clickable: false })
 
     expect(wrapper.element.tagName).toBe('DIV')
-    expect(wrapper.classes()).not.toContain('hover:bg-gray-50')
-    expect(wrapper.classes()).not.toContain('dark:hover:bg-gray-800')
+    expect(wrapper.classes()).not.toContain('hover:bg-item-bg-hover-light')
+    expect(wrapper.classes()).not.toContain('dark:hover:bg-item-bg-hover-dark')
     expect(wrapper.classes()).not.toContain('cursor-pointer')
     await wrapper.trigger('click')
     expect(wrapper.emitted('click')).toBeUndefined()
