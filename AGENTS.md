@@ -32,8 +32,8 @@ pnpm docs:dev      # VuePress docs
 
 ## Releases
 
-`.github/workflows/build.yml` runs on every push to `main`: it builds, publishes
-the package to the `builds` branch and creates `v<package.json version>` if that
+`.github/workflows/build.yml` runs lint and tests on every pull request and push to
+`main`. On `main`, only if they pass, it builds, publishes the package to the `builds` branch and creates `v<package.json version>` if that
 release doesn't exist. Bump `version` in `package.json` to ship; never create `v*`
 tags by hand.
 
