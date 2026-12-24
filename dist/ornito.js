@@ -628,7 +628,7 @@ var ye = Object.defineProperty, be = Object.getOwnPropertyDescriptor, xe = Objec
 			_: 3
 		}, 8, ["duration"])]));
 	}
-}), [["__scopeId", "data-v-6e1c3aa2"]]), gt = {
+}), [["__scopeId", "data-v-5e61467a"]]), gt = {
 	key: 0,
 	class: "px-6 pt-5"
 }, _t = { class: "flex-1 min-w-0" }, vt = {
@@ -11386,6 +11386,7 @@ var Ld = {
 							dark: U(u),
 							"text-input": "",
 							teleport: !1,
+							floating: { strategy: "fixed" },
 							autocomplete: e.autocomplete
 						}, {
 							"dp-input": q((t) => [l("input", {

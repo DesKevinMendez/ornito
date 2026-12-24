@@ -166,3 +166,4 @@ export declare const Default: Story;
 export declare const Small: Story;
 export declare const Large: Story;
 export declare const WithHeaderActions: Story;
+export declare const WithDatePicker: Story;

@@ -180,3 +180,4 @@ type Story = StoryObj<typeof meta>;
 export declare const Default: Story;
 export declare const Interactive: Story;
 export declare const WithoutHeading: Story;
+export declare const WithDatePicker: Story;
