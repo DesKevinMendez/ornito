@@ -1,6 +1,7 @@
 import type { ComponentPropsAndSlots, Meta, StoryObj } from '@storybook/vue3-vite';
 import { ref } from 'vue';
 import BaseButton from '../../../components/BaseButton.vue';
+import FormInput from '../../../components/FormInput.vue';
 import Modal from '../../../components/Modal.vue';
 
 type ModalStoryArgs = ComponentPropsAndSlots<typeof Modal> & { body: string };
@@ -54,6 +55,25 @@ export const WithHeaderActions: Story = {
           <BaseButton size="small" variant="outline" @click="isOpen = false">Save</BaseButton>
         </template>
         <p>Edit the vehicle details.</p>
+      </Modal>
+    `,
+  }),
+};
+
+export const WithDatePicker: Story = {
+  render: () => ({
+    components: { BaseButton, FormInput, Modal },
+    setup: () => ({ isOpen: ref(true), amount: ref(2500), date: ref('2027-01-15') }),
+    template: `
+      <BaseButton @click="isOpen = true">Editar cobro</BaseButton>
+      <Modal v-model:open="isOpen" title="Editar cobro" subtitle="Define cuánto y cuándo se le cobra a esta empresa." size="lg">
+        <div class="grid gap-4 sm:grid-cols-2">
+          <FormInput v-model="amount" id="charge-amount" name="amount" label="Monto a cobrar" type="money" />
+          <FormInput v-model="date" id="charge-date" name="date" label="Fecha de cobro" type="date" />
+        </div>
+        <div class="mt-5 flex justify-end">
+          <BaseButton size="auto" @click="isOpen = false">Guardar cobro</BaseButton>
+        </div>
       </Modal>
     `,
   }),
