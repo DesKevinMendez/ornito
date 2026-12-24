@@ -61,7 +61,7 @@ describe.each(['pills', 'underline'] as const)('%s magnetic indicator', (variant
   it('renders one animated indicator while keeping the selected button transparent', async () => {
     const { wrapper, buttons } = await renderMeasuredTabs(variant)
     const indicator = wrapper.get(`[data-tabs-indicator="${variant}"]`)
-    expect(indicator.classes()).toContain('bg-primary-600')
+    expect(indicator.classes()).toContain(variant === 'pills' ? 'bg-tabs-pills-bg-active-light' : 'bg-tabs-underline-indicator-bg-light')
     expect(indicator.classes()).toContain('transition-all')
     expect(indicator.classes()).toContain('duration-300')
     expect(indicator.classes()).toContain('ease-in-out')
@@ -71,14 +71,14 @@ describe.each(['pills', 'underline'] as const)('%s magnetic indicator', (variant
     expect(indicator.attributes('style')).toContain('width: 64px')
     expect(indicator.attributes('style')).toContain(`height: ${variant === 'pills' ? 40 : 2}px`)
     if (variant === 'underline') {
-      expect(indicator.classes()).toContain('dark:bg-primary-400')
+      expect(indicator.classes()).toContain('dark:bg-tabs-underline-indicator-bg-dark')
       expect(buttons[0].classes()).toContain('border-transparent')
       expect(buttons[0].classes()).not.toContain('border-primary-active-light')
       expect(buttons[0].classes()).not.toContain('dark:border-primary-active-dark')
     }
-    expect(buttons[0].classes()).not.toContain('bg-primary-600')
-    expect(buttons[0].classes()).not.toContain('hover:bg-primary-700')
-    expect(buttons[0].classes()).toContain(variant === 'pills' ? 'text-white' : 'text-primary-600')
+    expect(buttons[0].classes().filter(name => name.startsWith('bg-'))).toEqual([])
+    expect(buttons[0].classes()).not.toContain('hover:bg-tabs-pills-bg-active-hover-light')
+    expect(buttons[0].classes()).toContain(variant === 'pills' ? 'text-tabs-pills-text-active-light' : 'text-tabs-underline-text-active-light')
     expect(wrapper.findAll(`[data-tabs-indicator="${variant}"]`)).toHaveLength(1)
   })
 
@@ -93,7 +93,7 @@ describe.each(['pills', 'underline'] as const)('%s magnetic indicator', (variant
     expect(indicator.element).toBe(element)
     expect(indicator.attributes('style')).toContain(`translate3d(72px, ${variant === 'pills' ? 0 : 38}px, 0)`)
     expect(indicator.attributes('style')).toContain('width: 142px')
-    expect(buttons[1].classes()).not.toContain('bg-primary-600')
+    expect(buttons[1].classes().filter(name => name.startsWith('bg-'))).toEqual([])
   })
 
   it('follows the selected button when its vertical position changes', async () => {
@@ -146,12 +146,12 @@ describe.each(['pills', 'underline'] as const)('%s magnetic indicator', (variant
     geometry[0].height = 0
     await resize()
     expect(wrapper.find(`[data-tabs-indicator="${variant}"]`).exists()).toBe(false)
-    expect(buttons[0].classes()).toContain(variant === 'pills' ? 'bg-primary-600' : 'border-primary-active-light')
+    expect(buttons[0].classes()).toContain(variant === 'pills' ? 'bg-tabs-pills-bg-active-light' : 'border-primary-active-light')
     geometry[0].width = 64
     geometry[0].height = 40
     await resize()
     expect(wrapper.get(`[data-tabs-indicator="${variant}"]`).attributes('style')).toContain('width: 64px')
-    expect(buttons[0].classes()).not.toContain('bg-primary-600')
+    expect(buttons[0].classes().filter(name => name.startsWith('bg-'))).toEqual([])
     expect(buttons[0].classes()).not.toContain('border-primary-active-light')
     expect(buttons[0].classes()).not.toContain('dark:border-primary-active-dark')
   })
@@ -161,7 +161,7 @@ describe.each(['pills', 'underline'] as const)('%s magnetic indicator', (variant
     await wrapper.setProps({ variant: 'segmented' })
     expect(wrapper.find(`[data-tabs-indicator="${variant}"]`).exists()).toBe(false)
     const slider = wrapper.get('[aria-hidden="true"]')
-    expect(slider.classes()).toContain('bg-white')
+    expect(slider.classes()).toContain('bg-tabs-segmented-indicator-bg-light')
     expect(slider.attributes('style')).toContain('width: 32.666')
     await wrapper.setProps({ variant })
     expect(wrapper.get(`[data-tabs-indicator="${variant}"]`).attributes('style')).toContain('width: 142px')
