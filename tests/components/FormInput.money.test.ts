@@ -104,4 +104,21 @@ describe("FormInput money validation", () => {
 
     expect(onSubmit).toHaveBeenCalledWith({ price: 1000 }, expect.anything());
   });
+
+  it("disables the input", () => {
+    const wrapper = mount(FormInput, {
+      props: {
+        id: "price",
+        name: "price",
+        label: "Price",
+        type: "money",
+        modelValue: 350,
+        disabled: true,
+      },
+    });
+    const input = wrapper.get<HTMLInputElement>('input[type="text"]').element;
+
+    expect(input.disabled).toBe(true);
+    expect(input.value).toBe("3.50");
+  });
 });

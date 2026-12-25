@@ -132,10 +132,11 @@
             @input="(event) => handleMoneyInput(event, field)"
             type="text"
             :placeholder="placeholder"
+            :disabled="disabled"
             :autocomplete="autocomplete"
             v-money3="money.config"
             :class="[
-              'w-full bg-form-control-bg-light dark:bg-form-control-bg-dark text-form-control-text-light dark:text-form-control-text-dark placeholder-form-control-placeholder-text-light dark:placeholder-form-control-placeholder-text-dark border border-input-light dark:border-input-dark px-4 rounded-lg focus:outline-none focus:ring-2 focus:ring-primary-500 focus:border-form-control-border-focus-light dark:focus:border-form-control-border-focus-dark pl-10',
+              'w-full bg-form-control-bg-light dark:bg-form-control-bg-dark text-form-control-text-light dark:text-form-control-text-dark placeholder-form-control-placeholder-text-light dark:placeholder-form-control-placeholder-text-dark border border-input-light dark:border-input-dark px-4 rounded-lg focus:outline-none focus:ring-2 focus:ring-primary-500 focus:border-form-control-border-focus-light dark:focus:border-form-control-border-focus-dark pl-10 disabled:cursor-not-allowed',
               rightIcon || isPasswordField || type === 'money'
                 ? 'pr-10'
                 : 'pr-4',
