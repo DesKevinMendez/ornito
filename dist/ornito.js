@@ -700,7 +700,7 @@ var ye = Object.defineProperty, be = Object.getOwnPropertyDescriptor, xe = Objec
 		}
 		function r(e) {
 			let t = e;
-			t.style.height = `${t.scrollHeight}px`, t.style.overflow = "hidden", t.style.transition = "height 0.3s ease-out, opacity 0.3s ease-out", t.style.opacity = "1", requestAnimationFrame(() => {
+			t.style.height = `${t.scrollHeight}px`, t.style.overflow = "hidden", t.style.transition = "height 0.3s ease-out, opacity 0.3s ease-out", t.style.opacity = "1", t.offsetHeight, requestAnimationFrame(() => {
 				t.style.height = "0", t.style.opacity = "0";
 			});
 		}
@@ -11203,6 +11203,7 @@ var Ld = {
 	"value",
 	"onInput",
 	"placeholder",
+	"disabled",
 	"autocomplete"
 ], Qd = {
 	key: 4,
@@ -11446,9 +11447,10 @@ var Ld = {
 							onInput: (e) => v(e, a),
 							type: "text",
 							placeholder: e.placeholder,
+							disabled: e.disabled,
 							autocomplete: e.autocomplete,
 							class: C([
-								"w-full bg-form-control-bg-light dark:bg-form-control-bg-dark text-form-control-text-light dark:text-form-control-text-dark placeholder-form-control-placeholder-text-light dark:placeholder-form-control-placeholder-text-dark border border-input-light dark:border-input-dark px-4 rounded-lg focus:outline-none focus:ring-2 focus:ring-primary-500 focus:border-form-control-border-focus-light dark:focus:border-form-control-border-focus-dark pl-10",
+								"w-full bg-form-control-bg-light dark:bg-form-control-bg-dark text-form-control-text-light dark:text-form-control-text-dark placeholder-form-control-placeholder-text-light dark:placeholder-form-control-placeholder-text-dark border border-input-light dark:border-input-dark px-4 rounded-lg focus:outline-none focus:ring-2 focus:ring-primary-500 focus:border-form-control-border-focus-light dark:focus:border-form-control-border-focus-dark pl-10 disabled:cursor-not-allowed",
 								e.rightIcon || S.value || e.type === "money" ? "pr-10" : "pr-4",
 								g ? "border-danger-light dark:border-danger-dark" : "",
 								e.small ? "py-2" : "py-3"
