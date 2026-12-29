@@ -5,7 +5,7 @@
       <!-- Left Header -->
       <div class="space-y-2">
         <h1 class="text-3xl font-bold text-view-header-title-text-light dark:text-view-header-title-text-dark">{{ title }}</h1>
-        <div class="flex space-x-2 justify-start flex-col gap-3 md:gap-0 md:flex-row items-center">
+        <div class="flex flex-col items-start gap-2 md:flex-row md:items-center">
           <span class="text-view-header-subtitle-text-light dark:text-view-header-subtitle-text-dark text-sm">{{ subtitle }}</span>
           <Badge v-if="badgeText" variant="neutral" text="sm">
             {{ badgeText }}

@@ -12,7 +12,7 @@
         @click="toggle"
         :disabled="disabled"
         :class="[
-          'relative inline-flex h-6 w-11 flex-shrink-0 cursor-pointer rounded-full border-2 border-transparent transition-colors duration-200 ease-in-out focus:outline-none disabled:opacity-50 disabled:cursor-not-allowed',
+          'relative inline-flex h-6 w-11 shrink-0 cursor-pointer rounded-full border-2 border-transparent transition-colors duration-200 ease-in-out focus:outline-none disabled:opacity-50 disabled:cursor-not-allowed',
           checked
             ? 'bg-switch-input-track-bg-on-light dark:bg-switch-input-track-bg-on-dark'
             : 'bg-switch-input-track-bg-off-light dark:bg-switch-input-track-bg-off-dark',

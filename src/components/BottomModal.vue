@@ -9,7 +9,7 @@
       <div
         v-if="open"
         ref="overlayRef"
-        class="bottom-modal__overlay fixed inset-0 z-[100] flex h-dvh w-full items-end justify-center overflow-hidden text-left focus:outline-none"
+        class="bottom-modal__overlay fixed inset-0 z-100 flex h-dvh w-full items-end justify-center overflow-hidden text-left focus:outline-none"
         role="dialog"
         aria-modal="true"
         :aria-label="title || 'Bottom modal'"
@@ -21,7 +21,7 @@
           class="bottom-modal__panel relative z-10 flex w-full max-w-none flex-col overflow-hidden rounded-t-3xl bg-bottom-modal-panel-bg-light text-bottom-modal-text-light shadow-[0_-2px_8px_var(--ds-color-black-alpha-12)] dark:bg-bottom-modal-panel-bg-dark dark:text-bottom-modal-text-dark"
         >
           <header class="shrink-0">
-            <div class="flex items-start justify-between gap-4 px-6 pb-5 pt-6">
+            <div class="flex items-start justify-between gap-4 px-6 pb-4 pt-6">
               <div class="min-w-0 flex-1">
                 <h2 v-if="title" class="text-base font-medium text-bottom-modal-title-text-light dark:text-bottom-modal-title-text-dark">
                   {{ title }}
@@ -43,13 +43,13 @@
             </div>
           </header>
 
-          <div class="bottom-modal__content min-h-0 flex-1 overflow-y-auto overscroll-contain px-5 py-4">
+          <div class="bottom-modal__content min-h-0 flex-1 overflow-y-auto overscroll-contain px-6 py-4">
             <slot />
           </div>
 
           <footer
             v-if="$slots.footer"
-            class="shrink-0 px-5 py-4"
+            class="shrink-0 px-6 py-4"
             :class="props.showFooterDivider && 'border-t border-bottom-modal-divider-border-light dark:border-bottom-modal-divider-border-dark'"
           >
             <slot name="footer" />

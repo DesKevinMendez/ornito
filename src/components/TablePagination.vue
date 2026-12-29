@@ -9,12 +9,12 @@
     <div class="flex items-center space-x-2">
       <!-- Previous Button -->
       <BaseButton
-            :disabled="internalPaginationServer.current_page === 1"
+        :disabled="internalPaginationServer.current_page === 1"
         variant="outline"
         size="small"
         :icon="IconChevronLeft"
         icon-class="h-4 w-4"
-        class="px-2.5!"
+        class="size-10 p-0!"
         @click="goToPage(internalPaginationServer.current_page - 1)"
       />
 
@@ -25,7 +25,7 @@
             v-if="page !== -1"
             :variant="page === internalPaginationServer.current_page ? 'primary' : 'outline'"
             size="small"
-            class="tabular-nums"
+            class="min-w-10 px-1! tabular-nums"
             @click="goToPage(page)"
           >
             {{ page }}
@@ -41,7 +41,7 @@
         size="small"
         :icon="IconChevronRight"
         icon-class="h-4 w-4"
-        class="px-2.5!"
+        class="size-10 p-0!"
         @click="goToPage(internalPaginationServer.current_page + 1)"
       />
     </div>

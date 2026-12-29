@@ -7,6 +7,8 @@ export function useActiveIndicator(navRef: Readonly<Ref<HTMLElement | null>>) {
   const isAnimating = ref(false);
   const activeIndicatorStyle = ref({
     top: '0px',
+    left: '0px',
+    width: '0px',
     height: '0px',
     opacity: 0
   });
@@ -31,6 +33,8 @@ export function useActiveIndicator(navRef: Readonly<Ref<HTMLElement | null>>) {
       if (itemRect.height > 0) {
         activeIndicatorStyle.value = {
           top: `${itemRect.top - navRect.top}px`,
+          left: `${itemRect.left - navRect.left}px`,
+          width: `${itemRect.width}px`,
           height: `${itemRect.height}px`,
           opacity: 1
         };
@@ -42,8 +46,9 @@ export function useActiveIndicator(navRef: Readonly<Ref<HTMLElement | null>>) {
     }
   };
 
-  const trackAnimation = () => {
-    isAnimating.value = true;
+  /** Follows the active item while the groups of the menu expand or collapse. */
+  const followActiveItem = () => {
+    if (animationFrameId) cancelAnimationFrame(animationFrameId);
     const startTime = performance.now();
     const duration = 350;
 
@@ -58,6 +63,11 @@ export function useActiveIndicator(navRef: Readonly<Ref<HTMLElement | null>>) {
     animationFrameId = requestAnimationFrame(tick);
   };
 
+  const trackAnimation = () => {
+    isAnimating.value = true;
+    followActiveItem();
+  };
+
   const updateIndicator = async (retries = 3) => {
     await nextTick();
     if (!navRef.value) return;
@@ -70,6 +80,8 @@ export function useActiveIndicator(navRef: Readonly<Ref<HTMLElement | null>>) {
       if (itemRect.height > 0) {
         activeIndicatorStyle.value = {
           top: `${itemRect.top - navRect.top}px`,
+          left: `${itemRect.left - navRect.left}px`,
+          width: `${itemRect.width}px`,
           height: `${itemRect.height}px`,
           opacity: 1
         };
@@ -97,8 +109,9 @@ export function useActiveIndicator(navRef: Readonly<Ref<HTMLElement | null>>) {
     if (animationFrameId) cancelAnimationFrame(animationFrameId);
   });
 
-  watch(() => route.path, () => {
-    updateIndicator();
+  watch(() => route.path, async () => {
+    await updateIndicator();
+    followActiveItem();
   });
 
   return {

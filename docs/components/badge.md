@@ -1,6 +1,6 @@
 # Badge
 
-Small pill-shaped status label.
+Small status label with slightly rounded corners.
 
 | Prop | Type | Required | Default |
 | --- | --- | --- | --- |
@@ -21,3 +21,9 @@ Small pill-shaped status label.
 <Badge variant="success">Active</Badge>
 <Badge variant="danger" text="sm">Suspended</Badge>
 ```
+
+### Color variables
+
+| Element | Variables |
+| --- | --- |
+| Neutral variant | `--ds-color-badge-neutral-bg-{light|dark}`, `--ds-color-badge-neutral-text-{light|dark}` |

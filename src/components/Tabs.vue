@@ -116,7 +116,7 @@ const tabButtons = ref<HTMLButtonElement[]>([]);
 const indicatorBounds = ref<{ left: number; top: number; width: number; height: number } | null>(null);
 
 const tabListClasses = computed(() => ({
-  segmented: 'w-full space-x-2 rounded-lg bg-tabs-segmented-bg-light px-3 py-2 dark:bg-tabs-segmented-bg-dark',
+  segmented: 'w-full space-x-2 rounded-xl bg-tabs-segmented-bg-light px-3 py-2 dark:bg-tabs-segmented-bg-dark',
   pills: 'pill-tab-list flex-wrap items-center gap-2',
   underline: 'w-full min-w-max items-center gap-2 border-b border-muted-light dark:border-muted-dark',
 })[props.variant]);

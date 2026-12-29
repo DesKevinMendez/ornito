@@ -3,14 +3,14 @@
     <Transition name="lightbox-fade">
       <div
         v-if="open"
-        class="fixed inset-0 z-[110] flex cursor-zoom-out items-center justify-center bg-black/90 p-4 sm:p-8"
+        class="fixed inset-0 z-110 flex cursor-zoom-out items-center justify-center bg-black/90 p-4 sm:p-8"
         @click="emitClose"
       >
         <img
           v-if="src"
           :src="src"
           alt="Vista ampliada"
-          class="max-h-full max-w-full rounded-lg object-contain shadow-2xl"
+          class="max-h-full max-w-full rounded-lg object-contain"
         />
       </div>
     </Transition>

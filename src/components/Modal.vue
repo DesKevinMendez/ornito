@@ -4,13 +4,13 @@
     <dialog
       v-if="open"
       ref="dialogRef"
-      class="rutely-modal fixed inset-0 z-[100] flex items-center justify-center bg-modal-scrim-bg-light dark:bg-modal-scrim-bg-dark backdrop-blur-sm p-0 m-0 border-0 w-full h-full focus:outline-none"
+      class="rutely-modal fixed inset-0 z-100 flex items-center justify-center bg-modal-scrim-bg-light dark:bg-modal-scrim-bg-dark backdrop-blur-sm p-4 m-0 border-0 w-full h-full max-w-none max-h-none focus:outline-none"
       @close="emitClose"
       @click.self="handleBackdropClick"
       @keydown="handleKeydown"
     >
       <div
-        class="relative bg-modal-panel-bg-light dark:bg-modal-panel-bg-dark rounded-xl shadow-xl w-full p-6 transform transition-all duration-300 border border-default-light dark:border-default-dark"
+        class="relative bg-modal-panel-bg-light dark:bg-modal-panel-bg-dark rounded-xl shadow-lg w-full p-6 transform transition-all duration-300 border border-default-light dark:border-default-dark"
         :class="[sizeClass, open ? 'scale-100 opacity-100' : 'scale-95 opacity-0']"
       >
         <div >

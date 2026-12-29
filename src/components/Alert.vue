@@ -11,7 +11,7 @@
       <component
         :is="iconComponent"
         :class="[
-          'w-5 h-5 flex-shrink-0 mt-0.5',
+          'w-5 h-5 shrink-0 mt-0.5',
           typeClasses.icon
         ]"
       />

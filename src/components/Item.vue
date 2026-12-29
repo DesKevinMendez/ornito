@@ -22,12 +22,12 @@
     </span>
 
     <span class="min-w-0 flex-1">
-      <span class="block break-words text-sm font-medium text-item-title-text-light dark:text-item-title-text-dark">
+      <span class="block wrap-break-word text-sm font-medium text-item-title-text-light dark:text-item-title-text-dark">
         <slot name="title">{{ title }}</slot>
       </span>
       <span
         v-if="subtitle || $slots.subtitle"
-        class="mt-0.5 block break-words text-sm text-item-subtitle-text-light dark:text-item-subtitle-text-dark"
+        class="mt-0.5 block wrap-break-word text-sm text-item-subtitle-text-light dark:text-item-subtitle-text-dark"
       >
         <slot name="subtitle">{{ subtitle }}</slot>
       </span>

@@ -643,6 +643,14 @@
     --ds-color-profile-panel-bg-dark: var(--ds-color-neutral-800-alpha-90);
     --ds-color-profile-notification-title-text-light: var(--ds-color-neutral-900);
     --ds-color-profile-notification-title-text-dark: var(--ds-color-white);
+    --ds-color-badge-neutral-bg-light: var(--ds-color-neutral-100);
+    --ds-color-badge-neutral-bg-dark: var(--ds-color-neutral-800);
+    --ds-color-badge-neutral-text-light: var(--ds-color-neutral-700);
+    --ds-color-badge-neutral-text-dark: var(--ds-color-neutral-300);
+    --ds-color-avatar-bg-light: var(--ds-color-primary-100);
+    --ds-color-avatar-bg-dark: var(--ds-color-primary-900);
+    --ds-color-avatar-text-light: var(--ds-color-primary-800);
+    --ds-color-avatar-text-dark: var(--ds-color-primary-200);
     --ds-color-profile-avatar-bg-light: var(--ds-color-neutral-300);
     --ds-color-profile-avatar-bg-dark: var(--ds-color-neutral-600);
     --ds-color-profile-avatar-text-light: var(--ds-color-neutral-900);

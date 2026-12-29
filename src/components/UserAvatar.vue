@@ -9,7 +9,7 @@
     <div
       v-else
       :class="[
-        'w-full h-full flex items-center justify-center bg-linear-to-br from-primary-500 to-secondary-500 text-white font-semibold',
+        'w-full h-full flex items-center justify-center bg-avatar-bg-light dark:bg-avatar-bg-dark text-avatar-text-light dark:text-avatar-text-dark font-semibold',
         textSizeClass,
       ]"
     >

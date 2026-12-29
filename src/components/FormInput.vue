@@ -75,7 +75,7 @@
                   leftIcon ? 'pl-10' : 'pl-4',
                   rightIcon || isPasswordField ? 'pr-10' : 'pr-4',
                   errorMessage ? 'border-danger-light dark:border-danger-dark' : '',
-                  small ? 'py-2' : 'py-3',
+                  small ? 'h-10' : 'h-11',
                 ]"
                 :disabled="disabled"
                 :autocomplete="autocomplete"
@@ -122,7 +122,7 @@
               leftIcon ? 'pl-10' : 'pl-4',
               rightIcon || isPasswordField ? 'pr-10' : 'pr-4',
               errorMessage ? 'border-danger-light dark:border-danger-dark' : '',
-              small ? 'py-2' : 'py-3',
+              small ? 'h-10' : 'h-11',
             ]"
           />
           <input
@@ -141,7 +141,7 @@
                 ? 'pr-10'
                 : 'pr-4',
               errorMessage ? 'border-danger-light dark:border-danger-dark' : '',
-              small ? 'py-2' : 'py-3',
+              small ? 'h-10' : 'h-11',
             ]"
           />
           <!-- Left Icon -->
