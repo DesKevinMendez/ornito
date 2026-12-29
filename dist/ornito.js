@@ -593,7 +593,7 @@ var ye = Object.defineProperty, be = Object.getOwnPropertyDescriptor, xe = Objec
 				onClick: A
 			}), l("section", ct, [
 				l("header", lt, [l("div", ut, [l("div", dt, [e.title ? (j(), c("h2", ft, B(e.title), 1)) : s("", !0), e.subtitle ? (j(), c("p", pt, B(e.subtitle), 1)) : s("", !0)]), l("button", {
-					class: "shrink-0 rounded-full p-2 text-bottom-modal-close-text-light hover:bg-bottom-modal-close-bg-hover-light hover:text-bottom-modal-close-text-hover-light focus:outline-none focus-visible:ring-2 focus-visible:ring-bottom-modal-close-ring-focus-light dark:text-bottom-modal-close-text-dark dark:hover:bg-bottom-modal-close-bg-hover-dark dark:hover:text-bottom-modal-close-text-hover-dark dark:focus-visible:ring-bottom-modal-close-ring-focus-dark",
+					class: "cursor-pointer shrink-0 rounded-full p-2 text-bottom-modal-close-text-light hover:bg-bottom-modal-close-bg-hover-light hover:text-bottom-modal-close-text-hover-light focus:outline-none focus-visible:ring-2 focus-visible:ring-bottom-modal-close-ring-focus-light dark:text-bottom-modal-close-text-dark dark:hover:bg-bottom-modal-close-bg-hover-dark dark:hover:text-bottom-modal-close-text-hover-dark dark:focus-visible:ring-bottom-modal-close-ring-focus-dark",
 					type: "button",
 					"aria-label": "Close",
 					onClick: A
@@ -619,7 +619,7 @@ var ye = Object.defineProperty, be = Object.getOwnPropertyDescriptor, xe = Objec
 			_: 3
 		}, 8, ["duration"])]));
 	}
-}), [["__scopeId", "data-v-7248ef3d"]]), gt = {
+}), [["__scopeId", "data-v-1e68fc59"]]), gt = {
 	key: 0,
 	class: "px-4 pt-4"
 }, _t = { class: "flex-1 min-w-0" }, vt = {
@@ -770,7 +770,7 @@ var ye = Object.defineProperty, be = Object.getOwnPropertyDescriptor, xe = Objec
 				}, [l("div", { class: C(["relative bg-modal-panel-bg-light dark:bg-modal-panel-bg-dark rounded-xl shadow-lg w-full p-6 transform transition-all duration-300 border border-default-light dark:border-default-dark", [U(u), e.open ? "scale-100 opacity-100" : "scale-95 opacity-0"]]) }, [l("div", null, [l("div", Mt, [l("div", Nt, [e.title ? (j(), c("div", Pt, B(e.title), 1)) : s("", !0), e.subtitle ? (j(), c("div", Ft, B(e.subtitle), 1)) : s("", !0)]), l("div", It, [L(t.$slots, "headerActions", {}, void 0, !0), l("button", {
 					onClick: m,
 					"aria-label": "Cerrar",
-					class: "text-modal-close-text-light dark:text-modal-close-text-dark hover:text-modal-close-text-hover-light dark:hover:text-modal-close-text-hover-dark rounded-lg p-1 focus:outline-none focus:ring-2 focus:ring-modal-close-ring-focus-light dark:focus:ring-modal-close-ring-focus-dark",
+					class: "cursor-pointer text-modal-close-text-light dark:text-modal-close-text-dark hover:text-modal-close-text-hover-light dark:hover:text-modal-close-text-hover-dark rounded-lg p-1 focus:outline-none focus:ring-2 focus:ring-modal-close-ring-focus-light dark:focus:ring-modal-close-ring-focus-dark",
 					type: "button"
 				}, [...n[0] ||= [l("svg", {
 					xmlns: "http://www.w3.org/2000/svg",
@@ -788,7 +788,7 @@ var ye = Object.defineProperty, be = Object.getOwnPropertyDescriptor, xe = Objec
 			})]);
 		};
 	}
-}), [["__scopeId", "data-v-683dc239"]]), zt = /* @__PURE__ */ p({
+}), [["__scopeId", "data-v-b69937e7"]]), zt = /* @__PURE__ */ p({
 	__name: "DropdownAnimation",
 	setup(e) {
 		return (e, t) => (j(), o(i, {
@@ -1133,7 +1133,7 @@ var ye = Object.defineProperty, be = Object.getOwnPropertyDescriptor, xe = Objec
 								key: 0,
 								type: "button",
 								"aria-label": e.clearLabel,
-								class: "rounded text-form-control-icon-text-light dark:text-form-control-icon-text-dark hover:text-form-control-text-light dark:hover:text-form-control-text-dark focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-primary-500",
+								class: "cursor-pointer rounded text-form-control-icon-text-light dark:text-form-control-icon-text-dark hover:text-form-control-text-light dark:hover:text-form-control-text-dark focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-primary-500",
 								onMousedown: i[1] ||= oe(() => {}, ["prevent"]),
 								onClick: oe((e) => se(g), ["stop"])
 							}, [f(U(qe), { class: C(e.small ? "h-4 w-4" : "h-5 w-5") }, null, 8, ["class"])], 40, qt)) : s("", !0), (j(), o(z(U(Ne)), { class: C([
@@ -1148,7 +1148,7 @@ var ye = Object.defineProperty, be = Object.getOwnPropertyDescriptor, xe = Objec
 						}, [d(B(e.label) + " ", 1), l("button", {
 							type: "button",
 							onClick: (t) => ae(e.value, g),
-							class: "hover:text-primary-900 dark:hover:text-primary-100"
+							class: "cursor-pointer hover:text-primary-900 dark:hover:text-primary-100"
 						}, [f(U(qe), { class: "h-4 w-4" })], 8, Yt)]))), 128))])) : s("", !0),
 						f(u, null, {
 							default: q(() => [U(p) ? (j(), c("div", {
@@ -11689,10 +11689,10 @@ var Ld = {
 			})], 512);
 		};
 	}
-}), ff = { class: "flex items-center justify-between" }, pf = { class: "text-sm text-table-footer-text-light dark:text-table-footer-text-dark tabular-nums" }, mf = { class: "flex items-center space-x-2" }, hf = { class: "flex items-center space-x-1" }, gf = {
+}), ff = { class: "@container" }, pf = { class: "flex items-center justify-between gap-4" }, mf = { class: "text-sm text-table-footer-text-light dark:text-table-footer-text-dark tabular-nums" }, hf = { class: "flex items-center space-x-2" }, gf = { class: "hidden items-center space-x-1 @xl:flex" }, _f = {
 	key: 1,
 	class: "px-2 text-table-footer-text-light dark:text-table-footer-text-dark"
-}, _f = /* @__PURE__ */ p({
+}, vf = /* @__PURE__ */ p({
 	__name: "TablePagination",
 	props: { internalPaginationServer: {} },
 	emits: ["page-change"],
@@ -11712,7 +11712,7 @@ var Ld = {
 		};
 		return (t, r) => {
 			let i = $e;
-			return j(), c("div", ff, [l("div", pf, " Página " + B(e.internalPaginationServer.current_page) + " de " + B(e.internalPaginationServer.last_page), 1), l("div", mf, [
+			return j(), c("div", ff, [l("div", pf, [l("div", mf, " Página " + B(e.internalPaginationServer.current_page) + " de " + B(e.internalPaginationServer.last_page), 1), l("div", hf, [
 				f(i, {
 					disabled: e.internalPaginationServer.current_page === 1,
 					variant: "outline",
@@ -11722,7 +11722,7 @@ var Ld = {
 					class: "size-10 p-0!",
 					onClick: r[0] ||= (t) => u(e.internalPaginationServer.current_page - 1)
 				}, null, 8, ["disabled", "icon"]),
-				l("div", hf, [(j(!0), c(n, null, I(s.value, (t) => (j(), c(n, { key: t }, [t === -1 ? (j(), c("span", gf, "...")) : (j(), o(i, {
+				l("div", gf, [(j(!0), c(n, null, I(s.value, (t) => (j(), c(n, { key: t }, [t === -1 ? (j(), c("span", _f, "...")) : (j(), o(i, {
 					key: 0,
 					variant: t === e.internalPaginationServer.current_page ? "primary" : "outline",
 					size: "small",
@@ -11741,10 +11741,10 @@ var Ld = {
 					class: "size-10 p-0!",
 					onClick: r[1] ||= (t) => u(e.internalPaginationServer.current_page + 1)
 				}, null, 8, ["disabled", "icon"])
-			])]);
+			])])]);
 		};
 	}
-}), vf = { class: "bg-table-header-bg-light dark:bg-table-header-bg-dark" }, yf = {
+}), yf = { class: "bg-table-header-bg-light dark:bg-table-header-bg-dark" }, bf = {
 	key: 0,
 	style: {
 		width: "120px",
@@ -11752,7 +11752,7 @@ var Ld = {
 		"max-width": "120px"
 	},
 	class: "px-6 py-3 text-left text-xs font-medium text-table-header-text-light dark:text-table-header-text-dark uppercase tracking-wider overflow-hidden text-ellipsis"
-}, bf = /* @__PURE__ */ p({
+}, xf = /* @__PURE__ */ p({
 	__name: "TableHeader",
 	props: {
 		columns: {},
@@ -11760,7 +11760,7 @@ var Ld = {
 		actionsLabel: {}
 	},
 	setup(e) {
-		return (t, r) => (j(), c("thead", vf, [l("tr", null, [(j(!0), c(n, null, I(e.columns, (e) => (j(), c("th", {
+		return (t, r) => (j(), c("thead", yf, [l("tr", null, [(j(!0), c(n, null, I(e.columns, (e) => (j(), c("th", {
 			key: e.key,
 			style: T({
 				width: e.width ? typeof e.width == "number" ? `${e.width}px` : e.width : "auto",
@@ -11768,9 +11768,9 @@ var Ld = {
 				maxWidth: e.width ? typeof e.width == "number" ? `${e.width}px` : e.width : "none"
 			}),
 			class: "px-6 py-3 text-left text-xs font-medium text-table-header-text-light dark:text-table-header-text-dark uppercase tracking-wider overflow-hidden text-ellipsis"
-		}, B(e.label), 5))), 128)), e.showActions ? (j(), c("th", yf, B(e.actionsLabel || "Actions"), 1)) : s("", !0)])]));
+		}, B(e.label), 5))), 128)), e.showActions ? (j(), c("th", bf, B(e.actionsLabel || "Actions"), 1)) : s("", !0)])]));
 	}
-}), xf = { class: "bg-table-body-bg-light dark:bg-table-body-bg-dark divide-y divide-default-light dark:divide-default-dark animate-pulse" }, Sf = {
+}), Sf = { class: "bg-table-body-bg-light dark:bg-table-body-bg-dark divide-y divide-default-light dark:divide-default-dark animate-pulse" }, Cf = {
 	key: 0,
 	style: {
 		width: "120px",
@@ -11778,7 +11778,7 @@ var Ld = {
 		"max-width": "120px"
 	},
 	class: "px-6 py-4 whitespace-nowrap text-sm text-table-body-text-light dark:text-table-body-text-dark overflow-hidden text-ellipsis"
-}, Cf = /* @__PURE__ */ p({
+}, wf = /* @__PURE__ */ p({
 	__name: "TableSkeleton",
 	props: {
 		rows: { default: 10 },
@@ -11797,7 +11797,7 @@ var Ld = {
 			];
 			return e[Math.floor(Math.random() * e.length)];
 		};
-		return (r, i) => (j(), c("tbody", xf, [(j(!0), c(n, null, I(e.rows, (r) => (j(), c("tr", {
+		return (r, i) => (j(), c("tbody", Sf, [(j(!0), c(n, null, I(e.rows, (r) => (j(), c("tr", {
 			key: r,
 			class: "hover:bg-table-body-bg-hover-light dark:hover:bg-table-body-bg-hover-dark transition-colors duration-200"
 		}, [(j(!0), c(n, null, I(e.columns, (e, n) => (j(), c("td", {
@@ -11806,10 +11806,10 @@ var Ld = {
 		}, [l("div", {
 			class: "h-4 bg-table-skeleton-placeholder-bg-light dark:bg-table-skeleton-placeholder-bg-dark rounded",
 			style: T({ width: t() })
-		}, null, 4)]))), 128)), e.showActions ? (j(), c("td", Sf, [...i[0] ||= [l("div", { class: "h-4 bg-table-skeleton-placeholder-bg-light dark:bg-table-skeleton-placeholder-bg-dark rounded w-16" }, null, -1)]])) : s("", !0)]))), 128))]));
+		}, null, 4)]))), 128)), e.showActions ? (j(), c("td", Cf, [...i[0] ||= [l("div", { class: "h-4 bg-table-skeleton-placeholder-bg-light dark:bg-table-skeleton-placeholder-bg-dark rounded w-16" }, null, -1)]])) : s("", !0)]))), 128))]));
 	}
-}), wf = F(!1);
-function Tf() {
+}), Tf = F(!1);
+function Ef() {
 	let e = _(Vt, void 0)?.().get, t = 0, n = F(!1), r = F(null), i = F([]), a = F({
 		total: 0,
 		per_page: 0,
@@ -11819,7 +11819,7 @@ function Tf() {
 		last_page: 0
 	});
 	return {
-		refreshData: wf,
+		refreshData: Tf,
 		isLoading: n,
 		error: r,
 		internalData: i,
@@ -11848,28 +11848,28 @@ function Tf() {
 			}
 		},
 		refreshTable: () => {
-			wf.value = !0, setTimeout(() => {
-				wf.value = !1;
+			Tf.value = !0, setTimeout(() => {
+				Tf.value = !1;
 			}, 200);
 		}
 	};
 }
 //#endregion
 //#region src/components/DataTable.vue?vue&type=script&setup=true&lang.ts
-var Ef = {
+var Df = {
 	key: 0,
 	class: "mb-4 flex justify-between items-center gap-3"
-}, Df = { class: "flex items-center relative" }, Of = { class: "relative w-full max-w-64" }, kf = {
+}, Of = { class: "flex items-center relative" }, kf = { class: "relative w-full max-w-64" }, Af = {
 	key: 0,
 	"aria-hidden": "true",
 	class: "pointer-events-none absolute right-3 top-1/2 transform -translate-y-1/2"
-}, Af = {
-	key: 1,
-	class: "overflow-x-auto min-w-full"
 }, jf = {
 	key: 1,
+	class: "overflow-x-auto min-w-full"
+}, Mf = {
+	key: 1,
 	class: "bg-table-body-bg-light dark:bg-table-body-bg-dark divide-y divide-default-light dark:divide-default-dark"
-}, Mf = ["onClick"], Nf = { key: 1 }, Pf = { key: 2 }, Ff = {
+}, Nf = ["onClick"], Pf = { key: 1 }, Ff = { key: 2 }, If = {
 	key: 0,
 	style: {
 		width: "120px",
@@ -11877,19 +11877,19 @@ var Ef = {
 		"max-width": "120px"
 	},
 	class: "px-6 py-4 whitespace-nowrap text-sm text-table-body-text-light dark:text-table-body-text-dark"
-}, If = {
+}, Lf = {
 	key: 2,
 	class: "space-y-4"
-}, Lf = {
+}, Rf = {
 	key: 0,
 	class: "space-y-4"
-}, Rf = ["onClick"], zf = { class: "space-y-3" }, Bf = { class: "text-xs font-medium text-table-card-label-text-light dark:text-table-card-label-text-dark uppercase tracking-wider w-1/3" }, Vf = { class: "text-sm text-table-body-text-light dark:text-table-body-text-dark w-2/3 text-right tabular-nums" }, Hf = { key: 1 }, Uf = { key: 2 }, Wf = {
+}, zf = ["onClick"], Bf = { class: "space-y-3" }, Vf = { class: "text-xs font-medium text-table-card-label-text-light dark:text-table-card-label-text-dark uppercase tracking-wider w-1/3" }, Hf = { class: "text-sm text-table-body-text-light dark:text-table-body-text-dark w-2/3 text-right tabular-nums" }, Uf = { key: 1 }, Wf = { key: 2 }, Gf = {
 	key: 0,
 	class: "flex justify-between items-center pt-3 border-t border-default-light dark:border-default-dark"
-}, Gf = { class: "text-xs font-medium text-table-card-label-text-light dark:text-table-card-label-text-dark uppercase tracking-wider" }, Kf = { class: "flex space-x-2" }, qf = {
+}, Kf = { class: "text-xs font-medium text-table-card-label-text-light dark:text-table-card-label-text-dark uppercase tracking-wider" }, qf = { class: "flex space-x-2" }, Jf = {
 	key: 3,
 	class: "text-center py-12 text-danger-600 dark:text-danger-400"
-}, Jf = { class: "text-lg" }, Yf = { class: "bg-table-footer-bg-light text-table-footer-text-light dark:bg-table-footer-bg-dark dark:text-table-footer-text-dark" }, Xf = /* @__PURE__ */ p({
+}, Yf = { class: "text-lg" }, Xf = { class: "bg-table-footer-bg-light text-table-footer-text-light dark:bg-table-footer-bg-dark dark:text-table-footer-text-dark" }, Zf = /* @__PURE__ */ p({
 	__name: "DataTable",
 	props: {
 		columns: {},
@@ -11905,7 +11905,7 @@ var Ef = {
 	},
 	emits: ["row-selected", "pagination-loaded"],
 	setup(e, { emit: t }) {
-		let r = t, { refreshData: i, isLoading: u, error: p, internalData: m, internalPaginationServer: h, fetchData: g } = Tf(), _ = F(""), y = F(""), b = F(!1), x, S = F("10"), w = F(1), E = [
+		let r = t, { refreshData: i, isLoading: u, error: p, internalData: m, internalPaginationServer: h, fetchData: g } = Ef(), _ = F(""), y = F(""), b = F(!1), x, S = F("10"), w = F(1), E = [
 			{
 				label: "10",
 				value: "10"
@@ -11974,13 +11974,13 @@ var Ef = {
 		return (t, r) => {
 			let i = df, a = rf, m = $e, g = cf;
 			return j(), c("div", null, [
-				e.showSearch && !U(N) ? (j(), c("div", Ef, [l("div", Df, [f(i, {
+				e.showSearch && !U(N) ? (j(), c("div", Df, [l("div", Of, [f(i, {
 					modelValue: U(S),
 					"onUpdate:modelValue": r[0] ||= (e) => v(S) ? S.value = e : null,
 					items: E,
 					"trigger-small": !0,
 					class: "min-w-20"
-				}, null, 8, ["modelValue"])]), l("div", Of, [f(a, {
+				}, null, 8, ["modelValue"])]), l("div", kf, [f(a, {
 					modelValue: U(_),
 					"onUpdate:modelValue": r[1] ||= (e) => v(_) ? _.value = e : null,
 					label: "",
@@ -11994,8 +11994,8 @@ var Ef = {
 					"modelValue",
 					"placeholder",
 					"left-icon"
-				]), U(b) ? (j(), c("div", kf, [...r[2] ||= [l("div", { class: "animate-spin rounded-full h-4 w-4 border-b-2 border-primary-subtle-light dark:border-primary-subtle-dark" }, null, -1)]])) : s("", !0)])])) : s("", !0),
-				U(z) ? (j(), c("div", If, [U(u) ? (j(), c("div", Lf, [(j(), c(n, null, I(5, (e) => l("div", {
+				]), U(b) ? (j(), c("div", Af, [...r[2] ||= [l("div", { class: "animate-spin rounded-full h-4 w-4 border-b-2 border-primary-subtle-light dark:border-primary-subtle-dark" }, null, -1)]])) : s("", !0)])])) : s("", !0),
+				U(z) ? (j(), c("div", Lf, [U(u) ? (j(), c("div", Rf, [(j(), c(n, null, I(5, (e) => l("div", {
 					key: e,
 					class: "bg-table-card-skeleton-bg-light dark:bg-table-card-skeleton-bg-dark rounded-lg p-4 animate-pulse"
 				}, [...r[3] ||= [l("div", { class: "space-y-3" }, [
@@ -12006,19 +12006,19 @@ var Ef = {
 					key: i,
 					class: "bg-table-body-bg-light dark:bg-table-body-bg-dark rounded-lg p-4 border border-default-light dark:border-default-dark cursor-pointer hover:bg-table-body-bg-hover-light dark:hover:bg-table-body-bg-hover-dark transition-colors duration-200",
 					onClick: (e) => ie(r)
-				}, [l("div", zf, [(j(!0), c(n, null, I(D.columns, (e, n) => (j(), c("div", {
+				}, [l("div", Bf, [(j(!0), c(n, null, I(D.columns, (e, n) => (j(), c("div", {
 					key: e.key,
 					class: C(["flex justify-between items-start", n < D.columns.length - 1 ? "pb-3 border-b border-default-light dark:border-default-dark" : ""])
-				}, [l("span", Bf, B(e.label), 1), l("div", Vf, [e.slot ? L(t.$slots, e.slot, {
+				}, [l("span", Vf, B(e.label), 1), l("div", Hf, [e.slot ? L(t.$slots, e.slot, {
 					row: r,
 					value: re(r, e)
-				}, void 0, void 0, 0) : e.format ? (j(), c("span", Hf, B(e.format(r)), 1)) : (j(), c("span", Uf, B(re(r, e)), 1))])], 2))), 128)), U(M) ? (j(), c("div", Wf, [l("span", Gf, B(e.actionsLabel || "Actions"), 1), l("div", Kf, [L(t.$slots, "actions", { row: r })])])) : s("", !0)])], 8, Rf))), 128))])) : (j(), c("div", Af, [l("table", {
+				}, void 0, void 0, 0) : e.format ? (j(), c("span", Uf, B(e.format(r)), 1)) : (j(), c("span", Wf, B(re(r, e)), 1))])], 2))), 128)), U(M) ? (j(), c("div", Gf, [l("span", Kf, B(e.actionsLabel || "Actions"), 1), l("div", qf, [L(t.$slots, "actions", { row: r })])])) : s("", !0)])], 8, zf))), 128))])) : (j(), c("div", jf, [l("table", {
 					class: "min-w-full divide-y divide-default-light dark:divide-default-dark",
 					style: T({
 						width: U(te),
 						tableLayout: U(W) ? "fixed" : "auto"
 					})
-				}, [f(bf, {
+				}, [f(xf, {
 					columns: D.columns,
 					"show-actions": U(M),
 					"actions-label": e.actionsLabel
@@ -12026,12 +12026,12 @@ var Ef = {
 					"columns",
 					"show-actions",
 					"actions-label"
-				]), U(u) ? (j(), o(Cf, {
+				]), U(u) ? (j(), o(wf, {
 					key: 0,
 					rows: 10,
 					columns: D.columns,
 					"show-actions": U(M)
-				}, null, 8, ["columns", "show-actions"])) : (j(), c("tbody", jf, [(j(!0), c(n, null, I(U(P), (e, r) => (j(), c("tr", {
+				}, null, 8, ["columns", "show-actions"])) : (j(), c("tbody", Mf, [(j(!0), c(n, null, I(U(P), (e, r) => (j(), c("tr", {
 					key: r,
 					class: "hover:bg-table-body-bg-hover-light dark:hover:bg-table-body-bg-hover-dark transition-colors duration-200 cursor-pointer",
 					onClick: (t) => ie(e)
@@ -12046,8 +12046,8 @@ var Ef = {
 				}, [n.slot ? L(t.$slots, n.slot, {
 					row: e,
 					value: re(e, n)
-				}, void 0, void 0, 0) : n.format ? (j(), c("span", Nf, B(n.format(e)), 1)) : (j(), c("span", Pf, B(re(e, n)), 1))], 4))), 128)), U(M) ? (j(), c("td", Ff, [L(t.$slots, "actions", { row: e })])) : s("", !0)], 8, Mf))), 128))]))], 4)])),
-				U(p) ? (j(), c("div", qf, [l("p", Jf, B(U(p)), 1), f(m, {
+				}, void 0, void 0, 0) : n.format ? (j(), c("span", Pf, B(n.format(e)), 1)) : (j(), c("span", Ff, B(re(e, n)), 1))], 4))), 128)), U(M) ? (j(), c("td", If, [L(t.$slots, "actions", { row: e })])) : s("", !0)], 8, Nf))), 128))]))], 4)])),
+				U(p) ? (j(), c("div", Jf, [l("p", Yf, B(U(p)), 1), f(m, {
 					onClick: G,
 					class: "mt-4",
 					variant: "secondary",
@@ -12056,10 +12056,10 @@ var Ef = {
 					default: q(() => [...r[4] ||= [d(" Reintentar ", -1)]]),
 					_: 1
 				})])) : s("", !0),
-				l("div", Yf, [f(g, {
+				l("div", Xf, [f(g, {
 					"internal-pagination-server": U(R),
 					"total-items": U(P).length
-				}, null, 8, ["internal-pagination-server", "total-items"]), U(N) ? s("", !0) : (j(), o(_f, {
+				}, null, 8, ["internal-pagination-server", "total-items"]), U(N) ? s("", !0) : (j(), o(vf, {
 					key: 0,
 					"internal-pagination-server": U(h),
 					onPageChange: H
@@ -12067,7 +12067,7 @@ var Ef = {
 			]);
 		};
 	}
-}), Zf = ["onClick"], Qf = /* @__PURE__ */ p({
+}), Qf = ["onClick"], $f = /* @__PURE__ */ p({
 	__name: "DropdownMenu",
 	props: {
 		items: {},
@@ -12147,26 +12147,26 @@ var Ef = {
 				}, [e.icon ? (j(), o(z(e.icon), {
 					key: 0,
 					class: "h-4 w-4"
-				})) : s("", !0), l("span", null, B(e.label), 1)], 10, Zf))), 128))], 4)) : s("", !0)]),
+				})) : s("", !0), l("span", null, B(e.label), 1)], 10, Qf))), 128))], 4)) : s("", !0)]),
 				_: 1
 			})]))], 2);
 		};
 	}
-}), $f = ["for"], ep = { class: "relative" }, tp = [
+}), ep = ["for"], tp = { class: "relative" }, np = [
 	"id",
 	"name",
 	"onChange",
 	"onBlur",
 	"value"
-], np = {
+], rp = {
 	key: 0,
 	value: "",
 	class: "bg-form-select-placeholder-bg-light dark:bg-form-select-placeholder-bg-dark text-form-select-placeholder-text-light dark:text-form-select-placeholder-text-dark",
 	disabled: ""
-}, rp = ["value", "selected"], ip = { class: "absolute inset-y-0 right-0 pr-3 flex items-center pointer-events-none" }, ap = {
+}, ip = ["value", "selected"], ap = { class: "absolute inset-y-0 right-0 pr-3 flex items-center pointer-events-none" }, op = {
 	key: 0,
 	class: "absolute inset-y-0 left-0 pl-3 flex items-center pointer-events-none"
-}, op = /* @__PURE__ */ p({
+}, sp = /* @__PURE__ */ p({
 	__name: "FormSelect",
 	props: /*@__PURE__*/ b({
 		label: {},
@@ -12192,14 +12192,14 @@ var Ef = {
 				key: 0,
 				for: e.id,
 				class: "block text-sm font-medium text-form-label-text-light dark:text-form-label-text-dark mb-2"
-			}, B(e.label), 9, $f)) : s("", !0),
+			}, B(e.label), 9, ep)) : s("", !0),
 			f(U(ue), {
 				name: e.name,
 				rules: e.rules,
 				modelValue: i.value,
 				"onUpdate:modelValue": u[0] ||= (e) => i.value = e
 			}, {
-				default: q(({ field: t, value: i, errorMessage: u, handleChange: d }) => [l("div", ep, [
+				default: q(({ field: t, value: i, errorMessage: u, handleChange: d }) => [l("div", tp, [
 					l("select", {
 						id: e.id,
 						name: t.name,
@@ -12213,14 +12213,14 @@ var Ef = {
 							u ? "border-danger-light dark:border-danger-dark" : "",
 							e.small ? "h-10" : "h-11"
 						])
-					}, [U(r) ? (j(), c("option", np, B(U(r)), 1)) : s("", !0), (j(!0), c(n, null, I(e.options, (e) => (j(), c("option", {
+					}, [U(r) ? (j(), c("option", rp, B(U(r)), 1)) : s("", !0), (j(!0), c(n, null, I(e.options, (e) => (j(), c("option", {
 						key: e.value,
 						value: e.value,
 						selected: i != null && String(i) === String(e.value),
 						class: "bg-form-control-bg-light dark:bg-form-control-bg-dark text-form-control-text-light dark:text-form-control-text-dark"
-					}, B(e.label), 9, rp))), 128))], 42, tp),
-					l("div", ip, [f(U(Ne), { class: C([e.small ? "h-4 w-4" : "h-5 w-5", "text-form-control-icon-text-light dark:text-form-control-icon-text-dark"]) }, null, 8, ["class"])]),
-					e.leftIcon ? (j(), c("div", ap, [(j(), o(z(e.leftIcon), { class: C([e.small ? "h-4 w-4" : "h-5 w-5", "text-form-control-icon-text-light dark:text-form-control-icon-text-dark"]) }, null, 8, ["class"]))])) : s("", !0)
+					}, B(e.label), 9, ip))), 128))], 42, np),
+					l("div", ap, [f(U(Ne), { class: C([e.small ? "h-4 w-4" : "h-5 w-5", "text-form-control-icon-text-light dark:text-form-control-icon-text-dark"]) }, null, 8, ["class"])]),
+					e.leftIcon ? (j(), c("div", op, [(j(), o(z(e.leftIcon), { class: C([e.small ? "h-4 w-4" : "h-5 w-5", "text-form-control-icon-text-light dark:text-form-control-icon-text-dark"]) }, null, 8, ["class"]))])) : s("", !0)
 				])]),
 				_: 1
 			}, 8, [
@@ -12234,14 +12234,14 @@ var Ef = {
 			}, null, 8, ["name"])
 		]));
 	}
-}), sp = ["for"], cp = { class: "relative" }, lp = [
+}), cp = ["for"], lp = { class: "relative" }, up = [
 	"id",
 	"value",
 	"onInput",
 	"placeholder",
 	"rows",
 	"maxlength"
-], up = { class: "mt-1 flex items-start justify-between gap-2" }, dp = /* @__PURE__ */ p({
+], dp = { class: "mt-1 flex items-start justify-between gap-2" }, fp = /* @__PURE__ */ p({
 	__name: "FormTextarea",
 	props: /*@__PURE__*/ b({
 		label: {},
@@ -12263,11 +12263,11 @@ var Ef = {
 			key: 0,
 			for: e.id,
 			class: "block text-sm font-medium text-form-label-text-light dark:text-form-label-text-dark mb-2"
-		}, B(e.label), 9, sp)) : s("", !0), f(U(ue), {
+		}, B(e.label), 9, cp)) : s("", !0), f(U(ue), {
 			name: e.name,
 			rules: e.rules
 		}, {
-			default: q(({ field: r, errorMessage: i }) => [l("div", null, [l("div", cp, [l("textarea", x({ id: e.id }, r, {
+			default: q(({ field: r, errorMessage: i }) => [l("div", null, [l("div", lp, [l("textarea", x({ id: e.id }, r, {
 				value: t.value,
 				onInput: (e) => {
 					r.onChange(e), t.value = e.target.value;
@@ -12280,7 +12280,7 @@ var Ef = {
 					i ? "border-danger-light dark:border-danger-dark" : "",
 					e.small ? "py-2" : "py-2.5"
 				]
-			}), null, 16, lp)]), l("div", up, [f(U(le), {
+			}), null, 16, up)]), l("div", dp, [f(U(le), {
 				name: e.name,
 				class: "text-sm text-danger-600 dark:text-danger-400"
 			}, null, 8, ["name"]), e.maxLength ? (j(), c("span", {
@@ -12290,7 +12290,7 @@ var Ef = {
 			_: 1
 		}, 8, ["name", "rules"])]));
 	}
-}), fp = { class: "inline-flex items-center justify-center w-4 h-4 rounded-full bg-help-tooltip-trigger-bg-light dark:bg-help-tooltip-trigger-bg-dark text-help-tooltip-trigger-text-light dark:text-help-tooltip-trigger-text-dark text-[10px] font-bold cursor-help leading-none" }, pp = /* @__PURE__ */ p({
+}), pp = { class: "inline-flex items-center justify-center w-4 h-4 rounded-full bg-help-tooltip-trigger-bg-light dark:bg-help-tooltip-trigger-bg-dark text-help-tooltip-trigger-text-light dark:text-help-tooltip-trigger-text-dark text-[10px] font-bold cursor-help leading-none" }, mp = /* @__PURE__ */ p({
 	__name: "HelpTooltip",
 	props: {
 		tooltip: {},
@@ -12307,7 +12307,7 @@ var Ef = {
 			ref: t,
 			class: "relative group",
 			onMouseenter: a
-		}, [l("span", fp, [e.icon ? (j(), o(z(e.icon), {
+		}, [l("span", pp, [e.icon ? (j(), o(z(e.icon), {
 			key: 0,
 			class: "size-3",
 			"aria-hidden": "true",
@@ -12319,7 +12319,7 @@ var Ef = {
 			style: T({ transform: `translateX(calc(-50% + ${U(i)}px))` })
 		}, [d(B(e.tooltip) + " ", 1), u[0] ||= l("div", { class: "absolute top-full left-1/2 -translate-x-1/2 border-4 border-transparent border-t-help-tooltip-panel-bg-light dark:border-t-help-tooltip-panel-bg-dark" }, null, -1)], 4)], 544));
 	}
-}), mp = /* @__PURE__ */ p({
+}), hp = /* @__PURE__ */ p({
 	__name: "IconButton",
 	props: {
 		icon: {},
@@ -12373,7 +12373,7 @@ var Ef = {
 			_: 3
 		}, 8, ["to", "class"]));
 	}
-}), hp = ["src"], gp = /*#__PURE__*/ Ye(/* @__PURE__ */ p({
+}), gp = ["src"], _p = /*#__PURE__*/ Ye(/* @__PURE__ */ p({
 	__name: "ImageLightbox",
 	props: {
 		open: { type: Boolean },
@@ -12402,11 +12402,11 @@ var Ef = {
 				src: e.src,
 				alt: "Vista ampliada",
 				class: "max-h-full max-w-full rounded-lg object-contain"
-			}, null, 8, hp)) : s("", !0)])) : s("", !0)]),
+			}, null, 8, gp)) : s("", !0)])) : s("", !0)]),
 			_: 1
 		})]));
 	}
-}), [["__scopeId", "data-v-490cdd34"]]), _p = { class: "text-base font-medium text-info-item-label-text-light dark:text-info-item-label-text-dark block mb-1" }, vp = { class: "text-info-item-value-text-light dark:text-info-item-value-text-dark text-base w-fit" }, yp = /* @__PURE__ */ p({
+}), [["__scopeId", "data-v-490cdd34"]]), vp = { class: "text-base font-medium text-info-item-label-text-light dark:text-info-item-label-text-dark block mb-1" }, yp = { class: "text-info-item-value-text-light dark:text-info-item-value-text-dark text-base w-fit" }, bp = /* @__PURE__ */ p({
 	__name: "InfoItem",
 	props: {
 		label: {},
@@ -12417,18 +12417,18 @@ var Ef = {
 	},
 	setup(e) {
 		let t = e, n = a(() => t.column ? "" : "flex items-center space-x-2");
-		return (t, r) => (j(), c("div", { class: C(U(n)) }, [l("span", _p, B(e.label), 1), l("div", vp, [L(t.$slots, "default")])], 2));
+		return (t, r) => (j(), c("div", { class: C(U(n)) }, [l("span", vp, B(e.label), 1), l("div", yp, [L(t.$slots, "default")])], 2));
 	}
-}), bp = {
+}), xp = {
 	key: 0,
 	class: "h-12 w-12 shrink-0 overflow-hidden rounded-full"
-}, xp = ["src", "alt"], Sp = { class: "min-w-0 flex-1" }, Cp = { class: "block wrap-break-word text-sm font-medium text-item-title-text-light dark:text-item-title-text-dark" }, wp = {
+}, Sp = ["src", "alt"], Cp = { class: "min-w-0 flex-1" }, wp = { class: "block wrap-break-word text-sm font-medium text-item-title-text-light dark:text-item-title-text-dark" }, Tp = {
 	key: 0,
 	class: "mt-0.5 block wrap-break-word text-sm text-item-subtitle-text-light dark:text-item-subtitle-text-dark"
-}, Tp = {
+}, Ep = {
 	key: 1,
 	class: "flex shrink-0 items-center justify-center text-item-icon-text-light dark:text-item-icon-text-dark"
-}, Ep = /* @__PURE__ */ p({
+}, Dp = /* @__PURE__ */ p({
 	__name: "Item",
 	props: {
 		title: {},
@@ -12467,13 +12467,13 @@ var Ef = {
 			onClick: r
 		}, {
 			default: q(() => [
-				e.image || t.$slots.image ? (j(), c("span", bp, [L(t.$slots, "image", {}, () => [l("img", {
+				e.image || t.$slots.image ? (j(), c("span", xp, [L(t.$slots, "image", {}, () => [l("img", {
 					src: e.image,
 					alt: e.imageAlt,
 					class: "h-full w-full object-cover"
-				}, null, 8, xp)])])) : s("", !0),
-				l("span", Sp, [l("span", Cp, [L(t.$slots, "title", {}, () => [d(B(e.title), 1)])]), e.subtitle || t.$slots.subtitle ? (j(), c("span", wp, [L(t.$slots, "subtitle", {}, () => [d(B(e.subtitle), 1)])])) : s("", !0)]),
-				e.icon || t.$slots.icon ? (j(), c("span", Tp, [L(t.$slots, "icon", {}, () => [(j(), o(z(e.icon), {
+				}, null, 8, Sp)])])) : s("", !0),
+				l("span", Cp, [l("span", wp, [L(t.$slots, "title", {}, () => [d(B(e.title), 1)])]), e.subtitle || t.$slots.subtitle ? (j(), c("span", Tp, [L(t.$slots, "subtitle", {}, () => [d(B(e.subtitle), 1)])])) : s("", !0)]),
+				e.icon || t.$slots.icon ? (j(), c("span", Ep, [L(t.$slots, "icon", {}, () => [(j(), o(z(e.icon), {
 					class: "h-5 w-5",
 					"aria-hidden": "true",
 					focusable: "false"
@@ -12486,7 +12486,7 @@ var Ef = {
 			"class"
 		]));
 	}
-}), Dp = ["aria-busy", "tabindex"], Op = /* @__PURE__ */ p({
+}), Op = ["aria-busy", "tabindex"], kp = /* @__PURE__ */ p({
 	__name: "List",
 	props: {
 		border: {
@@ -12550,24 +12550,24 @@ var Ef = {
 			}]),
 			"aria-busy": e.pagination ? e.loading : void 0,
 			tabindex: e.pagination ? 0 : void 0
-		}, [L(t.$slots, "default")], 10, Dp));
+		}, [L(t.$slots, "default")], 10, Op));
 	}
-}), kp = { class: "bg-navbar-bg-light border-b-2 border-default-light dark:border-default-dark dark:bg-navbar-bg-dark px-6 h-20 flex items-center" }, Ap = { class: "flex items-center justify-between w-full" }, jp = { class: "flex gap-4" }, Mp = { class: "flex items-center lg:hidden" }, Np = { class: "flex items-center space-x-4" }, Pp = /* @__PURE__ */ p({
+}), Ap = { class: "bg-navbar-bg-light border-b-2 border-default-light dark:border-default-dark dark:bg-navbar-bg-dark px-6 h-20 flex items-center" }, jp = { class: "flex items-center justify-between w-full" }, Mp = { class: "flex gap-4" }, Np = { class: "flex items-center lg:hidden" }, Pp = { class: "flex items-center space-x-4" }, Fp = /* @__PURE__ */ p({
 	__name: "Navbar",
 	emits: ["toggle-mobile-sidebar"],
 	setup(e) {
-		return (e, t) => (j(), c("nav", kp, [l("div", Ap, [l("div", jp, [l("div", Mp, [l("button", {
+		return (e, t) => (j(), c("nav", Ap, [l("div", jp, [l("div", Mp, [l("div", Np, [l("button", {
 			onClick: t[0] ||= (t) => e.$emit("toggle-mobile-sidebar"),
-			class: "w-10 h-10 bg-navbar-mobile-menu-bg-light hover:bg-navbar-mobile-menu-bg-hover-light dark:bg-navbar-mobile-menu-bg-dark dark:hover:bg-navbar-mobile-menu-bg-hover-dark rounded-lg flex items-center justify-center transition-colors"
-		}, [f(U(He), { class: "w-5 h-5 text-navbar-mobile-menu-icon-text-light dark:text-navbar-mobile-menu-icon-text-dark" })])])]), l("div", Np, [L(e.$slots, "right")])])]));
+			class: "cursor-pointer w-10 h-10 bg-navbar-mobile-menu-bg-light hover:bg-navbar-mobile-menu-bg-hover-light dark:bg-navbar-mobile-menu-bg-dark dark:hover:bg-navbar-mobile-menu-bg-hover-dark rounded-lg flex items-center justify-center transition-colors"
+		}, [f(U(He), { class: "w-5 h-5 text-navbar-mobile-menu-icon-text-light dark:text-navbar-mobile-menu-icon-text-dark" })])])]), l("div", Pp, [L(e.$slots, "right")])])]));
 	}
-}), Fp = ["for"], Ip = [
+}), Ip = ["for"], Lp = [
 	"id",
 	"name",
 	"value",
 	"checked",
 	"disabled"
-], Lp = { class: "text-sm font-medium" }, Rp = /* @__PURE__ */ p({
+], Rp = { class: "text-sm font-medium" }, zp = /* @__PURE__ */ p({
 	__name: "RadioButton",
 	props: /*@__PURE__*/ b({
 		id: {},
@@ -12604,9 +12604,9 @@ var Ef = {
 			disabled: e.disabled,
 			onChange: r,
 			class: "h-5 w-5 shrink-0 accent-radio-button-control-bg-light focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-radio-button-control-ring-focus-light focus-visible:ring-offset-2 focus-visible:ring-offset-radio-button-control-ring-offset-focus-light dark:accent-radio-button-control-bg-dark dark:focus-visible:ring-radio-button-control-ring-focus-dark dark:focus-visible:ring-offset-radio-button-control-ring-offset-focus-dark"
-		}, null, 40, Ip), l("span", Lp, B(e.label), 1)], 10, Fp));
+		}, null, 40, Lp), l("span", Rp, B(e.label), 1)], 10, Ip));
 	}
-}), zp = (e, t, n, r = !1) => {
+}), Bp = (e, t, n, r = !1) => {
 	if (!n) return r ? e === t || e.startsWith(`${t}/`) : e === t;
 	if ("starts_with" in n) return e.startsWith(n.starts_with);
 	if ("ends_with" in n) return e.endsWith(n.ends_with);
@@ -12617,7 +12617,7 @@ var Ef = {
 		return !1;
 	}
 	return !1;
-}, Bp = /* @__PURE__ */ p({
+}, Vp = /* @__PURE__ */ p({
 	__name: "SidebarItem",
 	props: {
 		to: {},
@@ -12648,7 +12648,7 @@ var Ef = {
 		}
 	},
 	setup(e) {
-		let t = e, n = ce(), r = a(() => zp(n.path, t.to, t.active));
+		let t = e, n = ce(), r = a(() => Bp(n.path, t.to, t.active));
 		return (t, n) => {
 			let i = R("RouterLink");
 			return j(), o(i, {
@@ -12675,21 +12675,21 @@ var Ef = {
 			]);
 		};
 	}
-}), Vp = ge("sidebarCollapsed", !1);
-function Hp() {
+}), Hp = ge("sidebarCollapsed", !1);
+function Up() {
 	return {
-		isCollapsed: Vp,
+		isCollapsed: Hp,
 		toggleCollapse: () => {
-			Vp.value = !Vp.value;
+			Hp.value = !Hp.value;
 		},
 		expand: () => {
-			Vp.value = !1;
+			Hp.value = !1;
 		}
 	};
 }
 //#endregion
 //#region src/composables/useActiveIndicator.ts
-function Up(e) {
+function Wp(e) {
 	let t = ce(), n = F(!1), r = F(!1), i = F({
 		top: "0px",
 		left: "0px",
@@ -12764,14 +12764,14 @@ function Up(e) {
 }
 //#endregion
 //#region src/components/Sidebar/SidebarList.vue?vue&type=script&setup=true&lang.ts
-var Wp = { class: "space-y-0.5 relative" }, Gp = ["onClick"], Kp = { class: "overflow-hidden" }, qp = { class: "pl-6 space-y-0.5 pt-1 pb-1" }, Jp = /* @__PURE__ */ p({
+var Gp = { class: "space-y-0.5 relative" }, Kp = ["onClick"], qp = { class: "overflow-hidden" }, Jp = { class: "pl-6 space-y-0.5 pt-1 pb-1" }, Yp = /* @__PURE__ */ p({
 	__name: "SidebarList",
 	props: {
 		isCollapsed: { type: Boolean },
 		menuItems: {}
 	},
 	setup(e) {
-		let t = e, r = ce(), { expand: i } = Hp(), a = G("navRef"), { isInitialized: s, isAnimating: u, activeIndicatorStyle: d, trackAnimation: p } = Up(a), m = F(/* @__PURE__ */ new Set()), h = F(/* @__PURE__ */ new Set()), g = (e) => (e.active ? zp(r.path, e.route, e.active) : !1) || (e.children?.some((e) => zp(r.path, e.route, e.active, !0)) ?? !1), _ = (e) => h.value.has(e.route) ? !1 : m.value.has(e.route) || g(e), v = (e) => {
+		let t = e, r = ce(), { expand: i } = Up(), a = G("navRef"), { isInitialized: s, isAnimating: u, activeIndicatorStyle: d, trackAnimation: p } = Wp(a), m = F(/* @__PURE__ */ new Set()), h = F(/* @__PURE__ */ new Set()), g = (e) => (e.active ? Bp(r.path, e.route, e.active) : !1) || (e.children?.some((e) => Bp(r.path, e.route, e.active, !0)) ?? !1), _ = (e) => h.value.has(e.route) ? !1 : m.value.has(e.route) || g(e), v = (e) => {
 			if (t.isCollapsed) {
 				i(), m.value.add(e), h.value.delete(e), p();
 				return;
@@ -12783,7 +12783,7 @@ var Wp = { class: "space-y-0.5 relative" }, Gp = ["onClick"], Kp = { class: "ove
 		}), K(() => t.isCollapsed, () => {
 			p();
 		}), (r, i) => {
-			let p = Bp;
+			let p = Vp;
 			return j(), c("nav", {
 				ref_key: "navRef",
 				ref: a,
@@ -12797,10 +12797,10 @@ var Wp = { class: "space-y-0.5 relative" }, Gp = ["onClick"], Kp = { class: "ove
 					height: U(d).height,
 					opacity: U(d).opacity
 				})
-			}, null, 6), l("ul", Wp, [(j(!0), c(n, null, I(t.menuItems, (t) => (j(), c("li", { key: t.route }, [t.children?.length ? (j(), c(n, { key: 0 }, [l("button", {
-				class: C(["group relative flex items-center py-2.5 px-3 rounded-xl w-full transition-all duration-200 outline-none", [e.isCollapsed ? "justify-center" : "gap-3", g(t) ? e.isCollapsed ? "bg-sidebar-tab-bg-active-light text-sidebar-tab-text-active-light dark:bg-sidebar-tab-bg-active-dark dark:text-sidebar-tab-text-active-dark" : "text-sidebar-tab-group-text-active-light dark:text-sidebar-tab-group-text-active-dark" : "text-sidebar-tab-text-inactive-light hover:bg-sidebar-tab-bg-hover-light dark:text-sidebar-tab-text-inactive-dark dark:hover:bg-sidebar-tab-bg-hover-dark"]]),
+			}, null, 6), l("ul", Gp, [(j(!0), c(n, null, I(t.menuItems, (t) => (j(), c("li", { key: t.route }, [t.children?.length ? (j(), c(n, { key: 0 }, [l("button", {
+				class: C(["cursor-pointer group relative flex items-center py-2.5 px-3 rounded-xl w-full transition-all duration-200 outline-none", [e.isCollapsed ? "justify-center" : "gap-3", g(t) ? e.isCollapsed ? "bg-sidebar-tab-bg-active-light text-sidebar-tab-text-active-light dark:bg-sidebar-tab-bg-active-dark dark:text-sidebar-tab-text-active-dark" : "text-sidebar-tab-group-text-active-light dark:text-sidebar-tab-group-text-active-dark" : "text-sidebar-tab-text-inactive-light hover:bg-sidebar-tab-bg-hover-light dark:text-sidebar-tab-text-inactive-dark dark:hover:bg-sidebar-tab-bg-hover-dark"]]),
 				onClick: (e) => v(t.route)
-			}, [(j(), o(z(t.icon), { class: C(["w-5 h-5 shrink-0 transition-colors duration-200", [g(t) ? e.isCollapsed ? "text-sidebar-tab-text-active-light dark:text-sidebar-tab-text-active-dark" : "text-sidebar-tab-group-text-active-light dark:text-sidebar-tab-group-text-active-dark" : "text-sidebar-tab-icon-text-light group-hover:text-sidebar-tab-icon-text-hover-light dark:text-sidebar-tab-icon-text-dark dark:group-hover:text-sidebar-tab-icon-text-hover-dark"]]) }, null, 8, ["class"])), l("div", { class: C(["overflow-hidden transition-all duration-300 flex items-center justify-between", e.isCollapsed ? "w-0" : "w-48 flex-1"]) }, [l("span", { class: C([g(t) ? "font-medium" : "font-normal", "whitespace-nowrap"]) }, B(t.name), 3), f(U(Ne), { class: C(["w-4 h-4 shrink-0 transition-transform duration-300 ease-in-out", _(t) ? "rotate-180" : ""]) }, null, 8, ["class"])], 2)], 10, Gp), l("div", { class: C(["grid transition-all duration-300 ease-in-out", _(t) && !e.isCollapsed ? "grid-rows-[1fr]" : "grid-rows-[0fr]"]) }, [l("div", Kp, [l("ul", qp, [(j(!0), c(n, null, I(t.children, (t) => (j(), c("li", { key: t.route }, [f(p, {
+			}, [(j(), o(z(t.icon), { class: C(["w-5 h-5 shrink-0 transition-colors duration-200", [g(t) ? e.isCollapsed ? "text-sidebar-tab-text-active-light dark:text-sidebar-tab-text-active-dark" : "text-sidebar-tab-group-text-active-light dark:text-sidebar-tab-group-text-active-dark" : "text-sidebar-tab-icon-text-light group-hover:text-sidebar-tab-icon-text-hover-light dark:text-sidebar-tab-icon-text-dark dark:group-hover:text-sidebar-tab-icon-text-hover-dark"]]) }, null, 8, ["class"])), l("div", { class: C(["overflow-hidden transition-all duration-300 flex items-center justify-between", e.isCollapsed ? "w-0" : "w-48 flex-1"]) }, [l("span", { class: C([g(t) ? "font-medium" : "font-normal", "whitespace-nowrap"]) }, B(t.name), 3), f(U(Ne), { class: C(["w-4 h-4 shrink-0 transition-transform duration-300 ease-in-out", _(t) ? "rotate-180" : ""]) }, null, 8, ["class"])], 2)], 10, Kp), l("div", { class: C(["grid transition-all duration-300 ease-in-out", _(t) && !e.isCollapsed ? "grid-rows-[1fr]" : "grid-rows-[0fr]"]) }, [l("div", qp, [l("ul", Jp, [(j(!0), c(n, null, I(t.children, (t) => (j(), c("li", { key: t.route }, [f(p, {
 				to: t.route,
 				name: t.name,
 				icon: t.icon,
@@ -12830,35 +12830,35 @@ var Wp = { class: "space-y-0.5 relative" }, Gp = ["onClick"], Kp = { class: "ove
 			]))]))), 128))])], 512);
 		};
 	}
-}), Yp = F(!1), Xp = F(!1), Zp = F(!1);
-function Qp() {
+}), Xp = F(!1), Zp = F(!1), Qp = F(!1);
+function $p() {
 	let e = () => {
 		let e = window.innerWidth;
-		Yp.value = e < 1024, Xp.value = e >= 768 && e < 1024, Zp.value = e >= 1024;
+		Xp.value = e < 1024, Zp.value = e >= 768 && e < 1024, Qp.value = e >= 1024;
 	};
 	return O(() => {
 		e(), window.addEventListener("resize", e);
 	}), A(() => {
 		window.removeEventListener("resize", e);
 	}), {
-		isMobile: Yp,
-		isTablet: Xp,
-		isDesktop: Zp,
+		isMobile: Xp,
+		isTablet: Zp,
+		isDesktop: Qp,
 		checkScreenSize: e
 	};
 }
 //#endregion
 //#region src/components/Sidebar.vue?vue&type=script&setup=true&lang.ts
-var $p = { class: "p-4 border-b-2 border-default-light dark:border-default-dark h-20 flex items-center" }, em = {
+var em = { class: "p-4 border-b-2 border-default-light dark:border-default-dark h-20 flex items-center" }, tm = {
 	key: 0,
 	class: "flex items-center space-x-2"
-}, tm = { class: "w-8 h-8" }, nm = ["src", "alt"], rm = { class: "overflow-hidden transition-all duration-300 w-auto" }, im = { class: "text-lg font-semibold whitespace-nowrap text-sidebar-title-text-light dark:text-sidebar-title-text-dark" }, am = { class: "text-sm whitespace-nowrap text-sidebar-subtitle-text-light dark:text-sidebar-subtitle-text-dark" }, om = { class: "flex-1 overflow-y-auto" }, sm = {
+}, nm = { class: "w-8 h-8" }, rm = ["src", "alt"], im = { class: "overflow-hidden transition-all duration-300 w-auto" }, am = { class: "text-lg font-semibold whitespace-nowrap text-sidebar-title-text-light dark:text-sidebar-title-text-dark" }, om = { class: "text-sm whitespace-nowrap text-sidebar-subtitle-text-light dark:text-sidebar-subtitle-text-dark" }, sm = { class: "flex-1 overflow-y-auto" }, cm = {
 	key: 0,
 	class: "px-4 pb-1 text-left text-[10px] text-sidebar-version-text-light dark:text-sidebar-version-text-dark"
-}, cm = { class: "p-4 space-y-2 border-t-2 border-default-light dark:border-default-dark" }, lm = {
+}, lm = { class: "p-4 space-y-2 border-t-2 border-default-light dark:border-default-dark" }, um = {
 	key: 0,
 	class: "text-sm text-sidebar-theme-toggle-content-text-light dark:text-sidebar-theme-toggle-content-text-dark whitespace-nowrap"
-}, um = /* @__PURE__ */ p({
+}, dm = /* @__PURE__ */ p({
 	__name: "Sidebar",
 	props: {
 		isCollapsed: { type: Boolean },
@@ -12874,45 +12874,45 @@ var $p = { class: "p-4 border-b-2 border-default-light dark:border-default-dark 
 			m("toggle-collapse");
 		};
 		return (e, t) => {
-			let a = Jp;
+			let a = Yp;
 			return j(), c("aside", { class: C(["h-screen flex flex-col border-r-2 transition-all duration-300 bg-sidebar-bg-light dark:bg-sidebar-bg-dark text-sidebar-title-text-light dark:text-sidebar-title-text-dark border-default-light dark:border-default-dark", v.value]) }, [
-				l("div", $p, [l("div", { class: C(["flex items-center w-full", n.isCollapsed ? "justify-center" : "justify-between"]) }, [n.isCollapsed ? s("", !0) : (j(), c("div", em, [l("div", tm, [l("img", {
+				l("div", em, [l("div", { class: C(["flex items-center w-full", n.isCollapsed ? "justify-center" : "justify-between"]) }, [n.isCollapsed ? s("", !0) : (j(), c("div", tm, [l("div", nm, [l("img", {
 					src: U(r),
 					alt: U(i),
 					class: "w-full h-full object-contain"
-				}, null, 8, nm)]), l("div", rm, [l("h1", im, B(U(i)), 1), l("p", am, B(U(u)), 1)])])), U(Yp) ? (j(), c("button", {
+				}, null, 8, rm)]), l("div", im, [l("h1", am, B(U(i)), 1), l("p", om, B(U(u)), 1)])])), U(Xp) ? (j(), c("button", {
 					key: 1,
 					onClick: t[0] ||= (t) => e.$emit("close"),
-					class: "w-8 h-8 rounded-lg flex items-center justify-center transition-colors shrink-0 bg-sidebar-collapse-bg-light hover:bg-sidebar-collapse-bg-hover-light dark:bg-sidebar-collapse-bg-dark dark:hover:bg-sidebar-collapse-bg-hover-dark"
+					class: "cursor-pointer w-8 h-8 rounded-lg flex items-center justify-center transition-colors shrink-0 bg-sidebar-collapse-bg-light hover:bg-sidebar-collapse-bg-hover-light dark:bg-sidebar-collapse-bg-dark dark:hover:bg-sidebar-collapse-bg-hover-dark"
 				}, [f(U(qe), { class: "w-4 h-4 text-sidebar-collapse-icon-text-light dark:text-sidebar-collapse-icon-text-dark" })])) : n.isCollapsed ? (j(), c("button", {
 					key: 3,
 					onClick: y,
-					class: "w-8 h-8 rounded-lg flex items-center justify-center transition-colors shrink-0 bg-sidebar-collapse-bg-light hover:bg-sidebar-collapse-bg-hover-light dark:bg-sidebar-collapse-bg-dark dark:hover:bg-sidebar-collapse-bg-hover-dark"
+					class: "cursor-pointer w-8 h-8 rounded-lg flex items-center justify-center transition-colors shrink-0 bg-sidebar-collapse-bg-light hover:bg-sidebar-collapse-bg-hover-light dark:bg-sidebar-collapse-bg-dark dark:hover:bg-sidebar-collapse-bg-hover-dark"
 				}, [f(U(Fe), { class: "w-4 h-4 text-sidebar-collapse-icon-text-light dark:text-sidebar-collapse-icon-text-dark" })])) : (j(), c("button", {
 					key: 2,
 					onClick: y,
-					class: "w-8 h-8 rounded-lg flex items-center justify-center transition-colors shrink-0 ml-auto bg-sidebar-collapse-bg-light hover:bg-sidebar-collapse-bg-hover-light dark:bg-sidebar-collapse-bg-dark dark:hover:bg-sidebar-collapse-bg-hover-dark"
+					class: "cursor-pointer w-8 h-8 rounded-lg flex items-center justify-center transition-colors shrink-0 ml-auto bg-sidebar-collapse-bg-light hover:bg-sidebar-collapse-bg-hover-light dark:bg-sidebar-collapse-bg-dark dark:hover:bg-sidebar-collapse-bg-hover-dark"
 				}, [f(U(Pe), { class: "w-4 h-4 text-sidebar-collapse-icon-text-light dark:text-sidebar-collapse-icon-text-dark" })]))], 2)]),
-				l("div", om, [f(a, {
+				l("div", sm, [f(a, {
 					"is-collapsed": n.isCollapsed,
 					"menu-items": U(p)
 				}, null, 8, ["is-collapsed", "menu-items"])]),
-				n.isCollapsed ? s("", !0) : (j(), c("p", sm, " v" + B(U(d)), 1)),
-				l("div", cm, [L(e.$slots, "footer", { isCollapsed: n.isCollapsed }), l("button", {
+				n.isCollapsed ? s("", !0) : (j(), c("p", cm, " v" + B(U(d)), 1)),
+				l("div", lm, [L(e.$slots, "footer", { isCollapsed: n.isCollapsed }), l("button", {
 					onClick: t[1] ||= (...e) => U(g) && U(g)(...e),
-					class: C(["w-full flex items-center gap-3 px-3 py-2 rounded-lg transition-colors bg-sidebar-theme-toggle-bg-light hover:bg-sidebar-theme-toggle-bg-hover-light dark:bg-sidebar-theme-toggle-bg-dark dark:hover:bg-sidebar-theme-toggle-bg-hover-dark", n.isCollapsed ? "justify-center" : ""]),
+					class: C(["cursor-pointer w-full flex items-center gap-3 px-3 py-2 rounded-lg transition-colors bg-sidebar-theme-toggle-bg-light hover:bg-sidebar-theme-toggle-bg-hover-light dark:bg-sidebar-theme-toggle-bg-dark dark:hover:bg-sidebar-theme-toggle-bg-hover-dark", n.isCollapsed ? "justify-center" : ""]),
 					"aria-label": "Toggle theme"
-				}, [(j(), o(z(_.value), { class: "w-5 h-5 text-sidebar-theme-toggle-content-text-light dark:text-sidebar-theme-toggle-content-text-dark shrink-0" })), n.isCollapsed ? s("", !0) : (j(), c("span", lm, B(U(h) ? "Modo claro" : "Modo oscuro"), 1))], 2)])
+				}, [(j(), o(z(_.value), { class: "w-5 h-5 text-sidebar-theme-toggle-content-text-light dark:text-sidebar-theme-toggle-content-text-dark shrink-0" })), n.isCollapsed ? s("", !0) : (j(), c("span", um, B(U(h) ? "Modo claro" : "Modo oscuro"), 1))], 2)])
 			], 2);
 		};
 	}
-}), dm = /* @__PURE__ */ p({
+}), fm = /* @__PURE__ */ p({
 	__name: "SidebarNav",
 	props: { items: {} },
 	setup(e) {
-		let t = G("navRef"), { isInitialized: r, activeIndicatorStyle: i } = Up(t);
+		let t = G("navRef"), { isInitialized: r, activeIndicatorStyle: i } = Wp(t);
 		return (a, s) => {
-			let u = Bp;
+			let u = Vp;
 			return j(), c("nav", {
 				ref_key: "navRef",
 				ref: t,
@@ -12941,7 +12941,7 @@ var $p = { class: "p-4 border-b-2 border-default-light dark:border-default-dark 
 			]))), 128))], 512);
 		};
 	}
-}), fm = 3e3, pm = /* @__PURE__ */ p({
+}), pm = 3e3, mm = /* @__PURE__ */ p({
 	__name: "SnackBarItem",
 	props: {
 		message: {
@@ -12965,7 +12965,7 @@ var $p = { class: "p-4 border-b-2 border-default-light dark:border-default-dark 
 			a.value = !1, setTimeout(() => {
 				r("expired");
 			}, 300);
-		}, fm);
+		}, pm);
 		let s = (e) => {
 			e && (e.preventDefault(), e.stopPropagation()), a.value = !1, setTimeout(() => {
 				r("cancel", n.message);
@@ -12985,34 +12985,34 @@ var $p = { class: "p-4 border-b-2 border-default-light dark:border-default-dark 
 			_: 1
 		}));
 	}
-}), mm = F([]);
-function hm() {
+}), hm = F([]);
+function gm() {
 	return {
-		messages: mm,
+		messages: hm,
 		pushMessage: (e, t = !1) => {
-			mm.value.push({
+			hm.value.push({
 				ts: Date.now(),
 				text: e,
 				error: t
 			});
 		},
 		shiftMessage: () => {
-			mm.value.shift();
+			hm.value.shift();
 		}
 	};
 }
 //#endregion
 //#region src/components/Snack/SnackBar.vue?vue&type=script&setup=true&lang.ts
-var gm = { class: "fixed top-0 right-0 flex flex-col-reverse p-4 overflow-hidden z-50 w-80" }, _m = /* @__PURE__ */ p({
+var _m = { class: "fixed top-0 right-0 flex flex-col-reverse p-4 overflow-hidden z-50 w-80" }, vm = /* @__PURE__ */ p({
 	__name: "SnackBar",
 	props: { active: Boolean },
 	setup(e) {
-		let { messages: t, shiftMessage: r } = hm(), i = () => {
+		let { messages: t, shiftMessage: r } = gm(), i = () => {
 			r();
 		};
 		return (e, r) => {
-			let a = pm;
-			return j(), c("div", gm, [(j(!0), c(n, null, I(U(t), (e) => (j(), o(a, {
+			let a = mm;
+			return j(), c("div", _m, [(j(!0), c(n, null, I(U(t), (e) => (j(), o(a, {
 				key: e.ts,
 				message: e,
 				error: e.error,
@@ -13020,19 +13020,19 @@ var gm = { class: "fixed top-0 right-0 flex flex-col-reverse p-4 overflow-hidden
 			}, null, 8, ["message", "error"]))), 128))]);
 		};
 	}
-}), vm = { class: "flex items-center gap-1.5" }, ym = { class: "text-sm font-medium text-stat-card-title-text-light dark:text-stat-card-title-text-dark" }, bm = {
+}), ym = { class: "flex items-center gap-1.5" }, bm = { class: "text-sm font-medium text-stat-card-title-text-light dark:text-stat-card-title-text-dark" }, xm = {
 	key: 0,
 	class: "text-2xl font-bold text-stat-card-empty-text-light dark:text-stat-card-empty-text-dark mt-1"
-}, xm = {
+}, Sm = {
 	key: 1,
 	class: "text-2xl font-bold text-stat-card-value-text-light dark:text-stat-card-value-text-dark mt-1 tabular-nums"
-}, Sm = {
+}, Cm = {
 	key: 0,
 	class: "mt-4 flex items-center gap-1"
-}, Cm = {
+}, wm = {
 	key: 1,
 	class: "text-sm text-stat-card-description-text-light dark:text-stat-card-description-text-dark"
-}, wm = /* @__PURE__ */ p({
+}, Tm = /* @__PURE__ */ p({
 	__name: "StatCard",
 	props: {
 		title: {},
@@ -13054,27 +13054,27 @@ var gm = { class: "fixed top-0 right-0 flex flex-col-reverse p-4 overflow-hidden
 			}
 		});
 		return (r, i) => {
-			let a = pp, u = xt;
+			let a = mp, u = xt;
 			return j(), o(u, null, {
-				default: q(() => [l("div", null, [l("div", vm, [l("p", ym, B(e.title), 1), e.help ? (j(), o(a, {
+				default: q(() => [l("div", null, [l("div", ym, [l("p", bm, B(e.title), 1), e.help ? (j(), o(a, {
 					key: 0,
 					tooltip: e.help,
 					icon: e.helpIcon
-				}, null, 8, ["tooltip", "icon"])) : s("", !0)]), U(t) ? (j(), c("p", bm, "Sin datos")) : (j(), c("p", xm, B(e.value), 1))]), e.change !== void 0 || e.description ? (j(), c("div", Sm, [e.change === void 0 ? s("", !0) : (j(), c("span", {
+				}, null, 8, ["tooltip", "icon"])) : s("", !0)]), U(t) ? (j(), c("p", xm, "Sin datos")) : (j(), c("p", Sm, B(e.value), 1))]), e.change !== void 0 || e.description ? (j(), c("div", Cm, [e.change === void 0 ? s("", !0) : (j(), c("span", {
 					key: 0,
 					class: C(["text-sm font-medium tabular-nums", U(n)])
-				}, B(e.change), 3)), e.description ? (j(), c("span", Cm, B(e.description), 1)) : s("", !0)])) : s("", !0)]),
+				}, B(e.change), 3)), e.description ? (j(), c("span", wm, B(e.description), 1)) : s("", !0)])) : s("", !0)]),
 				_: 1
 			});
 		};
 	}
-}), Tm = {
+}), Em = {
 	key: 0,
 	class: "mb-2 block text-sm font-medium text-switch-input-label-text-light dark:text-switch-input-label-text-dark"
-}, Em = { class: "flex items-center space-x-3" }, Dm = ["disabled"], Om = {
+}, Dm = { class: "flex items-center space-x-3" }, Om = ["disabled"], km = {
 	key: 0,
 	class: "text-sm text-switch-input-label-text-light dark:text-switch-input-label-text-dark"
-}, km = /* @__PURE__ */ p({
+}, Am = /* @__PURE__ */ p({
 	__name: "SwitchInput",
 	props: /*@__PURE__*/ b({
 		label: {},
@@ -13101,14 +13101,14 @@ var gm = { class: "fixed top-0 right-0 flex flex-col-reverse p-4 overflow-hidden
 		let t = W(e, "modelValue"), n = () => {
 			e.disabled || (t.value = !t.value);
 		};
-		return (r, i) => (j(), c("div", null, [e.label ? (j(), c("label", Tm, B(e.label), 1)) : s("", !0), l("div", Em, [l("button", {
+		return (r, i) => (j(), c("div", null, [e.label ? (j(), c("label", Em, B(e.label), 1)) : s("", !0), l("div", Dm, [l("button", {
 			type: "button",
 			onClick: n,
 			disabled: e.disabled,
 			class: C(["relative inline-flex h-6 w-11 shrink-0 cursor-pointer rounded-full border-2 border-transparent transition-colors duration-200 ease-in-out focus:outline-none disabled:opacity-50 disabled:cursor-not-allowed", t.value ? "bg-switch-input-track-bg-on-light dark:bg-switch-input-track-bg-on-dark" : "bg-switch-input-track-bg-off-light dark:bg-switch-input-track-bg-off-dark"])
-		}, [l("span", { class: C(["pointer-events-none inline-block h-5 w-5 transform rounded-full bg-switch-input-thumb-bg-light dark:bg-switch-input-thumb-bg-dark shadow ring-0 transition duration-200 ease-in-out", t.value ? "translate-x-5" : "translate-x-0"]) }, null, 2)], 10, Dm), e.showLabel ? (j(), c("span", Om, B(t.value ? e.trueLabel : e.falseLabel), 1)) : s("", !0)])]));
+		}, [l("span", { class: C(["pointer-events-none inline-block h-5 w-5 transform rounded-full bg-switch-input-thumb-bg-light dark:bg-switch-input-thumb-bg-dark shadow ring-0 transition duration-200 ease-in-out", t.value ? "translate-x-5" : "translate-x-0"]) }, null, 2)], 10, Om), e.showLabel ? (j(), c("span", km, B(t.value ? e.trueLabel : e.falseLabel), 1)) : s("", !0)])]));
 	}
-}), Am = { class: "space-y-4" }, jm = ["aria-label"], Mm = ["data-tabs-indicator"], Nm = [
+}), jm = { class: "space-y-4" }, Mm = ["aria-label"], Nm = ["data-tabs-indicator"], Pm = [
 	"id",
 	"aria-selected",
 	"aria-controls",
@@ -13116,7 +13116,7 @@ var gm = { class: "fixed top-0 right-0 flex flex-col-reverse p-4 overflow-hidden
 	"tabindex",
 	"onClick",
 	"onKeydown"
-], Pm = { class: "tab-content" }, Fm = ["id", "aria-labelledby"], Im = /*#__PURE__*/ Ye(/* @__PURE__ */ p({
+], Fm = { class: "tab-content" }, Im = ["id", "aria-labelledby"], Lm = /*#__PURE__*/ Ye(/* @__PURE__ */ p({
 	__name: "Tabs",
 	props: {
 		tabs: {},
@@ -13201,7 +13201,7 @@ var gm = { class: "fixed top-0 right-0 flex flex-col-reverse p-4 overflow-hidden
 			}
 			e.preventDefault(), D(a), p.value?.querySelectorAll("[role=\"tab\"]")[a]?.focus();
 		}
-		return (t, r) => (j(), c("div", Am, [l("div", { class: C(e.variant === "segmented" ? "h-16 flex items-center transition-transform duration-300" : ["flex items-center", e.variant === "underline" && "overflow-x-auto"]) }, [l("div", {
+		return (t, r) => (j(), c("div", jm, [l("div", { class: C(e.variant === "segmented" ? "h-16 flex items-center transition-transform duration-300" : ["flex items-center", e.variant === "underline" && "overflow-x-auto"]) }, [l("div", {
 			ref_key: "tabList",
 			ref: p,
 			role: "tablist",
@@ -13220,7 +13220,7 @@ var gm = { class: "fixed top-0 right-0 flex flex-col-reverse p-4 overflow-hidden
 				"aria-hidden": "true",
 				class: C(["pointer-events-none absolute left-0 top-0 transition-all duration-300 ease-in-out motion-reduce:transition-none", e.variant === "pills" ? "bg-tabs-pills-bg-active-light dark:bg-tabs-pills-bg-active-dark pill-indicator rounded-xl" : "bg-tabs-underline-indicator-bg-light dark:bg-tabs-underline-indicator-bg-dark rounded-full"]),
 				style: T(S.value)
-			}, null, 14, Mm)) : s("", !0),
+			}, null, 14, Nm)) : s("", !0),
 			(j(!0), c(n, null, I(e.tabs, (e, t) => (j(), c("button", {
 				ref_for: !0,
 				ref_key: "tabButtons",
@@ -13233,7 +13233,7 @@ var gm = { class: "fixed top-0 right-0 flex flex-col-reverse p-4 overflow-hidden
 				"aria-controls": `${U(d)}-panel-${t}`,
 				disabled: e.disabled,
 				tabindex: t === b.value && !e.disabled ? 0 : -1,
-				class: C(["relative z-10 inline-flex items-center justify-center gap-2 text-sm font-medium transition-colors duration-200 focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-tabs-ring-focus-light focus-visible:ring-offset-2 focus-visible:ring-offset-tabs-ring-offset-focus-light dark:focus-visible:ring-tabs-ring-focus-dark dark:focus-visible:ring-offset-tabs-ring-offset-focus-dark motion-reduce:transition-none", [_.value, w(e, t)]]),
+				class: C(["cursor-pointer disabled:cursor-not-allowed relative z-10 inline-flex items-center justify-center gap-2 text-sm font-medium transition-colors duration-200 focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-tabs-ring-focus-light focus-visible:ring-offset-2 focus-visible:ring-offset-tabs-ring-offset-focus-light dark:focus-visible:ring-tabs-ring-focus-dark dark:focus-visible:ring-offset-tabs-ring-offset-focus-dark motion-reduce:transition-none", [_.value, w(e, t)]]),
 				onClick: (e) => D(t),
 				onKeydown: (e) => k(e, t)
 			}, [e.icon ? (j(), o(z(V(e.icon)), {
@@ -13241,8 +13241,8 @@ var gm = { class: "fixed top-0 right-0 flex flex-col-reverse p-4 overflow-hidden
 				class: "h-4 w-4 shrink-0",
 				"aria-hidden": "true",
 				focusable: "false"
-			})) : s("", !0), l("span", null, B(e.label), 1)], 42, Nm))), 128))
-		], 10, jm)], 2), l("div", Pm, [f(i, {
+			})) : s("", !0), l("span", null, B(e.label), 1)], 42, Pm))), 128))
+		], 10, Mm)], 2), l("div", Fm, [f(i, {
 			name: "tab-content",
 			mode: "out-in",
 			appear: ""
@@ -13257,11 +13257,11 @@ var gm = { class: "fixed top-0 right-0 flex flex-col-reverse p-4 overflow-hidden
 			}, [L(t.$slots, `tab-${v.value}`, {
 				activeTab: e.tabs[v.value],
 				activeTabIndex: v.value
-			}, () => [r[0] ||= l("div", { class: "text-tabs-empty-text-light dark:text-tabs-empty-text-dark text-center py-8" }, " No content available for this tab ", -1)], !0)], 8, Fm)) : s("", !0)]),
+			}, () => [r[0] ||= l("div", { class: "text-tabs-empty-text-light dark:text-tabs-empty-text-dark text-center py-8" }, " No content available for this tab ", -1)], !0)], 8, Im)) : s("", !0)]),
 			_: 3
 		})])]));
 	}
-}), [["__scopeId", "data-v-f4d22a3c"]]), Lm = ["src", "alt"], Rm = /* @__PURE__ */ p({
+}), [["__scopeId", "data-v-422287ea"]]), Rm = ["src", "alt"], zm = /* @__PURE__ */ p({
 	__name: "UserAvatar",
 	props: {
 		imageUrl: { default: null },
@@ -13292,16 +13292,16 @@ var gm = { class: "fixed top-0 right-0 flex flex-col-reverse p-4 overflow-hidden
 			src: e.imageUrl,
 			alt: e.name,
 			class: "w-full h-full object-cover"
-		}, null, 8, Lm)) : (j(), c("div", {
+		}, null, 8, Rm)) : (j(), c("div", {
 			key: 1,
 			class: C(["w-full h-full flex items-center justify-center bg-avatar-bg-light dark:bg-avatar-bg-dark text-avatar-text-light dark:text-avatar-text-dark font-semibold", U(r)])
 		}, B(U(t)), 3))], 2));
 	}
-}), zm = { class: "flex -space-x-2" }, Bm = /* @__PURE__ */ p({
+}), Bm = { class: "flex -space-x-2" }, Vm = /* @__PURE__ */ p({
 	__name: "UserAvatars",
 	props: { users: {} },
 	setup(e) {
-		return (t, r) => (j(), c("div", zm, [(j(!0), c(n, null, I(e.users, (t, n) => (j(), c("div", {
+		return (t, r) => (j(), c("div", Bm, [(j(!0), c(n, null, I(e.users, (t, n) => (j(), c("div", {
 			key: n,
 			class: "relative"
 		}, [l("div", {
@@ -13309,22 +13309,22 @@ var gm = { class: "fixed top-0 right-0 flex flex-col-reverse p-4 overflow-hidden
 			style: T({ zIndex: e.users.length - n })
 		}, B(t.initials), 5)]))), 128))]));
 	}
-}), Vm = { class: "flex items-center gap-2 sm:gap-3" }, Hm = {
+}), Hm = { class: "flex items-center gap-2 sm:gap-3" }, Um = {
 	key: 0,
 	class: "absolute -top-1 -right-1 bg-danger-500 text-white text-xs w-5 h-5 rounded-full flex items-center justify-center font-medium tabular-nums"
-}, Um = {
+}, Wm = {
 	key: 0,
 	class: "absolute right-0 top-14 w-80 bg-profile-panel-bg-light dark:bg-profile-panel-bg-dark backdrop-blur-sm border border-default-light dark:border-default-dark/50 rounded-lg shadow-lg z-50"
-}, Wm = { class: "max-h-96 overflow-y-auto" }, Gm = {
+}, Gm = { class: "max-h-96 overflow-y-auto" }, Km = {
 	key: 0,
 	class: "py-2 px-4 border-t border-default-light dark:border-default-dark text-center"
-}, Km = { class: "w-10 h-10 bg-profile-avatar-bg-light dark:bg-profile-avatar-bg-dark rounded-full flex items-center justify-center sm:mr-3 overflow-hidden" }, qm = { class: "text-profile-avatar-text-light dark:text-profile-avatar-text-dark text-lg" }, Jm = {
+}, qm = { class: "w-10 h-10 bg-profile-avatar-bg-light dark:bg-profile-avatar-bg-dark rounded-full flex items-center justify-center sm:mr-3 overflow-hidden" }, Jm = { class: "text-profile-avatar-text-light dark:text-profile-avatar-text-dark text-lg" }, Ym = {
 	class: "hidden sm:flex items-center",
 	style: { gap: "0" }
-}, Ym = { class: "mr-3" }, Xm = { class: "text-profile-name-text-light dark:text-profile-name-text-dark font-medium" }, Zm = { class: "flex items-center" }, Qm = { class: "text-sm text-profile-role-text-light dark:text-profile-role-text-dark" }, $m = {
+}, Xm = { class: "mr-3" }, Zm = { class: "text-profile-name-text-light dark:text-profile-name-text-dark font-medium" }, Qm = { class: "flex items-center" }, $m = { class: "text-sm text-profile-role-text-light dark:text-profile-role-text-dark" }, eh = {
 	key: 0,
 	class: "absolute right-0 top-14 w-56 sm:w-full bg-profile-panel-bg-light dark:bg-profile-panel-bg-dark backdrop-blur-sm border border-default-light dark:border-default-dark/50 rounded-lg shadow-lg z-50"
-}, eh = { class: "py-2" }, th = /* @__PURE__ */ p({
+}, th = { class: "py-2" }, nh = /* @__PURE__ */ p({
 	__name: "UserProfileDropdown",
 	props: {
 		userName: {},
@@ -13344,7 +13344,7 @@ var gm = { class: "fixed top-0 right-0 flex flex-col-reverse p-4 overflow-hidden
 	],
 	setup(e, { emit: t }) {
 		let r = t;
-		Qp();
+		$p();
 		let i = F(!1), a = F(null), u = F(!1), d = F(null);
 		function p() {
 			i.value = !i.value, i.value && (u.value = !1);
@@ -13356,7 +13356,7 @@ var gm = { class: "fixed top-0 right-0 flex flex-col-reverse p-4 overflow-hidden
 			m(), e.onClick?.();
 		}
 		function g() {
-			if (r("bell-click"), Yp.value) return;
+			if (r("bell-click"), Xp.value) return;
 			let e = u.value;
 			_(), !e && u.value && r("panel-open");
 		}
@@ -13376,7 +13376,7 @@ var gm = { class: "fixed top-0 right-0 flex flex-col-reverse p-4 overflow-hidden
 			window.removeEventListener("keydown", y);
 		}), (t, m) => {
 			let _ = zt, v = lf;
-			return j(), c("div", Vm, [e.showNotifications ? (j(), c("div", {
+			return j(), c("div", Hm, [e.showNotifications ? (j(), c("div", {
 				key: 0,
 				class: "relative",
 				ref_key: "notificationDropdownRef",
@@ -13385,11 +13385,11 @@ var gm = { class: "fixed top-0 right-0 flex flex-col-reverse p-4 overflow-hidden
 				onClick: oe(g, ["stop"]),
 				class: "w-10 h-10 rounded-lg flex items-center justify-center transition-colors bg-profile-notification-trigger-bg-light hover:bg-profile-notification-trigger-bg-hover-light dark:bg-profile-notification-trigger-bg-dark dark:hover:bg-profile-notification-trigger-bg-hover-dark relative cursor-pointer",
 				"aria-label": "Show notifications"
-			}, [f(U(je), { class: "w-5 h-5 text-profile-notification-trigger-icon-text-light dark:text-profile-notification-trigger-icon-text-dark" }), e.unreadNotificationsCount > 0 ? (j(), c("div", Hm, B(e.unreadNotificationsCount > 9 ? "9+" : e.unreadNotificationsCount), 1)) : s("", !0)]), f(_, null, {
-				default: q(() => [u.value && !U(Yp) ? (j(), c("div", Um, [
+			}, [f(U(je), { class: "w-5 h-5 text-profile-notification-trigger-icon-text-light dark:text-profile-notification-trigger-icon-text-dark" }), e.unreadNotificationsCount > 0 ? (j(), c("div", Um, B(e.unreadNotificationsCount > 9 ? "9+" : e.unreadNotificationsCount), 1)) : s("", !0)]), f(_, null, {
+				default: q(() => [u.value && !U(Xp) ? (j(), c("div", Wm, [
 					m[1] ||= l("div", { class: "py-2 px-4 border-b border-default-light dark:border-default-dark text-sm text-profile-notification-title-text-light dark:text-profile-notification-title-text-dark font-semibold" }, " Notificaciones ", -1),
-					l("div", Wm, [L(t.$slots, "notifications")]),
-					e.unreadNotificationsCount > 0 ? (j(), c("div", Gm, [l("button", {
+					l("div", Gm, [L(t.$slots, "notifications")]),
+					e.unreadNotificationsCount > 0 ? (j(), c("div", Km, [l("button", {
 						onClick: m[0] ||= (e) => r("mark-all-read"),
 						class: "text-xs font-medium text-primary-600 dark:text-primary-400 hover:underline focus:outline-none cursor-pointer"
 					}, " Marcar todo como leído ")])) : s("", !0)
@@ -13403,11 +13403,11 @@ var gm = { class: "fixed top-0 right-0 flex flex-col-reverse p-4 overflow-hidden
 				class: "flex items-center",
 				onClick: p
 			}, [
-				l("div", Km, [L(t.$slots, "avatar", {}, () => [l("span", qm, B(e.userInitials), 1)])]),
-				l("div", Jm, [l("div", Ym, [l("div", Xm, B(e.userName), 1), l("div", Zm, [l("span", Qm, B(e.userRole), 1)])]), f(U(Ne), { class: C(["w-4 h-4 text-profile-chevron-text-light dark:text-profile-chevron-text-dark", i.value ? "rotate-180 transition-transform duration-200" : "transition-transform duration-200"]) }, null, 8, ["class"])]),
+				l("div", qm, [L(t.$slots, "avatar", {}, () => [l("span", Jm, B(e.userInitials), 1)])]),
+				l("div", Ym, [l("div", Xm, [l("div", Zm, B(e.userName), 1), l("div", Qm, [l("span", $m, B(e.userRole), 1)])]), f(U(Ne), { class: C(["w-4 h-4 text-profile-chevron-text-light dark:text-profile-chevron-text-dark", i.value ? "rotate-180 transition-transform duration-200" : "transition-transform duration-200"]) }, null, 8, ["class"])]),
 				f(U(Ne), { class: C(["sm:hidden w-4 h-4 text-profile-chevron-text-light dark:text-profile-chevron-text-dark ml-2", i.value ? "rotate-180 transition-transform duration-200" : "transition-transform duration-200"]) }, null, 8, ["class"])
 			]), f(_, null, {
-				default: q(() => [i.value ? (j(), c("div", $m, [l("ul", eh, [(j(!0), c(n, null, I(e.menuItems, (e) => (j(), o(v, {
+				default: q(() => [i.value ? (j(), c("div", eh, [l("ul", th, [(j(!0), c(n, null, I(e.menuItems, (e) => (j(), o(v, {
 					key: e.label,
 					label: e.label,
 					icon: e.icon,
@@ -13425,7 +13425,7 @@ var gm = { class: "fixed top-0 right-0 flex flex-col-reverse p-4 overflow-hidden
 			})], 512)]);
 		};
 	}
-}), nh = { class: "flex items-start justify-between gap-4 flex-col md:flex-row" }, rh = { class: "space-y-2" }, ih = { class: "text-3xl font-bold text-view-header-title-text-light dark:text-view-header-title-text-dark" }, ah = { class: "flex flex-col items-start gap-2 md:flex-row md:items-center" }, oh = { class: "text-view-header-subtitle-text-light dark:text-view-header-subtitle-text-dark text-sm" }, sh = { class: "flex items-center space-x-3" }, ch = /* @__PURE__ */ p({
+}), rh = { class: "flex items-start justify-between gap-4 flex-col md:flex-row" }, ih = { class: "space-y-2" }, ah = { class: "text-3xl font-bold text-view-header-title-text-light dark:text-view-header-title-text-dark" }, oh = { class: "flex flex-col items-start gap-2 md:flex-row md:items-center" }, sh = { class: "text-view-header-subtitle-text-light dark:text-view-header-subtitle-text-dark text-sm" }, ch = { class: "flex items-center space-x-3" }, lh = /* @__PURE__ */ p({
 	__name: "ViewHeader",
 	props: {
 		subtitle: {},
@@ -13435,21 +13435,21 @@ var gm = { class: "fixed top-0 right-0 flex flex-col-reverse p-4 overflow-hidden
 	setup(e) {
 		return (t, n) => {
 			let r = ot;
-			return j(), c("div", null, [l("div", nh, [l("div", rh, [l("h1", ih, B(e.title), 1), l("div", ah, [l("span", oh, B(e.subtitle), 1), e.badgeText ? (j(), o(r, {
+			return j(), c("div", null, [l("div", rh, [l("div", ih, [l("h1", ah, B(e.title), 1), l("div", oh, [l("span", sh, B(e.subtitle), 1), e.badgeText ? (j(), o(r, {
 				key: 0,
 				variant: "neutral",
 				text: "sm"
 			}, {
 				default: q(() => [d(B(e.badgeText), 1)]),
 				_: 1
-			})) : s("", !0)])]), l("div", sh, [L(t.$slots, "right")])])]);
+			})) : s("", !0)])]), l("div", ch, [L(t.$slots, "right")])])]);
 		};
 	}
-}), lh = { class: "flex items-start gap-3 p-4 rounded-lg border border-warning-muted-light dark:border-warning-muted-dark bg-warning-50 dark:bg-warning-500/15" }, uh = { class: "flex-1 text-sm text-warning-700 dark:text-warning-300" }, dh = /* @__PURE__ */ p({
+}), uh = { class: "flex items-start gap-3 p-4 rounded-lg border border-warning-muted-light dark:border-warning-muted-dark bg-warning-50 dark:bg-warning-500/15" }, dh = { class: "flex-1 text-sm text-warning-700 dark:text-warning-300" }, fh = /* @__PURE__ */ p({
 	__name: "WarningAlert",
 	setup(e) {
-		return (e, t) => (j(), c("div", lh, [f(U(ke), { class: "w-5 h-5 text-warning-600 dark:text-warning-400 shrink-0 mt-0.5" }), l("div", uh, [L(e.$slots, "default")])]));
+		return (e, t) => (j(), c("div", uh, [f(U(ke), { class: "w-5 h-5 text-warning-600 dark:text-warning-400 shrink-0 mt-0.5" }), l("div", dh, [L(e.$slots, "default")])]));
 	}
 });
 //#endregion
-export { Xe as Alert, ot as Badge, $e as BaseButton, tt as BaseButtonIcon, ht as BottomModal, at as Breadcrumb, xt as Card, Ot as CardPaginations, kt as CollapseTransition, of as ConfirmationModal, Xf as DataTable, jt as Divider, df as Dropdown, zt as DropdownAnimation, lf as DropdownItem, Qf as DropdownMenu, rf as FormInput, op as FormSelect, dp as FormTextarea, pp as HelpTooltip, mp as IconButton, gp as ImageLightbox, yp as InfoItem, Ep as Item, Op as List, Bt as LoadingSVG, Rt as Modal, Pp as Navbar, Rp as RadioButton, cf as ResultCount, on as SearchableSelect, um as Sidebar, Bp as SidebarItem, Jp as SidebarList, dm as SidebarNav, _m as SnackBar, pm as SnackBarItem, wm as StatCard, km as SwitchInput, bf as TableHeader, _f as TablePagination, Cf as TableSkeleton, Im as Tabs, Rm as UserAvatar, Bm as UserAvatars, th as UserProfileDropdown, ch as ViewHeader, dh as WarningAlert, Fd as initTheme, Zp as isDesktop, Yp as isMobile, Xp as isTablet, Up as useActiveIndicator, hm as useMessages, Qp as useMobile, Vt as useRequestKey, Hp as useSidebar, Tf as useTable, Id as useTheme, e as yup };
+export { Xe as Alert, ot as Badge, $e as BaseButton, tt as BaseButtonIcon, ht as BottomModal, at as Breadcrumb, xt as Card, Ot as CardPaginations, kt as CollapseTransition, of as ConfirmationModal, Zf as DataTable, jt as Divider, df as Dropdown, zt as DropdownAnimation, lf as DropdownItem, $f as DropdownMenu, rf as FormInput, sp as FormSelect, fp as FormTextarea, mp as HelpTooltip, hp as IconButton, _p as ImageLightbox, bp as InfoItem, Dp as Item, kp as List, Bt as LoadingSVG, Rt as Modal, Fp as Navbar, zp as RadioButton, cf as ResultCount, on as SearchableSelect, dm as Sidebar, Vp as SidebarItem, Yp as SidebarList, fm as SidebarNav, vm as SnackBar, mm as SnackBarItem, Tm as StatCard, Am as SwitchInput, xf as TableHeader, vf as TablePagination, wf as TableSkeleton, Lm as Tabs, zm as UserAvatar, Vm as UserAvatars, nh as UserProfileDropdown, lh as ViewHeader, fh as WarningAlert, Fd as initTheme, Qp as isDesktop, Xp as isMobile, Zp as isTablet, Wp as useActiveIndicator, gm as useMessages, $p as useMobile, Vt as useRequestKey, Up as useSidebar, Ef as useTable, Id as useTheme, e as yup };
