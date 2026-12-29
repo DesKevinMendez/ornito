@@ -25,7 +25,7 @@
         <button
           v-if="isMobile"
           @click="$emit('close')"
-          class="w-8 h-8 rounded-lg flex items-center justify-center transition-colors shrink-0 bg-sidebar-collapse-bg-light hover:bg-sidebar-collapse-bg-hover-light dark:bg-sidebar-collapse-bg-dark dark:hover:bg-sidebar-collapse-bg-hover-dark"
+          class="cursor-pointer w-8 h-8 rounded-lg flex items-center justify-center transition-colors shrink-0 bg-sidebar-collapse-bg-light hover:bg-sidebar-collapse-bg-hover-light dark:bg-sidebar-collapse-bg-dark dark:hover:bg-sidebar-collapse-bg-hover-dark"
         >
           <IconX class="w-4 h-4 text-sidebar-collapse-icon-text-light dark:text-sidebar-collapse-icon-text-dark" />
         </button>
@@ -34,14 +34,14 @@
         <button
           v-else-if="!props.isCollapsed"
           @click="toggleCollapse"
-          class="w-8 h-8 rounded-lg flex items-center justify-center transition-colors shrink-0 ml-auto bg-sidebar-collapse-bg-light hover:bg-sidebar-collapse-bg-hover-light dark:bg-sidebar-collapse-bg-dark dark:hover:bg-sidebar-collapse-bg-hover-dark"
+          class="cursor-pointer w-8 h-8 rounded-lg flex items-center justify-center transition-colors shrink-0 ml-auto bg-sidebar-collapse-bg-light hover:bg-sidebar-collapse-bg-hover-light dark:bg-sidebar-collapse-bg-dark dark:hover:bg-sidebar-collapse-bg-hover-dark"
         >
           <IconChevronLeft class="w-4 h-4 text-sidebar-collapse-icon-text-light dark:text-sidebar-collapse-icon-text-dark" />
         </button>
         <button
           v-else
           @click="toggleCollapse"
-          class="w-8 h-8 rounded-lg flex items-center justify-center transition-colors shrink-0 bg-sidebar-collapse-bg-light hover:bg-sidebar-collapse-bg-hover-light dark:bg-sidebar-collapse-bg-dark dark:hover:bg-sidebar-collapse-bg-hover-dark"
+          class="cursor-pointer w-8 h-8 rounded-lg flex items-center justify-center transition-colors shrink-0 bg-sidebar-collapse-bg-light hover:bg-sidebar-collapse-bg-hover-light dark:bg-sidebar-collapse-bg-dark dark:hover:bg-sidebar-collapse-bg-hover-dark"
         >
           <IconChevronRight class="w-4 h-4 text-sidebar-collapse-icon-text-light dark:text-sidebar-collapse-icon-text-dark" />
         </button>
@@ -66,7 +66,7 @@
 
       <button
         @click="toggleTheme"
-        class="w-full flex items-center gap-3 px-3 py-2 rounded-lg transition-colors bg-sidebar-theme-toggle-bg-light hover:bg-sidebar-theme-toggle-bg-hover-light dark:bg-sidebar-theme-toggle-bg-dark dark:hover:bg-sidebar-theme-toggle-bg-hover-dark"
+        class="cursor-pointer w-full flex items-center gap-3 px-3 py-2 rounded-lg transition-colors bg-sidebar-theme-toggle-bg-light hover:bg-sidebar-theme-toggle-bg-hover-light dark:bg-sidebar-theme-toggle-bg-dark dark:hover:bg-sidebar-theme-toggle-bg-hover-dark"
         :class="props.isCollapsed ? 'justify-center' : ''"
         aria-label="Toggle theme"
       >

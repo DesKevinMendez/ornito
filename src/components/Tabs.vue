@@ -42,7 +42,7 @@
           :aria-controls="`${componentId}-panel-${index}`"
           :disabled="tab.disabled"
           :tabindex="index === focusableTabIndex && !tab.disabled ? 0 : -1"
-          class="relative z-10 inline-flex items-center justify-center gap-2 text-sm font-medium transition-colors duration-200 focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-tabs-ring-focus-light focus-visible:ring-offset-2 focus-visible:ring-offset-tabs-ring-offset-focus-light dark:focus-visible:ring-tabs-ring-focus-dark dark:focus-visible:ring-offset-tabs-ring-offset-focus-dark motion-reduce:transition-none"
+          class="cursor-pointer disabled:cursor-not-allowed relative z-10 inline-flex items-center justify-center gap-2 text-sm font-medium transition-colors duration-200 focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-tabs-ring-focus-light focus-visible:ring-offset-2 focus-visible:ring-offset-tabs-ring-offset-focus-light dark:focus-visible:ring-tabs-ring-focus-dark dark:focus-visible:ring-offset-tabs-ring-offset-focus-dark motion-reduce:transition-none"
           :class="[tabButtonClasses, tabStateClasses(tab, index)]"
           @click="selectTab(index)"
           @keydown="handleKeydown($event, index)"

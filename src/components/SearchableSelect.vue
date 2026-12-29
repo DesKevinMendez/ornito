@@ -55,7 +55,7 @@
           v-if="clearable && !disabled && !multiple && hasSingleSelection"
           type="button"
           :aria-label="clearLabel"
-          class="rounded text-form-control-icon-text-light dark:text-form-control-icon-text-dark hover:text-form-control-text-light dark:hover:text-form-control-text-dark focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-primary-500"
+          class="cursor-pointer rounded text-form-control-icon-text-light dark:text-form-control-icon-text-dark hover:text-form-control-text-light dark:hover:text-form-control-text-dark focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-primary-500"
           @mousedown.prevent
           @click.stop="clearSelection(handleChange)"
         >
@@ -85,7 +85,7 @@
         <button
           type="button"
           @click="removeItem(item.value, handleChange)"
-          class="hover:text-primary-900 dark:hover:text-primary-100"
+          class="cursor-pointer hover:text-primary-900 dark:hover:text-primary-100"
         >
           <IconX class="h-4 w-4" />
         </button>

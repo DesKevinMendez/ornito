@@ -334,7 +334,9 @@ describe('SearchableSelect', () => {
     })
 
     await focusAndResolveInitialRequest(wrapper)
-    await wrapper.findAll('.cursor-pointer')[0].trigger('click')
+    // The chip of the selected value comes first, the option of the list last.
+    const option = wrapper.findAll('span').filter(span => span.text() === 'Ada Lovelace').at(-1)
+    await option!.trigger('click')
     await nextTick()
 
     const searchableSelect = wrapper.getComponent(SearchableSelect)

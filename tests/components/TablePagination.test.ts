@@ -35,4 +35,20 @@ describe('TablePagination', () => {
       expect(page.classes()).toEqual(expect.arrayContaining(['min-w-10', 'min-h-10']))
     }
   })
+
+  it('hides only the page numbers when its container is narrow', () => {
+    const wrapper = mount(TablePagination, {
+      props: {
+        internalPaginationServer: { total: 120, per_page: 10, current_page: 6, from: 51, to: 60, last_page: 12 },
+      },
+    })
+    const buttons = wrapper.findAll('button')
+    const pageNumbers = buttons[1].element.parentElement
+
+    expect(wrapper.classes()).toContain('@container')
+    expect([...pageNumbers!.classList]).toEqual(expect.arrayContaining(['hidden', '@xl:flex']))
+    expect(pageNumbers!.contains(buttons[0].element)).toBe(false)
+    expect(pageNumbers!.contains(buttons.at(-1)!.element)).toBe(false)
+    expect(wrapper.text()).toContain('Página 6 de 12')
+  })
 })
