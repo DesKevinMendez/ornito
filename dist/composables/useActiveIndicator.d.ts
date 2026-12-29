@@ -4,14 +4,20 @@ export declare function useActiveIndicator(navRef: Readonly<Ref<HTMLElement | nu
     isAnimating: Ref<boolean, boolean>;
     activeIndicatorStyle: Ref<{
         top: string;
+        left: string;
+        width: string;
         height: string;
         opacity: number;
     }, {
         top: string;
+        left: string;
+        width: string;
         height: string;
         opacity: number;
     } | {
         top: string;
+        left: string;
+        width: string;
         height: string;
         opacity: number;
     }>;

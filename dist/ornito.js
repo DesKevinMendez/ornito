@@ -256,7 +256,7 @@ var ye = Object.defineProperty, be = Object.getOwnPropertyDescriptor, xe = Objec
 					n.value.border,
 					n.value.background
 				])
-			}, [(j(), o(z(r.value), { class: C(["w-5 h-5 flex-shrink-0 mt-0.5", n.value.icon]) }, null, 8, ["class"])), l("div", { class: C(["flex-1 text-sm", n.value.text]) }, [L(t.$slots, "default", {}, void 0, !0)], 2)], 2)) : s("", !0)]),
+			}, [(j(), o(z(r.value), { class: C(["w-5 h-5 shrink-0 mt-0.5", n.value.icon]) }, null, 8, ["class"])), l("div", { class: C(["flex-1 text-sm", n.value.text]) }, [L(t.$slots, "default", {}, void 0, !0)], 2)], 2)) : s("", !0)]),
 			_: 3
 		}));
 	}
@@ -264,7 +264,7 @@ var ye = Object.defineProperty, be = Object.getOwnPropertyDescriptor, xe = Objec
 	let n = e.__vccOpts || e;
 	for (let [e, r] of t) n[e] = r;
 	return n;
-}, Xe = /*#__PURE__*/ Ye(Je, [["__scopeId", "data-v-4b7de30b"]]), Ze = { class: "flex items-center justify-center relative" }, Qe = { class: "flex items-center space-x-2" }, $e = /* @__PURE__ */ p({
+}, Xe = /*#__PURE__*/ Ye(Je, [["__scopeId", "data-v-0f59423b"]]), Ze = { class: "flex h-full items-center justify-center relative" }, Qe = { class: "flex items-center space-x-2" }, $e = /* @__PURE__ */ p({
 	__name: "BaseButton",
 	props: {
 		type: { default: "button" },
@@ -293,14 +293,7 @@ var ye = Object.defineProperty, be = Object.getOwnPropertyDescriptor, xe = Objec
 			"danger-outline": "border border-button-danger-outline-border-light dark:border-button-danger-outline-border-dark bg-button-danger-outline-bg-light dark:bg-button-danger-outline-bg-dark text-button-danger-outline-text-light dark:text-button-danger-outline-text-dark hover:bg-button-danger-outline-bg-hover-light dark:hover:bg-button-danger-outline-bg-hover-dark active:bg-button-danger-outline-bg-active-light dark:active:bg-button-danger-outline-bg-active-dark hover:text-button-danger-outline-text-hover-light dark:hover:text-button-danger-outline-text-hover-dark active:text-button-danger-outline-text-active-light dark:active:text-button-danger-outline-text-active-dark",
 			overlay: "bg-button-overlay-bg-light dark:bg-button-overlay-bg-dark text-button-overlay-text-light dark:text-button-overlay-text-dark hover:bg-button-overlay-bg-hover-light dark:hover:bg-button-overlay-bg-hover-dark active:bg-button-overlay-bg-active-light dark:active:bg-button-overlay-bg-active-dark hover:text-button-overlay-text-hover-light dark:hover:text-button-overlay-text-hover-dark active:text-button-overlay-text-active-light dark:active:text-button-overlay-text-active-dark text-sm",
 			link: "text-button-link-text-light dark:text-button-link-text-dark hover:text-button-link-text-hover-light dark:hover:text-button-link-text-hover-dark active:text-button-link-text-active-light dark:active:text-button-link-text-active-dark"
-		}, d = a(() => u[t.variant]), f = a(() => {
-			let e = [
-				"outline",
-				"primary-outline",
-				"danger-outline"
-			].includes(t.variant);
-			return t.size === "small" ? e ? "py-2.5" : "py-[11px]" : t.variant === "overlay" ? "py-[15px]" : e ? "py-3" : "py-[13px]";
-		}), p = a(() => ({
+		}, d = a(() => u[t.variant]), f = a(() => ({
 			primary: "text-button-primary-spinner-text-light dark:text-button-primary-spinner-text-dark",
 			secondary: "text-button-secondary-spinner-text-light dark:text-button-secondary-spinner-text-dark",
 			outline: "text-button-outline-spinner-text-light dark:text-button-outline-spinner-text-dark",
@@ -310,7 +303,7 @@ var ye = Object.defineProperty, be = Object.getOwnPropertyDescriptor, xe = Objec
 			overlay: "text-button-overlay-spinner-text-light dark:text-button-overlay-spinner-text-dark",
 			link: "text-button-link-spinner-text-light dark:text-button-link-spinner-text-dark"
 		})[t.variant]);
-		return (t, n) => (j(), o(z(U(r)), {
+		return (t, a) => (j(), o(z(U(r)), {
 			to: e.to,
 			type: e.type,
 			disabled: e.disabled || e.loading,
@@ -318,8 +311,9 @@ var ye = Object.defineProperty, be = Object.getOwnPropertyDescriptor, xe = Objec
 				"font-medium transition-all duration-200 relative cursor-pointer",
 				"disabled:opacity-50 disabled:cursor-not-allowed",
 				"focus:outline-none",
-				U(i) ? "w-auto hover:underline focus-visible:underline" : "rounded-lg px-4 active:scale-95 shadow-sm hover:shadow",
-				!U(i) && U(f),
+				U(i) ? "w-auto hover:underline focus-visible:underline" : "rounded-lg px-3.5 py-2 active:scale-95 shadow-sm hover:shadow",
+				!U(i) && (e.size === "small" ? "min-h-10" : "min-h-11"),
+				!U(i) && U(n) && "inline-flex items-center justify-center",
 				!U(i) && e.size === "full" && "w-full",
 				!U(i) && e.size === "auto" && "w-auto",
 				e.size === "small" && "text-sm",
@@ -328,11 +322,11 @@ var ye = Object.defineProperty, be = Object.getOwnPropertyDescriptor, xe = Objec
 		}, {
 			default: q(() => [l("div", Ze, [e.loading ? (j(), c("svg", {
 				key: 0,
-				class: C(["animate-spin h-4 w-4 transition-all duration-300 ease-in-out mr-2", U(p)]),
+				class: C(["animate-spin h-4 w-4 transition-all duration-300 ease-in-out mr-2", U(f)]),
 				xmlns: "http://www.w3.org/2000/svg",
 				fill: "none",
 				viewBox: "0 0 24 24"
-			}, [...n[0] ||= [l("circle", {
+			}, [...a[0] ||= [l("circle", {
 				class: "opacity-25",
 				cx: "12",
 				cy: "12",
@@ -377,14 +371,11 @@ var ye = Object.defineProperty, be = Object.getOwnPropertyDescriptor, xe = Objec
 		loading: { type: Boolean }
 	},
 	setup(e) {
-		let t = a(() => e.size === "sm" ? [
-			"outline",
-			"primary-outline",
-			"danger-outline"
-		].includes(e.variant) ? "px-[11px] py-[11px]" : "px-[13px] py-[13px]" : {
+		let t = a(() => ({
+			sm: "size-10",
 			md: "p-1.5",
 			lg: "p-2"
-		}[e.size]), n = a(() => ({
+		})[e.size]), n = a(() => ({
 			sm: "w-4 h-4",
 			md: "w-5 h-5",
 			lg: "w-6 h-6"
@@ -494,7 +485,7 @@ var ye = Object.defineProperty, be = Object.getOwnPropertyDescriptor, xe = Objec
 				case "warning": return "bg-warning-50 dark:bg-warning-900/30 text-warning-700 dark:text-warning-400";
 				case "danger": return "bg-danger-50 dark:bg-danger-900/30 text-danger-700 dark:text-danger-400";
 				case "info": return "bg-secondary-50 dark:bg-secondary-900/30 text-secondary-700 dark:text-secondary-400";
-				default: return "bg-slate-100 dark:bg-slate-800 text-slate-700 dark:text-slate-300";
+				default: return "bg-badge-neutral-bg-light dark:bg-badge-neutral-bg-dark text-badge-neutral-text-light dark:text-badge-neutral-text-dark";
 			}
 		}), r = a(() => {
 			switch (t.text) {
@@ -504,18 +495,18 @@ var ye = Object.defineProperty, be = Object.getOwnPropertyDescriptor, xe = Objec
 			}
 		});
 		return (e, t) => (j(), c("span", { class: C([
-			"inline-flex items-center px-2.5 py-0.5 rounded-full font-medium tabular-nums",
+			"inline-flex items-center px-2 py-0.5 rounded-md font-medium tabular-nums",
 			U(n),
 			U(r)
 		]) }, [L(e.$slots, "default")], 2));
 	}
-}), st = ["aria-label"], ct = { class: "bottom-modal__panel relative z-10 flex w-full max-w-none flex-col overflow-hidden rounded-t-3xl bg-bottom-modal-panel-bg-light text-bottom-modal-text-light shadow-[0_-2px_8px_var(--ds-color-black-alpha-12)] dark:bg-bottom-modal-panel-bg-dark dark:text-bottom-modal-text-dark" }, lt = { class: "shrink-0" }, ut = { class: "flex items-start justify-between gap-4 px-6 pb-5 pt-6" }, dt = { class: "min-w-0 flex-1" }, ft = {
+}), st = ["aria-label"], ct = { class: "bottom-modal__panel relative z-10 flex w-full max-w-none flex-col overflow-hidden rounded-t-3xl bg-bottom-modal-panel-bg-light text-bottom-modal-text-light shadow-[0_-2px_8px_var(--ds-color-black-alpha-12)] dark:bg-bottom-modal-panel-bg-dark dark:text-bottom-modal-text-dark" }, lt = { class: "shrink-0" }, ut = { class: "flex items-start justify-between gap-4 px-6 pb-4 pt-6" }, dt = { class: "min-w-0 flex-1" }, ft = {
 	key: 0,
 	class: "text-base font-medium text-bottom-modal-title-text-light dark:text-bottom-modal-title-text-dark"
 }, pt = {
 	key: 1,
 	class: "mt-1 text-sm text-bottom-modal-subtitle-text-light dark:text-bottom-modal-subtitle-text-dark"
-}, mt = { class: "bottom-modal__content min-h-0 flex-1 overflow-y-auto overscroll-contain px-5 py-4" }, ht = /*#__PURE__*/ Ye(/* @__PURE__ */ p({
+}, mt = { class: "bottom-modal__content min-h-0 flex-1 overflow-y-auto overscroll-contain px-6 py-4" }, ht = /*#__PURE__*/ Ye(/* @__PURE__ */ p({
 	__name: "BottomModal",
 	props: {
 		open: { type: Boolean },
@@ -590,7 +581,7 @@ var ye = Object.defineProperty, be = Object.getOwnPropertyDescriptor, xe = Objec
 				key: 0,
 				ref_key: "overlayRef",
 				ref: d,
-				class: "bottom-modal__overlay fixed inset-0 z-[100] flex h-dvh w-full items-end justify-center overflow-hidden text-left focus:outline-none",
+				class: "bottom-modal__overlay fixed inset-0 z-100 flex h-dvh w-full items-end justify-center overflow-hidden text-left focus:outline-none",
 				role: "dialog",
 				"aria-modal": "true",
 				"aria-label": e.title || "Bottom modal",
@@ -622,15 +613,15 @@ var ye = Object.defineProperty, be = Object.getOwnPropertyDescriptor, xe = Objec
 				l("div", mt, [L(t.$slots, "default", {}, void 0, !0)]),
 				t.$slots.footer ? (j(), c("footer", {
 					key: 0,
-					class: C(["shrink-0 px-5 py-4", n.showFooterDivider && "border-t border-bottom-modal-divider-border-light dark:border-bottom-modal-divider-border-dark"])
+					class: C(["shrink-0 px-6 py-4", n.showFooterDivider && "border-t border-bottom-modal-divider-border-light dark:border-bottom-modal-divider-border-dark"])
 				}, [L(t.$slots, "footer", {}, void 0, !0)], 2)) : s("", !0)
 			])], 40, st)) : s("", !0)]),
 			_: 3
 		}, 8, ["duration"])]));
 	}
-}), [["__scopeId", "data-v-5e61467a"]]), gt = {
+}), [["__scopeId", "data-v-7248ef3d"]]), gt = {
 	key: 0,
-	class: "px-6 pt-5"
+	class: "px-4 pt-4"
 }, _t = { class: "flex-1 min-w-0" }, vt = {
 	key: 0,
 	class: "text-base font-semibold tracking-tight text-card-title-text-light dark:text-card-title-text-dark"
@@ -772,11 +763,11 @@ var ye = Object.defineProperty, be = Object.getOwnPropertyDescriptor, xe = Objec
 					key: 0,
 					ref_key: "dialogRef",
 					ref: p,
-					class: "rutely-modal fixed inset-0 z-[100] flex items-center justify-center bg-modal-scrim-bg-light dark:bg-modal-scrim-bg-dark backdrop-blur-sm p-0 m-0 border-0 w-full h-full focus:outline-none",
+					class: "rutely-modal fixed inset-0 z-100 flex items-center justify-center bg-modal-scrim-bg-light dark:bg-modal-scrim-bg-dark backdrop-blur-sm p-4 m-0 border-0 w-full h-full max-w-none max-h-none focus:outline-none",
 					onClose: m,
 					onClick: oe(h, ["self"]),
 					onKeydown: g
-				}, [l("div", { class: C(["relative bg-modal-panel-bg-light dark:bg-modal-panel-bg-dark rounded-xl shadow-xl w-full p-6 transform transition-all duration-300 border border-default-light dark:border-default-dark", [U(u), e.open ? "scale-100 opacity-100" : "scale-95 opacity-0"]]) }, [l("div", null, [l("div", Mt, [l("div", Nt, [e.title ? (j(), c("div", Pt, B(e.title), 1)) : s("", !0), e.subtitle ? (j(), c("div", Ft, B(e.subtitle), 1)) : s("", !0)]), l("div", It, [L(t.$slots, "headerActions", {}, void 0, !0), l("button", {
+				}, [l("div", { class: C(["relative bg-modal-panel-bg-light dark:bg-modal-panel-bg-dark rounded-xl shadow-lg w-full p-6 transform transition-all duration-300 border border-default-light dark:border-default-dark", [U(u), e.open ? "scale-100 opacity-100" : "scale-95 opacity-0"]]) }, [l("div", null, [l("div", Mt, [l("div", Nt, [e.title ? (j(), c("div", Pt, B(e.title), 1)) : s("", !0), e.subtitle ? (j(), c("div", Ft, B(e.subtitle), 1)) : s("", !0)]), l("div", It, [L(t.$slots, "headerActions", {}, void 0, !0), l("button", {
 					onClick: m,
 					"aria-label": "Cerrar",
 					class: "text-modal-close-text-light dark:text-modal-close-text-dark hover:text-modal-close-text-hover-light dark:hover:text-modal-close-text-hover-dark rounded-lg p-1 focus:outline-none focus:ring-2 focus:ring-modal-close-ring-focus-light dark:focus:ring-modal-close-ring-focus-dark",
@@ -797,7 +788,7 @@ var ye = Object.defineProperty, be = Object.getOwnPropertyDescriptor, xe = Objec
 			})]);
 		};
 	}
-}), [["__scopeId", "data-v-6ca885f0"]]), zt = /* @__PURE__ */ p({
+}), [["__scopeId", "data-v-683dc239"]]), zt = /* @__PURE__ */ p({
 	__name: "DropdownAnimation",
 	setup(e) {
 		return (e, t) => (j(), o(i, {
@@ -904,7 +895,7 @@ var ye = Object.defineProperty, be = Object.getOwnPropertyDescriptor, xe = Objec
 		if (!i) throw Error("SearchableSelect: no request instance provided. Call app.provide(useRequestKey, useRequest) in the consuming app.");
 		let { get: u } = i(), p = F(!1), m = F(""), h = F([]), g = F([]), y = F(/* @__PURE__ */ new Map()), b = F(null), x = F([]), S = F(!1), w = F(), T = F(), E = F(""), D = F(!1), k = F(!1), M = null, N = (e) => {
 			m.value !== e && (M = e, m.value = e);
-		}, P = (e) => e != null && e !== "", L = a(() => P(r.value) ? b.value && b.value.value === r.value ? b.value : h.value.find((e) => e.value === r.value) || g.value.find((e) => e.value === r.value) : null), R = a(() => P(r.value)), V = a(() => "absolute w-full bg-form-suggestion-panel-bg-light dark:bg-form-suggestion-panel-bg-dark border border-default-light dark:border-default-dark rounded-xl shadow-lg z-[9999] mt-2 overflow-hidden"), ee = a(() => Array.isArray(r.value) ? r.value : []), H = (e, t) => {
+		}, P = (e) => e != null && e !== "", L = a(() => P(r.value) ? b.value && b.value.value === r.value ? b.value : h.value.find((e) => e.value === r.value) || g.value.find((e) => e.value === r.value) : null), R = a(() => P(r.value)), V = a(() => "absolute w-full bg-form-suggestion-panel-bg-light dark:bg-form-suggestion-panel-bg-dark border border-default-light dark:border-default-dark rounded-xl shadow-lg z-9999 mt-2 overflow-hidden"), ee = a(() => Array.isArray(r.value) ? r.value : []), H = (e, t) => {
 			let n = t.toLocaleLowerCase();
 			return [e.label, ...e.subtitles].some((e) => e.toLocaleLowerCase().includes(n));
 		}, te = (e) => g.value.filter((t) => H(t, e)), ne = (t) => e.multiple ? ee.value.includes(t.value) : L.value?.value === t.value, G = 0, ie = async () => {
@@ -1133,7 +1124,7 @@ var ye = Object.defineProperty, be = Object.getOwnPropertyDescriptor, xe = Objec
 									e.leftIcon ? "pl-10" : "pl-4",
 									e.clearable && !e.disabled && !e.multiple && U(R) ? "pr-16" : "pr-10",
 									r ? "border-danger-light dark:border-danger-dark" : "",
-									e.small ? "py-2" : "py-3"
+									e.small ? "h-10" : "h-11"
 								]),
 								disabled: e.disabled
 							}, null, 42, Wt), [[re, U(m)]]),
@@ -1153,7 +1144,7 @@ var ye = Object.defineProperty, be = Object.getOwnPropertyDescriptor, xe = Objec
 						]),
 						e.multiple && U(x).length ? (j(), c("div", Jt, [(j(!0), c(n, null, I(U(x), (e) => (j(), c("span", {
 							key: e.value,
-							class: "inline-flex items-center gap-1 rounded-full bg-primary-100 dark:bg-primary-900/30 text-primary-700 dark:text-primary-300 px-3 py-1"
+							class: "inline-flex items-center gap-1 rounded-md bg-primary-100 dark:bg-primary-900/30 text-primary-700 dark:text-primary-300 px-2 py-1"
 						}, [d(B(e.label) + " ", 1), l("button", {
 							type: "button",
 							onClick: (t) => ae(e.value, g),
@@ -11405,7 +11396,7 @@ var Ld = {
 									e.leftIcon ? "pl-10" : "pl-4",
 									e.rightIcon || S.value ? "pr-10" : "pr-4",
 									g ? "border-danger-light dark:border-danger-dark" : "",
-									e.small ? "py-2" : "py-3"
+									e.small ? "h-10" : "h-11"
 								]),
 								disabled: e.disabled,
 								autocomplete: e.autocomplete
@@ -11453,7 +11444,7 @@ var Ld = {
 								"w-full bg-form-control-bg-light dark:bg-form-control-bg-dark text-form-control-text-light dark:text-form-control-text-dark placeholder-form-control-placeholder-text-light dark:placeholder-form-control-placeholder-text-dark border border-input-light dark:border-input-dark px-4 rounded-lg focus:outline-none focus:ring-2 focus:ring-primary-500 focus:border-form-control-border-focus-light dark:focus:border-form-control-border-focus-dark pl-10 disabled:cursor-not-allowed",
 								e.rightIcon || S.value || e.type === "money" ? "pr-10" : "pr-4",
 								g ? "border-danger-light dark:border-danger-dark" : "",
-								e.small ? "py-2" : "py-3"
+								e.small ? "h-10" : "h-11"
 							])
 						}, null, 42, Zd)), [[U(t), y.value.config]]) : J((j(), c("input", x({
 							key: 2,
@@ -11472,7 +11463,7 @@ var Ld = {
 								e.leftIcon ? "pl-10" : "pl-4",
 								e.rightIcon || S.value ? "pr-10" : "pr-4",
 								g ? "border-danger-light dark:border-danger-dark" : "",
-								e.small ? "py-2" : "py-3"
+								e.small ? "h-10" : "h-11"
 							]
 						}), null, 16, Xd)), [[U(dr), n.value]]),
 						e.type === "money" ? (j(), c("div", Qd, [(j(), o(z(U(Ie)), { class: C([e.small ? "h-4 w-4" : "h-5 w-5", "text-form-control-icon-text-light dark:text-form-control-icon-text-dark hover:text-form-control-icon-text-hover-light dark:hover:text-form-control-icon-text-hover-dark transition-colors duration-200"]) }, null, 8, ["class"]))])) : s("", !0),
@@ -11632,7 +11623,7 @@ var Ld = {
 	}),
 	emits: ["update:modelValue"],
 	setup(e) {
-		let t = e, r = W(e, "modelValue"), i = F(!1), u = F(), p = a(() => t.items.find((e) => e.value === r.value)), m = a(() => `absolute w-48 max-h-60 bg-dropdown-panel-bg-light dark:bg-dropdown-panel-bg-dark backdrop-blur-sm border border-dropdown-panel-border-light dark:border-dropdown-panel-border-dark rounded-xl shadow-lg z-[9999] ${{
+		let t = e, r = W(e, "modelValue"), i = F(!1), u = F(), p = a(() => t.items.find((e) => e.value === r.value)), m = a(() => `absolute w-48 max-h-60 bg-dropdown-panel-bg-light dark:bg-dropdown-panel-bg-dark backdrop-blur-sm border border-dropdown-panel-border-light dark:border-dropdown-panel-border-dark rounded-xl shadow-lg z-9999 ${{
 			"bottom-left": "left-0 top-full mt-2",
 			"bottom-right": "right-0 top-full mt-2",
 			"top-left": "left-0 bottom-full mb-2",
@@ -11659,7 +11650,7 @@ var Ld = {
 				ref: u
 			}, [f(a, {
 				variant: e.triggerVariant,
-				size: e.triggerSize,
+				size: e.triggerSmall && e.triggerSize === "auto" ? "small" : e.triggerSize,
 				icon: U(Ne),
 				iconPosition: "right",
 				iconClass: U(i) ? "rotate-180 transition-transform duration-200" : "transition-transform duration-200",
@@ -11728,14 +11719,14 @@ var Ld = {
 					size: "small",
 					icon: U(Pe),
 					"icon-class": "h-4 w-4",
-					class: "px-2.5!",
+					class: "size-10 p-0!",
 					onClick: r[0] ||= (t) => u(e.internalPaginationServer.current_page - 1)
 				}, null, 8, ["disabled", "icon"]),
 				l("div", hf, [(j(!0), c(n, null, I(s.value, (t) => (j(), c(n, { key: t }, [t === -1 ? (j(), c("span", gf, "...")) : (j(), o(i, {
 					key: 0,
 					variant: t === e.internalPaginationServer.current_page ? "primary" : "outline",
 					size: "small",
-					class: "tabular-nums",
+					class: "min-w-10 px-1! tabular-nums",
 					onClick: (e) => u(t)
 				}, {
 					default: q(() => [d(B(t), 1)]),
@@ -11747,7 +11738,7 @@ var Ld = {
 					size: "small",
 					icon: U(Fe),
 					"icon-class": "h-4 w-4",
-					class: "px-2.5!",
+					class: "size-10 p-0!",
 					onClick: r[1] ||= (t) => u(e.internalPaginationServer.current_page + 1)
 				}, null, 8, ["disabled", "icon"])
 			])]);
@@ -11867,8 +11858,8 @@ function Tf() {
 //#region src/components/DataTable.vue?vue&type=script&setup=true&lang.ts
 var Ef = {
 	key: 0,
-	class: "mb-4 flex justify-between items-center"
-}, Df = { class: "flex items-center relative" }, Of = { class: "relative w-64" }, kf = {
+	class: "mb-4 flex justify-between items-center gap-3"
+}, Df = { class: "flex items-center relative" }, Of = { class: "relative w-full max-w-64" }, kf = {
 	key: 0,
 	"aria-hidden": "true",
 	class: "pointer-events-none absolute right-3 top-1/2 transform -translate-y-1/2"
@@ -11988,7 +11979,7 @@ var Ef = {
 					"onUpdate:modelValue": r[0] ||= (e) => v(S) ? S.value = e : null,
 					items: E,
 					"trigger-small": !0,
-					class: "w-20"
+					class: "min-w-20"
 				}, null, 8, ["modelValue"])]), l("div", Of, [f(a, {
 					modelValue: U(_),
 					"onUpdate:modelValue": r[1] ||= (e) => v(_) ? _.value = e : null,
@@ -12125,7 +12116,7 @@ var Ef = {
 			return j(), c("div", {
 				ref_key: "menuRef",
 				ref: u,
-				class: C(["relative", { "z-[9999]": a.value }])
+				class: C(["relative", { "z-9999": a.value }])
 			}, [f(h, {
 				icon: e.icon,
 				variant: e.buttonVariant,
@@ -12144,7 +12135,7 @@ var Ef = {
 						...p.value,
 						visibility: m.value ? "visible" : "hidden"
 					}),
-					class: "fixed z-[10000] max-h-[calc(100vh-1rem)] w-48 overflow-y-auto rounded-xl border border-default-light dark:border-default-dark bg-dropdown-menu-panel-bg-light py-1 shadow-lg dark:bg-dropdown-menu-panel-bg-dark"
+					class: "fixed z-10000 max-h-[calc(100vh-1rem)] w-48 overflow-y-auto rounded-xl border border-default-light dark:border-default-dark bg-dropdown-menu-panel-bg-light py-1 shadow-lg dark:bg-dropdown-menu-panel-bg-dark"
 				}, [(j(!0), c(n, null, I(e.items, (e) => (j(), c("button", {
 					key: e.action,
 					type: "button",
@@ -12220,7 +12211,7 @@ var Ef = {
 							e.leftIcon ? "pl-10" : "pl-4",
 							"pr-10",
 							u ? "border-danger-light dark:border-danger-dark" : "",
-							e.small ? "py-2" : "py-3"
+							e.small ? "h-10" : "h-11"
 						])
 					}, [U(r) ? (j(), c("option", np, B(U(r)), 1)) : s("", !0), (j(!0), c(n, null, I(e.options, (e) => (j(), c("option", {
 						key: e.value,
@@ -12287,7 +12278,7 @@ var Ef = {
 				class: [
 					"w-full bg-form-control-bg-light dark:bg-form-control-bg-dark text-form-control-text-light dark:text-form-control-text-dark placeholder-form-control-placeholder-text-light dark:placeholder-form-control-placeholder-text-dark border border-input-light dark:border-input-dark px-4 rounded-lg focus:outline-none focus:ring-2 focus:ring-primary-500 focus:border-form-control-border-focus-light dark:focus:border-form-control-border-focus-dark",
 					i ? "border-danger-light dark:border-danger-dark" : "",
-					e.small ? "py-2" : "py-3"
+					e.small ? "py-2" : "py-2.5"
 				]
 			}), null, 16, lp)]), l("div", up, [f(U(le), {
 				name: e.name,
@@ -12373,7 +12364,7 @@ var Ef = {
 		return (t, n) => (j(), o(z(r.value), {
 			to: e.to,
 			class: C([
-				"w-[42px] h-[42px] flex items-center justify-center transition-colors cursor-pointer",
+				"w-10 h-10 flex items-center justify-center transition-colors cursor-pointer",
 				e.rounded ? "rounded-full" : "rounded-lg",
 				i.value
 			])
@@ -12404,18 +12395,18 @@ var Ef = {
 		}), (t, n) => (j(), o(r, { to: "body" }, [f(i, { name: "lightbox-fade" }, {
 			default: q(() => [e.open ? (j(), c("div", {
 				key: 0,
-				class: "fixed inset-0 z-[110] flex cursor-zoom-out items-center justify-center bg-black/90 p-4 sm:p-8",
+				class: "fixed inset-0 z-110 flex cursor-zoom-out items-center justify-center bg-black/90 p-4 sm:p-8",
 				onClick: l
 			}, [e.src ? (j(), c("img", {
 				key: 0,
 				src: e.src,
 				alt: "Vista ampliada",
-				class: "max-h-full max-w-full rounded-lg object-contain shadow-2xl"
+				class: "max-h-full max-w-full rounded-lg object-contain"
 			}, null, 8, hp)) : s("", !0)])) : s("", !0)]),
 			_: 1
 		})]));
 	}
-}), [["__scopeId", "data-v-1bea9514"]]), _p = { class: "text-base font-medium text-info-item-label-text-light dark:text-info-item-label-text-dark block mb-1" }, vp = { class: "text-info-item-value-text-light dark:text-info-item-value-text-dark text-base w-fit" }, yp = /* @__PURE__ */ p({
+}), [["__scopeId", "data-v-490cdd34"]]), _p = { class: "text-base font-medium text-info-item-label-text-light dark:text-info-item-label-text-dark block mb-1" }, vp = { class: "text-info-item-value-text-light dark:text-info-item-value-text-dark text-base w-fit" }, yp = /* @__PURE__ */ p({
 	__name: "InfoItem",
 	props: {
 		label: {},
@@ -12431,9 +12422,9 @@ var Ef = {
 }), bp = {
 	key: 0,
 	class: "h-12 w-12 shrink-0 overflow-hidden rounded-full"
-}, xp = ["src", "alt"], Sp = { class: "min-w-0 flex-1" }, Cp = { class: "block break-words text-sm font-medium text-item-title-text-light dark:text-item-title-text-dark" }, wp = {
+}, xp = ["src", "alt"], Sp = { class: "min-w-0 flex-1" }, Cp = { class: "block wrap-break-word text-sm font-medium text-item-title-text-light dark:text-item-title-text-dark" }, wp = {
 	key: 0,
-	class: "mt-0.5 block break-words text-sm text-item-subtitle-text-light dark:text-item-subtitle-text-dark"
+	class: "mt-0.5 block wrap-break-word text-sm text-item-subtitle-text-light dark:text-item-subtitle-text-dark"
 }, Tp = {
 	key: 1,
 	class: "flex shrink-0 items-center justify-center text-item-icon-text-light dark:text-item-icon-text-dark"
@@ -12663,7 +12654,7 @@ var Ef = {
 			return j(), o(i, {
 				to: e.to,
 				"data-active": r.value,
-				class: C(["group relative flex items-center gap-3 py-2.5 px-3 rounded-xl w-full transition-all duration-200 focus:outline-none", [r.value ? e.showActiveBackground ? "bg-sidebar-tab-bg-active-light text-sidebar-tab-text-active-light dark:bg-sidebar-tab-bg-active-dark dark:text-sidebar-tab-text-active-dark" : e.useExternalIndicator ? "bg-sidebar-tab-bg-active-light text-sidebar-tab-text-active-light dark:bg-sidebar-tab-bg-active-dark dark:text-sidebar-tab-text-active-dark lg:bg-transparent lg:dark:bg-transparent" : "text-sidebar-tab-text-active-light dark:text-sidebar-tab-text-active-dark" : "text-sidebar-tab-text-inactive-light hover:bg-sidebar-tab-bg-hover-light dark:text-sidebar-tab-text-inactive-dark dark:hover:bg-sidebar-tab-bg-hover-dark"]])
+				class: C(["group relative flex items-center py-2.5 px-3 rounded-xl w-full transition-all duration-200 focus:outline-none", [e.isCollapsed ? "justify-center" : "gap-3", r.value ? e.showActiveBackground ? "bg-sidebar-tab-bg-active-light text-sidebar-tab-text-active-light dark:bg-sidebar-tab-bg-active-dark dark:text-sidebar-tab-text-active-dark" : e.useExternalIndicator ? "bg-sidebar-tab-bg-active-light text-sidebar-tab-text-active-light dark:bg-sidebar-tab-bg-active-dark dark:text-sidebar-tab-text-active-dark lg:bg-transparent lg:dark:bg-transparent" : "text-sidebar-tab-text-active-light dark:text-sidebar-tab-text-active-dark" : "text-sidebar-tab-text-inactive-light hover:bg-sidebar-tab-bg-hover-light dark:text-sidebar-tab-text-inactive-dark dark:hover:bg-sidebar-tab-bg-hover-dark"]])
 			}, {
 				default: q(() => [(j(), o(z(e.icon), { class: C(["w-5 h-5 shrink-0 transition-colors duration-200", [r.value ? "text-sidebar-tab-text-active-light dark:text-sidebar-tab-text-active-dark" : "text-sidebar-tab-icon-text-light group-hover:text-sidebar-tab-icon-text-hover-light dark:text-sidebar-tab-icon-text-dark dark:group-hover:text-sidebar-tab-icon-text-hover-dark"]]) }, null, 8, ["class"])), l("div", { class: C(["overflow-hidden transition-all duration-300 flex items-center gap-2", e.isCollapsed ? "w-0" : e.textFitContent ? "w-fit" : "w-48"]) }, [
 					l("span", { class: C(["whitespace-nowrap", r.value ? "font-medium" : "font-normal"]) }, B(e.name), 3),
@@ -12673,7 +12664,7 @@ var Ef = {
 					})) : s("", !0),
 					e.hasBadge ? (j(), c("span", {
 						key: 1,
-						class: C(["text-[10px] font-medium px-1.5 py-0.5 rounded-full shrink-0 tabular-nums", [r.value ? "bg-sidebar-tab-badge-bg-active-light text-sidebar-tab-badge-text-light dark:bg-sidebar-tab-badge-bg-active-dark dark:text-sidebar-tab-badge-text-dark" : "bg-sidebar-tab-badge-bg-light text-sidebar-tab-badge-text-light dark:bg-sidebar-tab-badge-bg-dark dark:text-sidebar-tab-badge-text-dark"]])
+						class: C(["text-[10px] font-medium px-1.5 py-0.5 rounded shrink-0 tabular-nums", [r.value ? "bg-sidebar-tab-badge-bg-active-light text-sidebar-tab-badge-text-light dark:bg-sidebar-tab-badge-bg-active-dark dark:text-sidebar-tab-badge-text-dark" : "bg-sidebar-tab-badge-bg-light text-sidebar-tab-badge-text-light dark:bg-sidebar-tab-badge-bg-dark dark:text-sidebar-tab-badge-text-dark"]])
 					}, B(e.badgeText), 3)) : s("", !0)
 				], 2)]),
 				_: 1
@@ -12701,6 +12692,8 @@ function Hp() {
 function Up(e) {
 	let t = ce(), n = F(!1), r = F(!1), i = F({
 		top: "0px",
+		left: "0px",
+		width: "0px",
 		height: "0px",
 		opacity: 0
 	}), a = null, o = (e, t) => {
@@ -12715,6 +12708,8 @@ function Up(e) {
 			let n = e.value.getBoundingClientRect(), r = t.getBoundingClientRect();
 			r.height > 0 ? i.value = {
 				top: `${r.top - n.top}px`,
+				left: `${r.left - n.left}px`,
+				width: `${r.width}px`,
 				height: `${r.height}px`,
 				opacity: 1
 			} : i.value = {
@@ -12726,41 +12721,45 @@ function Up(e) {
 			opacity: 0
 		};
 	}, c = () => {
-		r.value = !0;
+		a && cancelAnimationFrame(a);
 		let e = performance.now(), t = () => {
 			s(), performance.now() - e < 350 ? a = requestAnimationFrame(t) : r.value = !1;
 		};
 		a = requestAnimationFrame(t);
-	}, l = async (t = 3) => {
+	}, l = () => {
+		r.value = !0, c();
+	}, u = async (t = 3) => {
 		if (await S(), !e.value) return;
 		let n = e.value.querySelector("[data-active=\"true\"]");
 		if (n) {
 			let r = e.value.getBoundingClientRect(), a = n.getBoundingClientRect();
 			a.height > 0 ? i.value = {
 				top: `${a.top - r.top}px`,
+				left: `${a.left - r.left}px`,
+				width: `${a.width}px`,
 				height: `${a.height}px`,
 				opacity: 1
-			} : t > 0 && requestAnimationFrame(() => l(t - 1));
-		} else t > 0 ? requestAnimationFrame(() => l(t - 1)) : i.value = {
+			} : t > 0 && requestAnimationFrame(() => u(t - 1));
+		} else t > 0 ? requestAnimationFrame(() => u(t - 1)) : i.value = {
 			...i.value,
 			opacity: 0
 		};
 	};
 	return O(async () => {
-		await S(), l(), requestAnimationFrame(() => {
+		await S(), u(), requestAnimationFrame(() => {
 			requestAnimationFrame(() => {
 				n.value = !0;
 			});
 		});
 	}), A(() => {
 		a && cancelAnimationFrame(a);
-	}), K(() => t.path, () => {
-		l();
+	}), K(() => t.path, async () => {
+		await u(), c();
 	}), {
 		isInitialized: n,
 		isAnimating: r,
 		activeIndicatorStyle: i,
-		trackAnimation: c
+		trackAnimation: l
 	};
 }
 //#endregion
@@ -12790,16 +12789,18 @@ var Wp = { class: "space-y-0.5 relative" }, Gp = ["onClick"], Kp = { class: "ove
 				ref: a,
 				class: "flex-1 px-3 py-2 relative"
 			}, [l("div", {
-				class: C(["absolute left-3 right-3 bg-sidebar-tab-bg-active-light dark:bg-sidebar-tab-bg-active-dark rounded-xl", U(s) ? U(u) ? "transition-opacity duration-150 ease-out" : "transition-all duration-300 ease-out" : ""]),
+				class: C(["absolute bg-sidebar-tab-bg-active-light dark:bg-sidebar-tab-bg-active-dark rounded-xl hidden lg:block", U(s) ? U(u) ? "transition-opacity duration-150 ease-out" : "transition-all duration-300 ease-out" : ""]),
 				style: T({
 					top: U(d).top,
+					left: U(d).left,
+					width: U(d).width,
 					height: U(d).height,
 					opacity: U(d).opacity
 				})
 			}, null, 6), l("ul", Wp, [(j(!0), c(n, null, I(t.menuItems, (t) => (j(), c("li", { key: t.route }, [t.children?.length ? (j(), c(n, { key: 0 }, [l("button", {
-				class: C(["group relative flex items-center gap-3 py-2.5 px-3 rounded-xl w-full transition-all duration-200 outline-none", [g(t) ? "text-sidebar-tab-group-text-active-light dark:text-sidebar-tab-group-text-active-dark" : "text-sidebar-tab-text-inactive-light hover:bg-sidebar-tab-bg-hover-light dark:text-sidebar-tab-text-inactive-dark dark:hover:bg-sidebar-tab-bg-hover-dark"]]),
+				class: C(["group relative flex items-center py-2.5 px-3 rounded-xl w-full transition-all duration-200 outline-none", [e.isCollapsed ? "justify-center" : "gap-3", g(t) ? e.isCollapsed ? "bg-sidebar-tab-bg-active-light text-sidebar-tab-text-active-light dark:bg-sidebar-tab-bg-active-dark dark:text-sidebar-tab-text-active-dark" : "text-sidebar-tab-group-text-active-light dark:text-sidebar-tab-group-text-active-dark" : "text-sidebar-tab-text-inactive-light hover:bg-sidebar-tab-bg-hover-light dark:text-sidebar-tab-text-inactive-dark dark:hover:bg-sidebar-tab-bg-hover-dark"]]),
 				onClick: (e) => v(t.route)
-			}, [(j(), o(z(t.icon), { class: C(["w-5 h-5 shrink-0 transition-colors duration-200", [g(t) ? "text-sidebar-tab-group-text-active-light dark:text-sidebar-tab-group-text-active-dark" : "text-sidebar-tab-icon-text-light group-hover:text-sidebar-tab-icon-text-hover-light dark:text-sidebar-tab-icon-text-dark dark:group-hover:text-sidebar-tab-icon-text-hover-dark"]]) }, null, 8, ["class"])), l("div", { class: C(["overflow-hidden transition-all duration-300 flex items-center justify-between flex-1", e.isCollapsed ? "w-0" : "w-48"]) }, [l("span", { class: C([g(t) ? "font-medium" : "font-normal", "whitespace-nowrap"]) }, B(t.name), 3), f(U(Ne), { class: C(["w-4 h-4 shrink-0 transition-transform duration-300 ease-in-out", _(t) ? "rotate-180" : ""]) }, null, 8, ["class"])], 2)], 10, Gp), l("div", { class: C(["grid transition-all duration-300 ease-in-out", _(t) && !e.isCollapsed ? "grid-rows-[1fr]" : "grid-rows-[0fr]"]) }, [l("div", Kp, [l("ul", qp, [(j(!0), c(n, null, I(t.children, (t) => (j(), c("li", { key: t.route }, [f(p, {
+			}, [(j(), o(z(t.icon), { class: C(["w-5 h-5 shrink-0 transition-colors duration-200", [g(t) ? e.isCollapsed ? "text-sidebar-tab-text-active-light dark:text-sidebar-tab-text-active-dark" : "text-sidebar-tab-group-text-active-light dark:text-sidebar-tab-group-text-active-dark" : "text-sidebar-tab-icon-text-light group-hover:text-sidebar-tab-icon-text-hover-light dark:text-sidebar-tab-icon-text-dark dark:group-hover:text-sidebar-tab-icon-text-hover-dark"]]) }, null, 8, ["class"])), l("div", { class: C(["overflow-hidden transition-all duration-300 flex items-center justify-between", e.isCollapsed ? "w-0" : "w-48 flex-1"]) }, [l("span", { class: C([g(t) ? "font-medium" : "font-normal", "whitespace-nowrap"]) }, B(t.name), 3), f(U(Ne), { class: C(["w-4 h-4 shrink-0 transition-transform duration-300 ease-in-out", _(t) ? "rotate-180" : ""]) }, null, 8, ["class"])], 2)], 10, Gp), l("div", { class: C(["grid transition-all duration-300 ease-in-out", _(t) && !e.isCollapsed ? "grid-rows-[1fr]" : "grid-rows-[0fr]"]) }, [l("div", Kp, [l("ul", qp, [(j(!0), c(n, null, I(t.children, (t) => (j(), c("li", { key: t.route }, [f(p, {
 				to: t.route,
 				name: t.name,
 				icon: t.icon,
@@ -12882,15 +12883,15 @@ var $p = { class: "p-4 border-b-2 border-default-light dark:border-default-dark 
 				}, null, 8, nm)]), l("div", rm, [l("h1", im, B(U(i)), 1), l("p", am, B(U(u)), 1)])])), U(Yp) ? (j(), c("button", {
 					key: 1,
 					onClick: t[0] ||= (t) => e.$emit("close"),
-					class: "w-8 h-8 rounded-lg flex items-center justify-center transition-colors flex-shrink-0 bg-sidebar-collapse-bg-light hover:bg-sidebar-collapse-bg-hover-light dark:bg-sidebar-collapse-bg-dark dark:hover:bg-sidebar-collapse-bg-hover-dark"
+					class: "w-8 h-8 rounded-lg flex items-center justify-center transition-colors shrink-0 bg-sidebar-collapse-bg-light hover:bg-sidebar-collapse-bg-hover-light dark:bg-sidebar-collapse-bg-dark dark:hover:bg-sidebar-collapse-bg-hover-dark"
 				}, [f(U(qe), { class: "w-4 h-4 text-sidebar-collapse-icon-text-light dark:text-sidebar-collapse-icon-text-dark" })])) : n.isCollapsed ? (j(), c("button", {
 					key: 3,
 					onClick: y,
-					class: "w-8 h-8 rounded-lg flex items-center justify-center transition-colors flex-shrink-0 bg-sidebar-collapse-bg-light hover:bg-sidebar-collapse-bg-hover-light dark:bg-sidebar-collapse-bg-dark dark:hover:bg-sidebar-collapse-bg-hover-dark"
+					class: "w-8 h-8 rounded-lg flex items-center justify-center transition-colors shrink-0 bg-sidebar-collapse-bg-light hover:bg-sidebar-collapse-bg-hover-light dark:bg-sidebar-collapse-bg-dark dark:hover:bg-sidebar-collapse-bg-hover-dark"
 				}, [f(U(Fe), { class: "w-4 h-4 text-sidebar-collapse-icon-text-light dark:text-sidebar-collapse-icon-text-dark" })])) : (j(), c("button", {
 					key: 2,
 					onClick: y,
-					class: "w-8 h-8 rounded-lg flex items-center justify-center transition-colors flex-shrink-0 ml-auto bg-sidebar-collapse-bg-light hover:bg-sidebar-collapse-bg-hover-light dark:bg-sidebar-collapse-bg-dark dark:hover:bg-sidebar-collapse-bg-hover-dark"
+					class: "w-8 h-8 rounded-lg flex items-center justify-center transition-colors shrink-0 ml-auto bg-sidebar-collapse-bg-light hover:bg-sidebar-collapse-bg-hover-light dark:bg-sidebar-collapse-bg-dark dark:hover:bg-sidebar-collapse-bg-hover-dark"
 				}, [f(U(Pe), { class: "w-4 h-4 text-sidebar-collapse-icon-text-light dark:text-sidebar-collapse-icon-text-dark" })]))], 2)]),
 				l("div", om, [f(a, {
 					"is-collapsed": n.isCollapsed,
@@ -12901,7 +12902,7 @@ var $p = { class: "p-4 border-b-2 border-default-light dark:border-default-dark 
 					onClick: t[1] ||= (...e) => U(g) && U(g)(...e),
 					class: C(["w-full flex items-center gap-3 px-3 py-2 rounded-lg transition-colors bg-sidebar-theme-toggle-bg-light hover:bg-sidebar-theme-toggle-bg-hover-light dark:bg-sidebar-theme-toggle-bg-dark dark:hover:bg-sidebar-theme-toggle-bg-hover-dark", n.isCollapsed ? "justify-center" : ""]),
 					"aria-label": "Toggle theme"
-				}, [(j(), o(z(_.value), { class: "w-5 h-5 text-sidebar-theme-toggle-content-text-light dark:text-sidebar-theme-toggle-content-text-dark flex-shrink-0" })), n.isCollapsed ? s("", !0) : (j(), c("span", lm, B(U(h) ? "Modo claro" : "Modo oscuro"), 1))], 2)])
+				}, [(j(), o(z(_.value), { class: "w-5 h-5 text-sidebar-theme-toggle-content-text-light dark:text-sidebar-theme-toggle-content-text-dark shrink-0" })), n.isCollapsed ? s("", !0) : (j(), c("span", lm, B(U(h) ? "Modo claro" : "Modo oscuro"), 1))], 2)])
 			], 2);
 		};
 	}
@@ -12917,9 +12918,11 @@ var $p = { class: "p-4 border-b-2 border-default-light dark:border-default-dark 
 				ref: t,
 				class: "relative space-y-2 flex gap-4 overflow-x-auto lg:flex-col lg:gap-0 lg:overflow-x-hidden"
 			}, [l("div", {
-				class: C(["absolute left-0 right-0 bg-sidebar-tab-bg-active-light dark:bg-sidebar-tab-bg-active-dark rounded-xl hidden lg:block", U(r) ? "transition-all duration-300 ease-out" : ""]),
+				class: C(["absolute bg-sidebar-tab-bg-active-light dark:bg-sidebar-tab-bg-active-dark rounded-xl hidden lg:block", U(r) ? "transition-all duration-300 ease-out" : ""]),
 				style: T({
 					top: U(i).top,
+					left: U(i).left,
+					width: U(i).width,
 					height: U(i).height,
 					opacity: U(i).opacity
 				})
@@ -13025,10 +13028,10 @@ var gm = { class: "fixed top-0 right-0 flex flex-col-reverse p-4 overflow-hidden
 	class: "text-2xl font-bold text-stat-card-value-text-light dark:text-stat-card-value-text-dark mt-1 tabular-nums"
 }, Sm = {
 	key: 0,
-	class: "mt-4 flex items-center"
+	class: "mt-4 flex items-center gap-1"
 }, Cm = {
 	key: 1,
-	class: "text-sm text-stat-card-description-text-light dark:text-stat-card-description-text-dark ml-1"
+	class: "text-sm text-stat-card-description-text-light dark:text-stat-card-description-text-dark"
 }, wm = /* @__PURE__ */ p({
 	__name: "StatCard",
 	props: {
@@ -13102,7 +13105,7 @@ var gm = { class: "fixed top-0 right-0 flex flex-col-reverse p-4 overflow-hidden
 			type: "button",
 			onClick: n,
 			disabled: e.disabled,
-			class: C(["relative inline-flex h-6 w-11 flex-shrink-0 cursor-pointer rounded-full border-2 border-transparent transition-colors duration-200 ease-in-out focus:outline-none disabled:opacity-50 disabled:cursor-not-allowed", t.value ? "bg-switch-input-track-bg-on-light dark:bg-switch-input-track-bg-on-dark" : "bg-switch-input-track-bg-off-light dark:bg-switch-input-track-bg-off-dark"])
+			class: C(["relative inline-flex h-6 w-11 shrink-0 cursor-pointer rounded-full border-2 border-transparent transition-colors duration-200 ease-in-out focus:outline-none disabled:opacity-50 disabled:cursor-not-allowed", t.value ? "bg-switch-input-track-bg-on-light dark:bg-switch-input-track-bg-on-dark" : "bg-switch-input-track-bg-off-light dark:bg-switch-input-track-bg-off-dark"])
 		}, [l("span", { class: C(["pointer-events-none inline-block h-5 w-5 transform rounded-full bg-switch-input-thumb-bg-light dark:bg-switch-input-thumb-bg-dark shadow ring-0 transition duration-200 ease-in-out", t.value ? "translate-x-5" : "translate-x-0"]) }, null, 2)], 10, Dm), e.showLabel ? (j(), c("span", Om, B(t.value ? e.trueLabel : e.falseLabel), 1)) : s("", !0)])]));
 	}
 }), Am = { class: "space-y-4" }, jm = ["aria-label"], Mm = ["data-tabs-indicator"], Nm = [
@@ -13124,7 +13127,7 @@ var gm = { class: "fixed top-0 right-0 flex flex-col-reverse p-4 overflow-hidden
 	emits: ["update:modelValue", "change"],
 	setup(e, { emit: t }) {
 		let r = e, u = t, d = te(), p = F(null), m = F([]), h = F(null), g = a(() => ({
-			segmented: "w-full space-x-2 rounded-lg bg-tabs-segmented-bg-light px-3 py-2 dark:bg-tabs-segmented-bg-dark",
+			segmented: "w-full space-x-2 rounded-xl bg-tabs-segmented-bg-light px-3 py-2 dark:bg-tabs-segmented-bg-dark",
 			pills: "pill-tab-list flex-wrap items-center gap-2",
 			underline: "w-full min-w-max items-center gap-2 border-b border-muted-light dark:border-muted-dark"
 		})[r.variant]), _ = a(() => ({
@@ -13258,7 +13261,7 @@ var gm = { class: "fixed top-0 right-0 flex flex-col-reverse p-4 overflow-hidden
 			_: 3
 		})])]));
 	}
-}), [["__scopeId", "data-v-d97d4c27"]]), Lm = ["src", "alt"], Rm = /* @__PURE__ */ p({
+}), [["__scopeId", "data-v-f4d22a3c"]]), Lm = ["src", "alt"], Rm = /* @__PURE__ */ p({
 	__name: "UserAvatar",
 	props: {
 		imageUrl: { default: null },
@@ -13291,7 +13294,7 @@ var gm = { class: "fixed top-0 right-0 flex flex-col-reverse p-4 overflow-hidden
 			class: "w-full h-full object-cover"
 		}, null, 8, Lm)) : (j(), c("div", {
 			key: 1,
-			class: C(["w-full h-full flex items-center justify-center bg-linear-to-br from-primary-500 to-secondary-500 text-white font-semibold", U(r)])
+			class: C(["w-full h-full flex items-center justify-center bg-avatar-bg-light dark:bg-avatar-bg-dark text-avatar-text-light dark:text-avatar-text-dark font-semibold", U(r)])
 		}, B(U(t)), 3))], 2));
 	}
 }), zm = { class: "flex -space-x-2" }, Bm = /* @__PURE__ */ p({
@@ -13302,7 +13305,7 @@ var gm = { class: "fixed top-0 right-0 flex flex-col-reverse p-4 overflow-hidden
 			key: n,
 			class: "relative"
 		}, [l("div", {
-			class: "w-8 h-8 rounded-full bg-gradient-to-r from-primary-500 to-secondary-500 flex items-center justify-center text-white text-xs font-medium border-2 border-avatar-light dark:border-avatar-dark",
+			class: "w-8 h-8 rounded-full bg-avatar-bg-light dark:bg-avatar-bg-dark flex items-center justify-center text-avatar-text-light dark:text-avatar-text-dark text-xs font-medium border-2 border-avatar-light dark:border-avatar-dark",
 			style: T({ zIndex: e.users.length - n })
 		}, B(t.initials), 5)]))), 128))]));
 	}
@@ -13422,7 +13425,7 @@ var gm = { class: "fixed top-0 right-0 flex flex-col-reverse p-4 overflow-hidden
 			})], 512)]);
 		};
 	}
-}), nh = { class: "flex items-start justify-between gap-4 flex-col md:flex-row" }, rh = { class: "space-y-2" }, ih = { class: "text-3xl font-bold text-view-header-title-text-light dark:text-view-header-title-text-dark" }, ah = { class: "flex space-x-2 justify-start flex-col gap-3 md:gap-0 md:flex-row items-center" }, oh = { class: "text-view-header-subtitle-text-light dark:text-view-header-subtitle-text-dark text-sm" }, sh = { class: "flex items-center space-x-3" }, ch = /* @__PURE__ */ p({
+}), nh = { class: "flex items-start justify-between gap-4 flex-col md:flex-row" }, rh = { class: "space-y-2" }, ih = { class: "text-3xl font-bold text-view-header-title-text-light dark:text-view-header-title-text-dark" }, ah = { class: "flex flex-col items-start gap-2 md:flex-row md:items-center" }, oh = { class: "text-view-header-subtitle-text-light dark:text-view-header-subtitle-text-dark text-sm" }, sh = { class: "flex items-center space-x-3" }, ch = /* @__PURE__ */ p({
 	__name: "ViewHeader",
 	props: {
 		subtitle: {},
@@ -13445,7 +13448,7 @@ var gm = { class: "fixed top-0 right-0 flex flex-col-reverse p-4 overflow-hidden
 }), lh = { class: "flex items-start gap-3 p-4 rounded-lg border border-warning-muted-light dark:border-warning-muted-dark bg-warning-50 dark:bg-warning-500/15" }, uh = { class: "flex-1 text-sm text-warning-700 dark:text-warning-300" }, dh = /* @__PURE__ */ p({
 	__name: "WarningAlert",
 	setup(e) {
-		return (e, t) => (j(), c("div", lh, [f(U(ke), { class: "w-5 h-5 text-warning-600 dark:text-warning-400 flex-shrink-0 mt-0.5" }), l("div", uh, [L(e.$slots, "default")])]));
+		return (e, t) => (j(), c("div", lh, [f(U(ke), { class: "w-5 h-5 text-warning-600 dark:text-warning-400 shrink-0 mt-0.5" }), l("div", uh, [L(e.$slots, "default")])]));
 	}
 });
 //#endregion
