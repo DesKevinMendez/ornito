@@ -81,7 +81,7 @@ watch(() => props.isCollapsed, () => {
       <li v-for="item in props.menuItems" :key="item.route">
         <template v-if="item.children?.length">
           <button
-            class="group relative flex items-center py-2.5 px-3 rounded-xl w-full transition-all duration-200 outline-none"
+            class="cursor-pointer group relative flex items-center py-2.5 px-3 rounded-xl w-full transition-all duration-200 outline-none"
             :class="[
               isCollapsed ? 'justify-center' : 'gap-3',
               isChildActive(item)
