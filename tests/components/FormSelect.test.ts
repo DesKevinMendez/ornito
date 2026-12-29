@@ -110,8 +110,8 @@ describe("FormSelect", () => {
     const chevron = wrapper.get("svg");
 
     expect(wrapper.find("label").exists()).toBe(false);
-    expect(select.classes()).toContain("py-2");
-    expect(select.classes()).not.toContain("py-3");
+    expect(select.classes()).toContain("h-10");
+    expect(select.classes()).not.toContain("h-11");
     expect(chevron.classes()).toContain("h-4");
     expect(chevron.classes()).toContain("w-4");
   });

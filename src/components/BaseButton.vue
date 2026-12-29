@@ -8,15 +8,17 @@
       'font-medium transition-all duration-200 relative cursor-pointer',
       'disabled:opacity-50 disabled:cursor-not-allowed',
       'focus:outline-none',
-      isLink ? 'w-auto hover:underline focus-visible:underline' : 'rounded-lg px-4 active:scale-95 shadow-sm hover:shadow',
-      !isLink && verticalPaddingClass,
+      isLink ? 'w-auto hover:underline focus-visible:underline' : 'rounded-lg px-3.5 py-2 active:scale-95 shadow-sm hover:shadow',
+      !isLink && (size === 'small' ? 'min-h-10' : 'min-h-11'),
+      !isLink && hasTo && 'inline-flex items-center justify-center',
       !isLink && size === 'full' && 'w-full',
       !isLink && size === 'auto' && 'w-auto',
       size === 'small' && 'text-sm',
       variantClasses,
     ]"
   >
-    <div class="flex items-center justify-center relative">
+    <!-- h-full keeps the content centered when a fixed height is smaller than the padding -->
+    <div class="flex h-full items-center justify-center relative">
       <!-- Loading spinner -->
       <svg
         v-if="loading"
@@ -119,19 +121,6 @@ const variantClassMap: Record<ButtonVariant, string> = {
 };
 
 const variantClasses = computed(() => variantClassMap[props.variant]);
-const verticalPaddingClass = computed(() => {
-  const outlined = ['outline', 'primary-outline', 'danger-outline'].includes(props.variant);
-
-  if (props.size === 'small') {
-    return outlined ? 'py-2.5' : 'py-[11px]';
-  }
-
-  if (props.variant === 'overlay') {
-    return 'py-[15px]';
-  }
-
-  return outlined ? 'py-3' : 'py-[13px]';
-});
 const spinnerColorClass = computed(() => {
   const textClassMap: Record<ButtonVariant, string> = {
     primary: "text-button-primary-spinner-text-light dark:text-button-primary-spinner-text-dark",

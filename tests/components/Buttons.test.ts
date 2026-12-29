@@ -44,19 +44,19 @@ function mountSmallInput(type: (typeof inputTypes)[number]) {
 }
 
 describe('small control sizing', () => {
-  it.each(inputTypes)('keeps FormInput type=%s on compact vertical padding', (type) => {
+  it.each(inputTypes)('keeps FormInput type=%s on the compact height', (type) => {
     const wrapper = mountSmallInput(type)
 
     expect(wrapper.get('input').classes()).toContain('px-4')
-    expect(wrapper.get('input').classes()).toContain('py-2')
+    expect(wrapper.get('input').classes()).toContain('h-10')
   })
 
   it('sizes small text buttons to match compact form controls', () => {
     const filled = mount(BaseButton, { props: { size: 'small', variant: 'primary' } })
     const outlined = mount(BaseButton, { props: { size: 'small', variant: 'outline' } })
 
-    expect(filled.classes()).toContain('py-[11px]')
-    expect(outlined.classes()).toContain('py-2.5')
+    expect(filled.classes()).toContain('min-h-10')
+    expect(outlined.classes()).toContain('min-h-10')
   })
 
   it('keeps small icon-only buttons square at the compact control height', () => {
@@ -68,12 +68,10 @@ describe('small control sizing', () => {
     })
     const iconButton = mount(IconButton, { props: { icon: TestIcon } })
 
-    expect(filled.classes()).toContain('px-[13px]')
-    expect(filled.classes()).toContain('py-[13px]')
-    expect(outlined.classes()).toContain('px-[11px]')
-    expect(outlined.classes()).toContain('py-[11px]')
-    expect(iconButton.classes()).toContain('w-[42px]')
-    expect(iconButton.classes()).toContain('h-[42px]')
+    expect(filled.classes()).toContain('size-10')
+    expect(outlined.classes()).toContain('size-10')
+    expect(iconButton.classes()).toContain('w-10')
+    expect(iconButton.classes()).toContain('h-10')
   })
 })
 
@@ -89,7 +87,7 @@ describe('link variant', () => {
       expect.arrayContaining(['cursor-pointer', 'hover:underline', 'text-button-link-text-light', 'dark:text-button-link-text-dark']),
     )
 
-    for (const buttonClass of ['w-full', 'px-4', 'shadow-sm', 'rounded-lg']) {
+    for (const buttonClass of ['w-full', 'px-3.5', 'shadow-sm', 'rounded-lg']) {
       expect(wrapper.classes()).not.toContain(buttonClass)
     }
 

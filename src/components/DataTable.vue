@@ -1,19 +1,19 @@
 <template>
   <div>
     <!-- Controls Bar - Search on right, pagination on left -->
-    <div v-if="showSearch && !isLocalData" class="mb-4 flex justify-between items-center">
+    <div v-if="showSearch && !isLocalData" class="mb-4 flex justify-between items-center gap-3">
       <!-- Pagination Dropdown - Left side -->
       <div class="flex items-center relative">
         <Dropdown
           v-model="selectedPageSize"
           :items="pageSizeOptions"
           :trigger-small="true"
-          class="w-20"
+          class="min-w-20"
         />
       </div>
 
       <!-- Search Bar - Right side -->
-      <div class="relative w-64">
+      <div class="relative w-full max-w-64">
         <FormInput
           v-model="searchQuery"
           label=""

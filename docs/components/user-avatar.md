@@ -3,7 +3,7 @@
 ## UserAvatar
 
 Circular avatar — shows `imageUrl` if provided, otherwise falls back to
-initials derived from `name` on a gradient background.
+initials derived from `name` on a solid tint of the primary color.
 
 | Prop | Type | Required | Default |
 | --- | --- | --- | --- |
@@ -31,3 +31,8 @@ itself.
 | Prop | Type | Required | Default |
 | --- | --- | --- | --- |
 | `users` | `User[]` — `{ initials: string; name: string }` | Yes | — |
+
+## Color variables
+
+Both components use `--ds-color-avatar-bg-{light|dark}` and
+`--ds-color-avatar-text-{light|dark}` for the initials.

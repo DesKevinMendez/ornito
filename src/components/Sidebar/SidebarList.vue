@@ -67,10 +67,12 @@ watch(() => props.isCollapsed, () => {
 <template>
   <nav ref="navRef" class="flex-1 px-3 py-2 relative">
     <div
-      class="absolute left-3 right-3 bg-sidebar-tab-bg-active-light dark:bg-sidebar-tab-bg-active-dark rounded-xl"
+      class="absolute bg-sidebar-tab-bg-active-light dark:bg-sidebar-tab-bg-active-dark rounded-xl"
       :class="isInitialized ? (isAnimating ? 'transition-opacity duration-150 ease-out' : 'transition-all duration-300 ease-out') : ''"
       :style="{
         top: activeIndicatorStyle.top,
+        left: activeIndicatorStyle.left,
+        width: activeIndicatorStyle.width,
         height: activeIndicatorStyle.height,
         opacity: activeIndicatorStyle.opacity
       }"

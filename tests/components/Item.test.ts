@@ -16,7 +16,7 @@ describe('Item', () => {
     const wrapper = mount(Item, { props: { title: 'Ana Rivera' } })
 
     expect(wrapper.text()).toBe('Ana Rivera')
-    expect(wrapper.findAll('.break-words')).toHaveLength(1)
+    expect(wrapper.findAll('.wrap-break-word')).toHaveLength(1)
     expect(wrapper.find('img').exists()).toBe(false)
     expect(wrapper.find('svg').exists()).toBe(false)
     expect(wrapper.element.children).toHaveLength(1)
@@ -149,7 +149,7 @@ describe('Item', () => {
     await wrapper.setProps({ subtitle: '', image: '', icon: undefined })
 
     expect(wrapper.text()).toBe('Luis Torres')
-    expect(wrapper.findAll('.break-words')).toHaveLength(1)
+    expect(wrapper.findAll('.wrap-break-word')).toHaveLength(1)
     expect(wrapper.element.children).toHaveLength(1)
   })
 

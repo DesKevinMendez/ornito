@@ -34,7 +34,7 @@
           leftIcon ? 'pl-10' : 'pl-4',
           clearable && !disabled && !multiple && hasSingleSelection ? 'pr-16' : 'pr-10',
           errorMessage ? 'border-danger-light dark:border-danger-dark' : '',
-          small ? 'py-2' : 'py-3',
+          small ? 'h-10' : 'h-11',
         ]"
         :disabled="disabled"
       />
@@ -79,7 +79,7 @@
       <span
         v-for="item in selectedItemsData"
         :key="item.value"
-        class="inline-flex items-center gap-1 rounded-full bg-primary-100 dark:bg-primary-900/30 text-primary-700 dark:text-primary-300 px-3 py-1"
+        class="inline-flex items-center gap-1 rounded-md bg-primary-100 dark:bg-primary-900/30 text-primary-700 dark:text-primary-300 px-2 py-1"
       >
         {{ item.label }}
         <button
@@ -270,7 +270,7 @@ const hasSingleSelection = computed(() => hasValue(modelValue.value));
 
 const dropdownClasses = computed(() => {
   const baseClasses =
-    "absolute w-full bg-form-suggestion-panel-bg-light dark:bg-form-suggestion-panel-bg-dark border border-default-light dark:border-default-dark rounded-xl shadow-lg z-[9999] mt-2 overflow-hidden";
+    "absolute w-full bg-form-suggestion-panel-bg-light dark:bg-form-suggestion-panel-bg-dark border border-default-light dark:border-default-dark rounded-xl shadow-lg z-9999 mt-2 overflow-hidden";
   return baseClasses;
 });
 

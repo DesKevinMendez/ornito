@@ -75,7 +75,7 @@ const isActive = computed(() => {
       />
       <span
         v-if="hasBadge"
-        class="text-[10px] font-medium px-1.5 py-0.5 rounded-full shrink-0 tabular-nums"
+        class="text-[10px] font-medium px-1.5 py-0.5 rounded shrink-0 tabular-nums"
         :class="[
           isActive
             ? 'bg-sidebar-tab-badge-bg-active-light text-sidebar-tab-badge-text-light dark:bg-sidebar-tab-badge-bg-active-dark dark:text-sidebar-tab-badge-text-dark'

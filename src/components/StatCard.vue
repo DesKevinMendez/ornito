@@ -49,11 +49,11 @@ const colorClass = computed(() => {
       <p v-if="isNull" class="text-2xl font-bold text-stat-card-empty-text-light dark:text-stat-card-empty-text-dark mt-1">Sin datos</p>
       <p v-else class="text-2xl font-bold text-stat-card-value-text-light dark:text-stat-card-value-text-dark mt-1 tabular-nums">{{ value }}</p>
     </div>
-    <div v-if="change !== undefined || description" class="mt-4 flex items-center">
+    <div v-if="change !== undefined || description" class="mt-4 flex items-center gap-1">
       <span v-if="change !== undefined" :class="['text-sm font-medium tabular-nums', colorClass]">
         {{ change }}
       </span>
-      <span v-if="description" class="text-sm text-stat-card-description-text-light dark:text-stat-card-description-text-dark ml-1">{{ description }}</span>
+      <span v-if="description" class="text-sm text-stat-card-description-text-light dark:text-stat-card-description-text-dark">{{ description }}</span>
     </div>
   </Card>
 </template>

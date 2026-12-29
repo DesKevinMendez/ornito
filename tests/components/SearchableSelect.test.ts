@@ -182,8 +182,8 @@ describe('SearchableSelect', () => {
 
     expect(wrapper.get('input').attributes('id')).toBe('searchable-select')
     expect(wrapper.get('input').attributes('placeholder')).toBe('Buscar...')
-    expect(wrapper.get('input').classes()).toContain('py-3')
-    expect(wrapper.get('input').classes()).not.toContain('py-2')
+    expect(wrapper.get('input').classes()).toContain('h-11')
+    expect(wrapper.get('input').classes()).not.toContain('h-10')
 
     await focusAndResolveInitialRequest(wrapper)
     await wrapper.find('.cursor-pointer').trigger('click')
@@ -208,8 +208,8 @@ describe('SearchableSelect', () => {
 
     expect(wrapper.get('input').attributes('id')).toBe('person-picker')
     expect(wrapper.get('input').attributes('placeholder')).toBe('Pick a person')
-    expect(wrapper.get('input').classes()).toContain('py-2')
-    expect(wrapper.get('input').classes()).not.toContain('py-3')
+    expect(wrapper.get('input').classes()).toContain('h-10')
+    expect(wrapper.get('input').classes()).not.toContain('h-11')
 
     await focusAndResolveInitialRequest(wrapper)
     await wrapper.find('.cursor-pointer').trigger('click')
@@ -228,7 +228,7 @@ describe('SearchableSelect', () => {
     await wrapper.setProps({ small: true })
 
     expect(wrapper.find('label').exists()).toBeFalsy()
-    expect(wrapper.get('input').classes()).toContain('py-2')
+    expect(wrapper.get('input').classes()).toContain('h-10')
   })
 
   it('uses a not-allowed cursor when disabled', () => {

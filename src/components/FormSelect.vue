@@ -25,7 +25,7 @@
             leftIcon ? 'pl-10' : 'pl-4',
             'pr-10',
             errorMessage ? 'border-danger-light dark:border-danger-dark' : '',
-            small ? 'py-2' : 'py-3',
+            small ? 'h-10' : 'h-11',
           ]"
         >
           <option

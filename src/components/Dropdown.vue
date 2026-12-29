@@ -3,7 +3,7 @@
     <!-- Trigger Button -->
     <BaseButton
       :variant="triggerVariant"
-      :size="triggerSize"
+      :size="triggerSmall && triggerSize === 'auto' ? 'small' : triggerSize"
       :icon="IconChevronDown"
       iconPosition="right"
       :iconClass="isOpen ? 'rotate-180 transition-transform duration-200' : 'transition-transform duration-200'"
@@ -76,7 +76,7 @@ const selectedItem = computed(() => {
 });
 
 const dropdownClasses = computed(() => {
-  const baseClasses = `absolute w-48 max-h-60 bg-dropdown-panel-bg-light dark:bg-dropdown-panel-bg-dark backdrop-blur-sm border border-dropdown-panel-border-light dark:border-dropdown-panel-border-dark rounded-xl shadow-lg z-[9999]`;
+  const baseClasses = `absolute w-48 max-h-60 bg-dropdown-panel-bg-light dark:bg-dropdown-panel-bg-dark backdrop-blur-sm border border-dropdown-panel-border-light dark:border-dropdown-panel-border-dark rounded-xl shadow-lg z-9999`;
 
   const positionClasses = {
     'bottom-left': 'left-0 top-full mt-2',

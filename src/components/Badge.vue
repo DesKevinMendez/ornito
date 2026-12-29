@@ -1,7 +1,7 @@
 <template>
   <span
     :class="[
-      'inline-flex items-center px-2.5 py-0.5 rounded-full font-medium tabular-nums',
+      'inline-flex items-center px-2 py-0.5 rounded-md font-medium tabular-nums',
       variantClasses,
       textClasses
     ]"
@@ -35,7 +35,7 @@ const variantClasses = computed(() => {
       return 'bg-secondary-50 dark:bg-secondary-900/30 text-secondary-700 dark:text-secondary-400';
     case 'neutral':
     default:
-      return 'bg-slate-100 dark:bg-slate-800 text-slate-700 dark:text-slate-300';
+      return 'bg-badge-neutral-bg-light dark:bg-badge-neutral-bg-dark text-badge-neutral-text-light dark:text-badge-neutral-text-dark';
   }
 });
 
