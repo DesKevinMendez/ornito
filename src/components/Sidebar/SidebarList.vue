@@ -67,7 +67,7 @@ watch(() => props.isCollapsed, () => {
 <template>
   <nav ref="navRef" class="flex-1 px-3 py-2 relative">
     <div
-      class="absolute bg-sidebar-tab-bg-active-light dark:bg-sidebar-tab-bg-active-dark rounded-xl"
+      class="absolute bg-sidebar-tab-bg-active-light dark:bg-sidebar-tab-bg-active-dark rounded-xl hidden lg:block"
       :class="isInitialized ? (isAnimating ? 'transition-opacity duration-150 ease-out' : 'transition-all duration-300 ease-out') : ''"
       :style="{
         top: activeIndicatorStyle.top,
@@ -81,10 +81,13 @@ watch(() => props.isCollapsed, () => {
       <li v-for="item in props.menuItems" :key="item.route">
         <template v-if="item.children?.length">
           <button
-            class="group relative flex items-center gap-3 py-2.5 px-3 rounded-xl w-full transition-all duration-200 outline-none"
+            class="group relative flex items-center py-2.5 px-3 rounded-xl w-full transition-all duration-200 outline-none"
             :class="[
+              isCollapsed ? 'justify-center' : 'gap-3',
               isChildActive(item)
-                ? 'text-sidebar-tab-group-text-active-light dark:text-sidebar-tab-group-text-active-dark'
+                ? isCollapsed
+                  ? 'bg-sidebar-tab-bg-active-light text-sidebar-tab-text-active-light dark:bg-sidebar-tab-bg-active-dark dark:text-sidebar-tab-text-active-dark'
+                  : 'text-sidebar-tab-group-text-active-light dark:text-sidebar-tab-group-text-active-dark'
                 : 'text-sidebar-tab-text-inactive-light hover:bg-sidebar-tab-bg-hover-light dark:text-sidebar-tab-text-inactive-dark dark:hover:bg-sidebar-tab-bg-hover-dark'
             ]"
             @click="toggleGroup(item.route)"
@@ -94,13 +97,15 @@ watch(() => props.isCollapsed, () => {
               class="w-5 h-5 shrink-0 transition-colors duration-200"
               :class="[
                 isChildActive(item)
-                  ? 'text-sidebar-tab-group-text-active-light dark:text-sidebar-tab-group-text-active-dark'
+                  ? isCollapsed
+                    ? 'text-sidebar-tab-text-active-light dark:text-sidebar-tab-text-active-dark'
+                    : 'text-sidebar-tab-group-text-active-light dark:text-sidebar-tab-group-text-active-dark'
                   : 'text-sidebar-tab-icon-text-light group-hover:text-sidebar-tab-icon-text-hover-light dark:text-sidebar-tab-icon-text-dark dark:group-hover:text-sidebar-tab-icon-text-hover-dark'
               ]"
             />
             <div
-              class="overflow-hidden transition-all duration-300 flex items-center justify-between flex-1"
-              :class="isCollapsed ? 'w-0' : 'w-48'"
+              class="overflow-hidden transition-all duration-300 flex items-center justify-between"
+              :class="isCollapsed ? 'w-0' : 'w-48 flex-1'"
             >
               <span :class="isChildActive(item) ? 'font-medium' : 'font-normal'" class="whitespace-nowrap">
                 {{ item.name }}

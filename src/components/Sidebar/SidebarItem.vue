@@ -39,8 +39,9 @@ const isActive = computed(() => {
   <RouterLink
     :to="to"
     :data-active="isActive"
-    class="group relative flex items-center gap-3 py-2.5 px-3 rounded-xl w-full transition-all duration-200 focus:outline-none"
+    class="group relative flex items-center py-2.5 px-3 rounded-xl w-full transition-all duration-200 focus:outline-none"
     :class="[
+      isCollapsed ? 'justify-center' : 'gap-3',
       isActive
         ? showActiveBackground
           ? 'bg-sidebar-tab-bg-active-light text-sidebar-tab-text-active-light dark:bg-sidebar-tab-bg-active-dark dark:text-sidebar-tab-text-active-dark'
